@@ -50,15 +50,17 @@ public class BoardTextView {
         String header = makeHeader();
         StringBuilder result = new StringBuilder();
         result.append(header);
-        for (int i = 0; i < toDisplay.getHeight(); i++) {
-            char content = (char) ('A' + i);
+        for (int row = 0; row < toDisplay.getHeight(); row++) {
+            char content = (char) ('A' + row);
             result.append(content);
             result.append(' ');
-            for(int j = 0;j <toDisplay.getWidth(); j++){
-                if(j != 0){
+            for(int col = 0; col <toDisplay.getWidth(); col++){
+                if(col != 0){
                     result.append('|');
                 }
-                result.append(' ');
+                Coordinate where = new Coordinate(row, col);
+                Character c = toDisplay.whatIsAt(where);
+                result.append(c == null ? ' ' : c);
             }
             result.append(' ');
             result.append(content);

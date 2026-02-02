@@ -50,6 +50,29 @@ public class BoardTextViewTest {
     assertThrows(IllegalArgumentException.class, () -> new BoardTextView(wideBoard));
     assertThrows(IllegalArgumentException.class, () -> new BoardTextView(tallBoard));
   }
+  @Test
+  public void test_board_with_ships() {
+    BattleShipBoard<Character> b = new BattleShipBoard<>(4, 3);
+    b.tryAddShip(new BasicShip(new Coordinate(0, 1)));
+    BoardTextView view = new BoardTextView(b);
+    String expected =
+            "  0|1|2|3\n" +
+                    "A  |s| |  A\n" +
+                    "B  | | |  B\n" +
+                    "C  | | |  C\n" +
+                    "  0|1|2|3\n";
+
+    assertEquals(expected, view.displayMyOwnBoard());
+    b.tryAddShip(new BasicShip(new Coordinate(2, 2)));
+    String expected1 =
+            "  0|1|2|3\n" +
+                    "A  |s| |  A\n" +
+                    "B  | | |  B\n" +
+                    "C  | |s|  C\n" +
+                    "  0|1|2|3\n";
+
+    assertEquals(expected1, view.displayMyOwnBoard());
+  }
 
 }
 
