@@ -3,12 +3,38 @@
  */
 package edu.duke.rn176.battleship;
 
+import java.io.*;
+
+import static java.lang.System.out;
+
 public class App {
-    public String getGreeting() {
-        return "Hello World!";
+
+    private final Board<Character> theBoard;
+    private final BoardTextView view;
+    private final BufferedReader inputReader;
+    private final PrintStream out;
+
+    public App(Board<Character> theBoard, Reader inputSource, PrintStream out) {
+        this.theBoard = theBoard;
+        this.view = new BoardTextView(theBoard);
+        this.inputReader = new BufferedReader(inputSource);
+        this.out = out;
+    }
+    public Placement readPlacement(String prompt) throws IOException {
+        out.println(prompt);
+        String s = inputReader.readLine();
+        return new Placement(s);
+    }
+    public void doOnePlacement() throws IOException{
+        Placement p = readPlacement("Where would you like to put your ship?");
+        Ship<Character> s = new BasicShip(p.getWhere());
+        theBoard.tryAddShip(s);
+        out.print(view.displayMyOwnBoard());
+    }
+    public static void main(String[] args) throws IOException {
+        Board<Character> b = new BattleShipBoard<>(10, 20);
+        App app = new App(b, new InputStreamReader(System.in), System.out);
+        app.doOnePlacement();
     }
 
-    public static void main(String[] args) {
-        System.out.println(new App().getGreeting());
-    }
 }

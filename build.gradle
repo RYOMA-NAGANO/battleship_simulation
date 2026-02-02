@@ -24,3 +24,12 @@ clover{
         additionalArgs = "-g:lines,source,vars"
     }
 }
+tasks.register('installDist') { dependsOn(':app:installDist') }
+tasks.register('run') { dependsOn(':app:run') }
+
+/**
+application {
+    // Define the main class for the application.
+    mainClassName = 'edu.duke.rn176.battleship.App'
+}
+*/

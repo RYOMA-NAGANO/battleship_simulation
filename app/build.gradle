@@ -37,6 +37,7 @@ java {
 application {
     // Define the main class for the application.
     mainClass = 'edu.duke.rn176.battleship.App'
+    applicationName = 'battleship'
 }
 
 tasks.named('test') {
@@ -49,4 +50,7 @@ test{
         showStandardStreams = true
         exceptionFormat = 'full'
     }
+}
+tasks.named('run') {
+    standardInput = System.in
 }
