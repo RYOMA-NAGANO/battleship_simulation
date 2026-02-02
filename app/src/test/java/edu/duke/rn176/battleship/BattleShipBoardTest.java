@@ -5,17 +5,45 @@ import static org.junit.jupiter.api.Assertions.*;
 import org.junit.jupiter.api.Test;
 
 public class BattleShipBoardTest {
+  private <T> void checkWhatIsAtBoard(BattleShipBoard<Character> b, Character[][] expect){
+    for (int row = 0; row < b.getHeight(); row++) {
+      for (int col = 0; col < b.getWidth(); col++) {
+        assertEquals(expect[row][col], b.whatIsAt(new Coordinate(row, col)));
+      }
+    }
+  }
   @Test
   public void test_width_and_height() {
-    Board b1 = new BattleShipBoard(10, 20);
+    Board<Character> b1 = new BattleShipBoard<Character>(10, 20);
     assertEquals(10, b1.getWidth());
     assertEquals(20, b1.getHeight());
   }
   @Test
   public void test_invalid_dimensions() {
-    assertThrows(IllegalArgumentException.class, () -> new BattleShipBoard(10, 0));
-    assertThrows(IllegalArgumentException.class, () -> new BattleShipBoard(0, 20));
-    assertThrows(IllegalArgumentException.class, () -> new BattleShipBoard(10, -5));
-    assertThrows(IllegalArgumentException.class, () -> new BattleShipBoard(-8, 20));
+    assertThrows(IllegalArgumentException.class, () -> new BattleShipBoard<Character>(10, 0));
+    assertThrows(IllegalArgumentException.class, () -> new BattleShipBoard<Character>(0, 20));
+    assertThrows(IllegalArgumentException.class, () -> new BattleShipBoard<Character>(10, -5));
+    assertThrows(IllegalArgumentException.class, () -> new BattleShipBoard<Character>(-8, 20));
+  }
+
+  @Test
+  public void test_empty_board() {
+    BattleShipBoard<Character> board = new BattleShipBoard<>(2, 2);
+    Character[][] expected = new Character[][]{
+            {null, null},
+            {null, null},
+    };
+    checkWhatIsAtBoard(board, expected);
+  }
+  @Test
+  public void test_add_ship_board() {
+    BattleShipBoard<Character> board = new BattleShipBoard<>(2, 2);
+    board.tryAddShip(new BasicShip(new Coordinate(0, 0)));
+    board.tryAddShip(new BasicShip(new Coordinate(1, 1)));
+    Character[][] expected = new Character[][]{
+            {'s', null},
+            {null, 's'},
+    };
+    checkWhatIsAtBoard(board, expected);
   }
 }

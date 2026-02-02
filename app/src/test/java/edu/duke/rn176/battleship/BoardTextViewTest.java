@@ -45,8 +45,8 @@ public class BoardTextViewTest {
   }
   @Test
   public void test_invalid_board_size() {
-    Board wideBoard = new BattleShipBoard(11,20);
-    Board tallBoard = new BattleShipBoard(10,27);
+    Board<Character> wideBoard = new BattleShipBoard<Character>(11,20);
+    Board<Character> tallBoard = new BattleShipBoard<Character>(10,27);
     assertThrows(IllegalArgumentException.class, () -> new BoardTextView(wideBoard));
     assertThrows(IllegalArgumentException.class, () -> new BoardTextView(tallBoard));
   }
