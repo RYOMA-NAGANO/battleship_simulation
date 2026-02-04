@@ -1,17 +1,26 @@
 package edu.duke.rn176.battleship;
 
-public class BasicShip implements Ship<Character> {
-    private final Coordinate myLocation;
-    public BasicShip(Coordinate c) {
-        this.myLocation = c;
+import java.util.HashMap;
+
+public abstract class BasicShip<T> implements Ship<T>  {
+    protected HashMap<Coordinate, Boolean> myPieces;
+    protected ShipDisplayInfo<T> myDisplayInfo;
+
+    public BasicShip(Iterable<Coordinate> where, ShipDisplayInfo<T> myDisplayInfo) {
+        this.myPieces = new HashMap<>();
+        for (Coordinate c : where) {
+            this.myPieces.put(c, false);
+        }
+        this.myDisplayInfo = myDisplayInfo;
     }
+
     @Override
     public boolean occupiesCoordinates(Coordinate where) {
-        return where.equals(myLocation);
+        return myPieces.get(where) != null;
     }
     @Override
-    public Character getDisplayInfoAt(Coordinate where) {
-        return 's';
+    public T getDisplayInfoAt(Coordinate where) {
+        return myDisplayInfo.getInfo(where, false);
     }
     @Override
     public boolean isSunk() {

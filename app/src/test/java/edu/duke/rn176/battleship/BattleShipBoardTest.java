@@ -38,8 +38,8 @@ public class BattleShipBoardTest {
   @Test
   public void test_add_ship_board() {
     BattleShipBoard<Character> board = new BattleShipBoard<>(2, 2);
-    board.tryAddShip(new BasicShip(new Coordinate(0, 0)));
-    board.tryAddShip(new BasicShip(new Coordinate(1, 1)));
+    board.tryAddShip(new RectangleShip<Character>(new Coordinate(0, 0), 's', '*'));
+    board.tryAddShip(new RectangleShip<Character>(new Coordinate(1, 1), 's', '*'));
     Character[][] expected = new Character[][]{
             {'s', null},
             {null, 's'},

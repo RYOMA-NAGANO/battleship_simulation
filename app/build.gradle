@@ -51,6 +51,6 @@ test{
         exceptionFormat = 'full'
     }
 }
-tasks.named('run') {
+run {
     standardInput = System.in
 }

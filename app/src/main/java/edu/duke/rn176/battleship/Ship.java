@@ -44,7 +44,8 @@ public interface Ship<T> {
    */
   public boolean wasHitAt(Coordinate where);
 
-  /**
+
+    /**
    * Return the view-specific information at the given coordinate. This coordinate
    * must be part of the ship.
    *
