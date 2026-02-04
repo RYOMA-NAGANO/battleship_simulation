@@ -39,7 +39,7 @@ class AppTest {
     }
     @Test
     public void test_doOnePlacement() throws IOException {
-        StringReader sr = new StringReader("B2V\nC8H\na4v\n");
+        StringReader sr = new StringReader("A1V\n");
         ByteArrayOutputStream bytes = new ByteArrayOutputStream();
         PrintStream ps = new PrintStream(bytes, true);
         Board<Character> b = new BattleShipBoard<>(4, 3);
@@ -49,9 +49,9 @@ class AppTest {
         String expected =
                 "Where would you like to put your ship?\n" +
                         "  0|1|2|3\n" +
-                        "A  | | |  A\n" +
-                        "B  | |s|  B\n" +
-                        "C  | | |  C\n" +
+                        "A  |d| |  A\n" +
+                        "B  |d| |  B\n" +
+                        "C  |d| |  C\n" +
                         "  0|1|2|3\n";
 
         assertEquals(expected, bytes.toString());
