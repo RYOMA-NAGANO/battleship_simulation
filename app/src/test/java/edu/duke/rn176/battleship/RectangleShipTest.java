@@ -27,4 +27,29 @@ class RectangleShipTest {
         assertFalse(s.occupiesCoordinates(new Coordinate(0,2)));
         assertFalse(s.occupiesCoordinates(new Coordinate(1,4)));
     }
+    @Test
+    void test_recordHitAt_and_wasHitAt_and_display_and_isSunk() {
+        RectangleShip<Character> s = new RectangleShip<Character>(new Coordinate(1,2), 2, 3, 's', '*');
+        assertFalse(s.wasHitAt(new Coordinate(1,2)));
+        assertEquals('s', s.getDisplayInfoAt(new Coordinate(1,2)));
+        assertFalse(s.isSunk());
+        s.recordHitAt(new Coordinate(1,2));
+        assertTrue(s.wasHitAt(new Coordinate(1,2)));
+        assertEquals('*', s.getDisplayInfoAt(new Coordinate(1,2)));
+        assertFalse(s.isSunk());
+        s.recordHitAt(new Coordinate(1,3));
+        s.recordHitAt(new Coordinate(2,2));
+        s.recordHitAt(new Coordinate(2,3));
+        s.recordHitAt(new Coordinate(3,2));
+        s.recordHitAt(new Coordinate(3,3));
+        assertTrue(s.isSunk());
+        assertTrue(s.wasHitAt(new Coordinate(1,2)));
+        assertEquals('*', s.getDisplayInfoAt(new Coordinate(1,2)));
+    }
+    @Test
+    void test_occupiesCoordinates() {
+        RectangleShip<Character> s = new RectangleShip<Character>(new Coordinate(1,2), 2, 3, 's', '*');
+        assertTrue(s.occupiesCoordinates(new Coordinate(1,2)));
+        assertFalse(s.occupiesCoordinates(new Coordinate(1,4)));
+    }
 }
