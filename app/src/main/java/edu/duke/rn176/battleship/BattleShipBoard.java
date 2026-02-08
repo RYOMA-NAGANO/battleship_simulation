@@ -16,7 +16,7 @@ public class BattleShipBoard<T> implements Board<T> {
   }
 
   public BattleShipBoard(int w, int h) {
-    this(w, h, new InBoundsRuleChecker<T>(null));
+    this(w, h, new NoCollisionRuleChecker<T>(new InBoundsRuleChecker<T>(null)));
   }
 
   /**
@@ -40,6 +40,9 @@ public class BattleShipBoard<T> implements Board<T> {
   }
 
   public boolean tryAddShip(Ship<T> toAdd){
+    if (!placementChecker.checkPlacement(toAdd, this)) {
+      return false;
+    }
     myShips.add(toAdd);
     return true;
   }

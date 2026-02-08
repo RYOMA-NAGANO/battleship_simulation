@@ -46,4 +46,12 @@ public class BattleShipBoardTest {
     };
     checkWhatIsAtBoard(board, expected);
   }
+  // tryAddShip false coverage
+  @Test
+  void test_tryAddShip() {
+    BattleShipBoard<Character> board = new BattleShipBoard<>(5, 5);
+    V1ShipFactory factory = new V1ShipFactory();
+    Ship<Character> s = factory.makeBattleship(new Placement(new Coordinate(2, 3), 'H'));
+    assertFalse(board.tryAddShip(s));
+  }
 }
