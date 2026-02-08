@@ -52,4 +52,14 @@ class RectangleShipTest {
         assertTrue(s.occupiesCoordinates(new Coordinate(1,2)));
         assertFalse(s.occupiesCoordinates(new Coordinate(1,4)));
     }
+    @Test
+    void test_getCoordinates(){
+        RectangleShip<Character> s = new RectangleShip<Character>("submarine", new Coordinate(1,2), 2, 3, 's', '*');
+        HashSet<Coordinate> expected = RectangleShip.makeCoords(new Coordinate(1,2), 2, 3);
+        HashSet<Coordinate> actual = new HashSet<>();
+        for (Coordinate c : s.getCoordinates()) {
+            actual.add(c);
+        }
+        assertEquals(expected, actual);
+    }
 }

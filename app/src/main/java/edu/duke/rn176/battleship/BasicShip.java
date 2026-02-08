@@ -49,4 +49,8 @@ public abstract class BasicShip<T> implements Ship<T>  {
         checkCoordinateInThisShip(where);
         return myPieces.get(where);
     }
+    @Override
+    public Iterable<Coordinate> getCoordinates(){
+        return myPieces.keySet();
+    }
 }
