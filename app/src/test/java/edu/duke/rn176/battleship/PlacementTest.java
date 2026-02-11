@@ -25,7 +25,7 @@ class PlacementTest {
         assertNotEquals(p1, p3);
         assertNotEquals(p1, p4);
         assertNotEquals(p3, p4);
-        assertNotEquals("(0, 0)V", p1);
+        assertNotEquals(p1, "(0, 0)V");
     }
 
     @Test

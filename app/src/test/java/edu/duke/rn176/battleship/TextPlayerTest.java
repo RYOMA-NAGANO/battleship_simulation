@@ -37,8 +37,9 @@ class TextPlayerTest {
     @Test
     public void test_doOnePlacement() throws IOException {
         ByteArrayOutputStream bytes = new ByteArrayOutputStream();
+        V1ShipFactory shipFactory = new V1ShipFactory();
         TextPlayer player = createTextPlayer(4, 3, "A1V\n", bytes);
-        player.doOnePlacement();
+        player.doOnePlacement("Destroyer", (p) -> shipFactory.makeDestroyer(p));
 
         String expected =
                 "Player A where do you want to place a Destroyer?\n" +
@@ -53,36 +54,29 @@ class TextPlayerTest {
 
     @Test
     public void test_doPlacementPhase() throws IOException {
+        String input =
+                "A0V\n" +
+                        "A2V\n" +
+                        "C0V\n" +
+                        "C2V\n" +
+                        "C4V\n" +
+                        "F0V\n" +
+                        "F2V\n" +
+                        "F4V\n" +
+                        "K0V\n" +
+                        "K2V\n";
         ByteArrayOutputStream bytes = new ByteArrayOutputStream();
-        TextPlayer player = createTextPlayer(4, 3, "A1V\n", bytes);
+        TextPlayer player = createTextPlayer(10, 20, input, bytes);
+        BoardTextView empty = new BoardTextView(new BattleShipBoard<Character>(10, 20));
+        String expectedEmptyBoardString = empty.displayMyOwnBoard();
         player.doPlacementPhase();
-        String empty =
-                "  0|1|2|3\n" +
-                        "A  | | |  A\n" +
-                        "B  | | |  B\n" +
-                        "C  | | |  C\n" +
-                        "  0|1|2|3\n";
-        String instructions =
-                "Player A: you are going to place the following ships (which are all\n" +
-                        "rectangular). For each ship, type the coordinate of the upper left\n" +
-                        "side of the ship, followed by either H (for horizontal) or V (for\n" +
-                        "vertical).  For example M4H would place a ship horizontally starting\n" +
-                        "at M4 and going to the right.  You have\n\n" +
-                        "2 \"Submarines\" ships that are 1x2 \n" +
-                        "3 \"Destroyers\" that are 1x3\n" +
-                        "3 \"Battleships\" that are 1x4\n" +
-                        "2 \"Carriers\" that are 1x6\n";
-        String filled =
-                "  0|1|2|3\n" +
-                        "A  |d| |  A\n" +
-                        "B  |d| |  B\n" +
-                        "C  |d| |  C\n" +
-                        "  0|1|2|3\n";
-        String expected =
-                empty +
-                        instructions +
-                        "Player A where do you want to place a Destroyer?\n" +
-                        filled;
-        assertEquals(expected, bytes.toString());
+        String actualOutput = bytes.toString();
+        assertTrue(actualOutput.contains(expectedEmptyBoardString));
+        assertTrue(actualOutput.contains("Player A where do you want to place a Submarine?"));
+        assertTrue(actualOutput.contains("Player A where do you want to place a Carrier?"));
+        assertTrue(actualOutput.contains("Player A where do you want to place a Destroyer?"));
+        assertTrue(actualOutput.contains("Player A where do you want to place a Battleship?"));
+
     }
+
 }

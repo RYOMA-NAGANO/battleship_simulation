@@ -3,6 +3,10 @@ package edu.duke.rn176.battleship;
 import java.io.BufferedReader;
 import java.io.IOException;
 import java.io.PrintStream;
+import java.util.ArrayList;
+import java.util.Collections;
+import java.util.HashMap;
+import java.util.function.Function;
 
 public class TextPlayer {
     private final String name;
@@ -11,6 +15,8 @@ public class TextPlayer {
     private final BufferedReader inputReader;
     private final PrintStream out;
     private final AbstractShipFactory<Character> shipFactory;
+    private final ArrayList<String> shipsToPlace;
+    private final HashMap<String, Function<Placement, Ship<Character>>> shipCreationFns;
 
     /**
      * Constructor for variable
@@ -28,6 +34,30 @@ public class TextPlayer {
         this.inputReader = inputReader;
         this.out = out;
         this.shipFactory = shipFactory;
+        this.shipsToPlace = new ArrayList<>();
+        this.shipCreationFns = new HashMap<>();
+        setupShipCreationMap();
+        setupShipCreationList();
+    }
+
+    /**
+     * setup ship's map using lambda
+     */
+    protected void setupShipCreationMap() {
+        shipCreationFns.put("Submarine", (p) -> shipFactory.makeSubmarine(p));
+        shipCreationFns.put("Destroyer", (p) -> shipFactory.makeDestroyer(p));
+        shipCreationFns.put("Battleship", (p) -> shipFactory.makeBattleship(p));
+        shipCreationFns.put("Carrier", (p) -> shipFactory.makeCarrier(p));
+    }
+
+    /**
+     * setup ship we want to add in list
+     */
+    protected void setupShipCreationList() {
+        shipsToPlace.addAll(Collections.nCopies(2, "Submarine"));
+        shipsToPlace.addAll(Collections.nCopies(3, "Destroyer"));
+        shipsToPlace.addAll(Collections.nCopies(3, "Battleship"));
+        shipsToPlace.addAll(Collections.nCopies(2, "Carrier"));
     }
 
     /**
@@ -48,12 +78,13 @@ public class TextPlayer {
      *
      * @throws IOException if read fails
      */
-    public void doOnePlacement() throws IOException {
-        Placement p = readPlacement("Player " + name + " where do you want to place a Destroyer?");
-        Ship<Character> s = shipFactory.makeDestroyer(p);
+    public void doOnePlacement(String shipName, Function<Placement, Ship<Character>> createFn) throws IOException {
+        Placement p = readPlacement("Player " + name + " where do you want to place a " + shipName + "?");
+        Ship<Character> s = createFn.apply(p);
         theBoard.tryAddShip(s);
         out.print(view.displayMyOwnBoard());
     }
+
 
     /**
      * (a) display the starting (empty) board
@@ -76,6 +107,10 @@ public class TextPlayer {
                         "2 \"Carriers\" that are 1x6\n";
         out.print(view.displayMyOwnBoard());
         out.print(instruction);
-        doOnePlacement();
+        for (String s : shipsToPlace) {
+            Function<Placement, Ship<Character>> f = shipCreationFns.get(s);
+            doOnePlacement(s, f);
+        }
     }
+
 }
