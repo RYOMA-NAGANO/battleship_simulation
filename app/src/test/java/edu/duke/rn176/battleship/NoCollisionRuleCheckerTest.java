@@ -15,23 +15,25 @@ class NoCollisionRuleCheckerTest {
         Ship<Character> ship2 = factory.makeBattleship(new Placement(new Coordinate(1, 1), 'V'));
         assertTrue(checker.checkPlacement(ship2, board));
     }
+
     @Test
     void test_isCollision() {
         NoCollisionRuleChecker<Character> checker = new NoCollisionRuleChecker<>(null);
         BattleShipBoard<Character> board = new BattleShipBoard<>(5, 5, checker);
         V1ShipFactory factory = new V1ShipFactory();
-        Ship<Character> ship1 = factory.makeBattleship(new Placement(new Coordinate(1,1), 'V'));
+        Ship<Character> ship1 = factory.makeBattleship(new Placement(new Coordinate(1, 1), 'V'));
         board.tryAddShip(ship1);
         Ship<Character> ship2 = factory.makeBattleship(new Placement(new Coordinate(2, 1), 'H'));
         assertFalse(checker.checkPlacement(ship2, board));
     }
+
     @Test
-    void test_combinedRule(){
+    void test_combinedRule() {
         NoCollisionRuleChecker<Character> checker = new NoCollisionRuleChecker<>(new InBoundsRuleChecker<>(null));
         BattleShipBoard<Character> board = new BattleShipBoard<>(5, 5, checker);
         V1ShipFactory factory = new V1ShipFactory();
         // place a valid ship
-        Ship<Character> ship1 = factory.makeBattleship(new Placement(new Coordinate(1,1), 'V'));
+        Ship<Character> ship1 = factory.makeBattleship(new Placement(new Coordinate(1, 1), 'V'));
         assertTrue(board.tryAddShip(ship1));
         // in bound, collision
         Ship<Character> ship2 = factory.makeBattleship(new Placement(new Coordinate(0, 1), 'V'));

@@ -3,45 +3,82 @@ package edu.duke.rn176.battleship;
 import java.util.Objects;
 
 public class Placement {
-  private final Coordinate where;
-  private final char orientation;
+    private final Coordinate where;
+    private final char orientation;
 
-  public Placement(Coordinate where, char orientation) {
-    this.where = where;
-    this.orientation = Character.toUpperCase(orientation);
-  }
-
-  public Placement(String descr) {
-    if (descr == null || descr.length() != 3) {
-      throw new IllegalArgumentException("Placement input error");
+    /**
+     * Constructor for placement
+     *
+     * @param where       upper-left start coordinate
+     * @param orientation orientation character
+     */
+    public Placement(Coordinate where, char orientation) {
+        this.where = where;
+        this.orientation = Character.toUpperCase(orientation);
     }
-    this.where = new Coordinate(descr.substring(0, 2));
-    this.orientation = Character.toUpperCase(descr.charAt(2));
-  }
 
-  public Coordinate getWhere() {
-    return where;
-  }
-
-  public char getOrientation() {
-    return orientation;
-  }
-
-  public String toString() {
-    return where.toString() + orientation;
-  }
-
-  @Override
-  public boolean equals(Object o) {
-    if (o.getClass().equals(getClass())) {
-      Placement p = (Placement) o;
-      return where.equals(p.where) && orientation == p.orientation;
+    /**
+     * Construct a Placement from String
+     *
+     * @param descr input String
+     */
+    public Placement(String descr) {
+        if (descr == null || descr.length() != 3) {
+            throw new IllegalArgumentException("Placement input error");
+        }
+        this.where = new Coordinate(descr.substring(0, 2));
+        this.orientation = Character.toUpperCase(descr.charAt(2));
     }
-    return false;
-  }
 
-  @Override
-  public int hashCode() {
-    return Objects.hash(where, orientation);
-  }
+    /**
+     * getter for upper-left coordinate
+     *
+     * @return upper-left coordinate
+     */
+    public Coordinate getWhere() {
+        return where;
+    }
+
+    /**
+     * getter for orientation
+     *
+     * @return orientation
+     */
+    public char getOrientation() {
+        return orientation;
+    }
+
+    /**
+     * String conversion
+     *
+     * @return string for (row, col) orientation
+     */
+    public String toString() {
+        return where.toString() + orientation;
+    }
+
+    /**
+     * Equality override
+     *
+     * @param o input object
+     * @return true if equal, false or not
+     */
+    @Override
+    public boolean equals(Object o) {
+        if (o.getClass().equals(getClass())) {
+            Placement p = (Placement) o;
+            return where.equals(p.where) && orientation == p.orientation;
+        }
+        return false;
+    }
+
+    /**
+     * hashcode override
+     *
+     * @return hashcode equivalence of (row, col) orientation
+     */
+    @Override
+    public int hashCode() {
+        return Objects.hash(where, orientation);
+    }
 }

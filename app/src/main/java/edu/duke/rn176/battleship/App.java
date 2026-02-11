@@ -5,21 +5,35 @@ package edu.duke.rn176.battleship;
 
 import java.io.*;
 
-import static java.lang.System.out;
 
 public class App {
-
+    // two players
     private final TextPlayer player1;
     private final TextPlayer player2;
 
+    /**
+     * Constructor for two players
+     *
+     * @param player1 player one
+     * @param player2 player two
+     */
     public App(TextPlayer player1, TextPlayer player2) {
         this.player1 = player1;
         this.player2 = player2;
     }
+
+    /**
+     * do entire phase for two players
+     *
+     */
     public void doPlacementPhase() throws IOException {
         player1.doPlacementPhase();
         player2.doPlacementPhase();
     }
+
+    /**
+     * main for running game
+     */
     public static void main(String[] args) throws IOException {
         Board<Character> b1 = new BattleShipBoard<>(10, 20);
         Board<Character> b2 = new BattleShipBoard<>(10, 20);

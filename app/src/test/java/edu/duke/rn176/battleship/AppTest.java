@@ -18,7 +18,7 @@ class AppTest {
     @Disabled
     @Test
     @ResourceLock(value = Resources.SYSTEM_OUT, mode = ResourceAccessMode.READ_WRITE)
-    void test_main() throws IOException{
+    void test_main() throws IOException {
         ByteArrayOutputStream bytes = new ByteArrayOutputStream();
         PrintStream out = new PrintStream(bytes, true);
         InputStream input = getClass().getClassLoader().getResourceAsStream("input.txt");
@@ -31,8 +31,7 @@ class AppTest {
             System.setIn(input);
             System.setOut(out);
             App.main(new String[0]);
-        }
-        finally {
+        } finally {
             System.setIn(oldIn);
             System.setOut(oldOut);
         }

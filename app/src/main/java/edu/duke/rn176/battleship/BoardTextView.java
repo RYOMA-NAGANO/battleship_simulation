@@ -13,8 +13,10 @@ public class BoardTextView {
      * The Board to display
      */
     private final Board<Character> toDisplay;
+
     /**
      * Constructs a BoardView, given the board it will display.
+     *
      * @param toDisplay is the Board to display
      */
     public BoardTextView(Board<Character> toDisplay) {
@@ -25,6 +27,7 @@ public class BoardTextView {
         }
 
     }
+
     /**
      * This makes the header line, e.g. 0|1|2|3|4\n
      *
@@ -32,7 +35,7 @@ public class BoardTextView {
      */
     String makeHeader() {
         StringBuilder ans = new StringBuilder("  "); // README shows two spaces at
-        String sep=""; //start with nothing to separate, then switch to | to separate
+        String sep = ""; //start with nothing to separate, then switch to | to separate
         for (int i = 0; i < toDisplay.getWidth(); i++) {
             ans.append(sep);
             ans.append(i);
@@ -44,6 +47,7 @@ public class BoardTextView {
 
     /**
      * This displays our empty board
+     *
      * @return String that shows our board
      */
     public String displayMyOwnBoard() {
@@ -54,8 +58,8 @@ public class BoardTextView {
             char content = (char) ('A' + row);
             result.append(content);
             result.append(' ');
-            for(int col = 0; col <toDisplay.getWidth(); col++){
-                if(col != 0){
+            for (int col = 0; col < toDisplay.getWidth(); col++) {
+                if (col != 0) {
                     result.append('|');
                 }
                 Coordinate where = new Coordinate(row, col);
