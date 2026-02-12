@@ -50,12 +50,19 @@ public class BattleShipBoardTest {
         checkWhatIsAtBoard(board, expected);
     }
 
-    // tryAddShip false coverage
     @Test
     void test_tryAddShip() {
         BattleShipBoard<Character> board = new BattleShipBoard<>(5, 5);
         V1ShipFactory factory = new V1ShipFactory();
-        Ship<Character> s = factory.makeBattleship(new Placement(new Coordinate(2, 3), 'H'));
-        assertFalse(board.tryAddShip(s));
+        Ship<Character> s = factory.makeBattleship(new Placement(new Coordinate(2, 1), 'H'));
+        assertNull(board.tryAddShip(s));
+    }
+
+    @Test
+    void test_tryAddShip_problem() {
+        BattleShipBoard<Character> board = new BattleShipBoard<>(5, 5);
+        V1ShipFactory factory = new V1ShipFactory();
+        Ship<Character> s = factory.makeBattleship(new Placement(new Coordinate(2, 2), 'H'));
+        assertEquals("That placement is invalid: the ship goes off the right of the board.", board.tryAddShip(s));
     }
 }

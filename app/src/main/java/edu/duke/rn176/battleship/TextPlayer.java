@@ -1,6 +1,7 @@
 package edu.duke.rn176.battleship;
 
 import java.io.BufferedReader;
+import java.io.EOFException;
 import java.io.IOException;
 import java.io.PrintStream;
 import java.util.ArrayList;
@@ -70,6 +71,9 @@ public class TextPlayer {
     public Placement readPlacement(String prompt) throws IOException {
         out.println(prompt);
         String s = inputReader.readLine();
+        if (s == null) {
+            throw new EOFException();
+        }
         return new Placement(s);
     }
 
@@ -79,10 +83,22 @@ public class TextPlayer {
      * @throws IOException if read fails
      */
     public void doOnePlacement(String shipName, Function<Placement, Ship<Character>> createFn) throws IOException {
-        Placement p = readPlacement("Player " + name + " where do you want to place a " + shipName + "?");
-        Ship<Character> s = createFn.apply(p);
-        theBoard.tryAddShip(s);
-        out.print(view.displayMyOwnBoard());
+        while (true) {
+            try {
+                Placement p = readPlacement("Player " + name + " where do you want to place a " + shipName + "?");
+                Ship<Character> s = createFn.apply(p);
+                String problem = theBoard.tryAddShip(s);
+
+                if (problem == null) {
+                    out.print(view.displayMyOwnBoard());
+                    return;
+                }
+                out.println(problem);
+            }
+            catch (IllegalArgumentException e) {
+                out.println("That placement is invalid: it does not have the correct format.");
+            }
+        }
     }
 
 

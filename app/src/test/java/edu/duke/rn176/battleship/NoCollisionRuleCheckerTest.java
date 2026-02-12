@@ -13,7 +13,7 @@ class NoCollisionRuleCheckerTest {
         Ship<Character> ship1 = factory.makeBattleship(new Placement(new Coordinate(1, 2), 'V'));
         board.tryAddShip(ship1);
         Ship<Character> ship2 = factory.makeBattleship(new Placement(new Coordinate(1, 1), 'V'));
-        assertTrue(checker.checkPlacement(ship2, board));
+        assertNull(checker.checkPlacement(ship2, board));
     }
 
     @Test
@@ -24,7 +24,7 @@ class NoCollisionRuleCheckerTest {
         Ship<Character> ship1 = factory.makeBattleship(new Placement(new Coordinate(1, 1), 'V'));
         board.tryAddShip(ship1);
         Ship<Character> ship2 = factory.makeBattleship(new Placement(new Coordinate(2, 1), 'H'));
-        assertFalse(checker.checkPlacement(ship2, board));
+        assertEquals("That placement is invalid: the ship overlaps another ship.", checker.checkPlacement(ship2, board));
     }
 
     @Test
@@ -34,15 +34,15 @@ class NoCollisionRuleCheckerTest {
         V1ShipFactory factory = new V1ShipFactory();
         // place a valid ship
         Ship<Character> ship1 = factory.makeBattleship(new Placement(new Coordinate(1, 1), 'V'));
-        assertTrue(board.tryAddShip(ship1));
+        assertNull(board.tryAddShip(ship1));
         // in bound, collision
         Ship<Character> ship2 = factory.makeBattleship(new Placement(new Coordinate(0, 1), 'V'));
-        assertFalse(checker.checkPlacement(ship2, board));
+        assertEquals("That placement is invalid: the ship overlaps another ship.", checker.checkPlacement(ship2, board));
         // in bound, no collision
         Ship<Character> ship3 = factory.makeBattleship(new Placement(new Coordinate(0, 2), 'V'));
-        assertTrue(checker.checkPlacement(ship3, board));
+        assertNull(checker.checkPlacement(ship3, board));
         // out of bound
         Ship<Character> ship4 = factory.makeBattleship(new Placement(new Coordinate(2, 3), 'H'));
-        assertFalse(checker.checkPlacement(ship4, board));
+        assertEquals("That placement is invalid: the ship goes off the right of the board.", checker.checkPlacement(ship4, board));
     }
 }

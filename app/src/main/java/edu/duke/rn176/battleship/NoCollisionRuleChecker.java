@@ -10,15 +10,15 @@ public class NoCollisionRuleChecker<T> extends PlacementRuleChecker<T> {
      *
      * @param theShip  the ship being placed
      * @param theBoard the board we are placing on
-     * @return true if all ship coordinates are inside the board; false otherwise
+     * @return null if nothing violated, return rules if violated some rules
      */
     @Override
-    protected boolean checkMyRule(Ship<T> theShip, Board<T> theBoard) {
+    protected String checkMyRule(Ship<T> theShip, Board<T> theBoard) {
         for (Coordinate c : theShip.getCoordinates()) {
             if (theBoard.whatIsAt(c) != null) {
-                return false;
+                return "That placement is invalid: the ship overlaps another ship.";
             }
         }
-        return true;
+        return null;
     }
 }

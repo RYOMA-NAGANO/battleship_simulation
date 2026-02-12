@@ -78,5 +78,31 @@ class TextPlayerTest {
         assertTrue(actualOutput.contains("Player A where do you want to place a Battleship?"));
 
     }
+    @Test
+    void test_readPlacement_EOF() {
+        ByteArrayOutputStream bytes = new ByteArrayOutputStream();
+        TextPlayer player = createTextPlayer(4, 3, "", bytes);
+        assertThrows(EOFException.class, () -> player.readPlacement(""));
+    }
+    @Test
+    void test_doOnePlacement_invalidOrientation() {
+        ByteArrayOutputStream bytes = new ByteArrayOutputStream();
+        V1ShipFactory factory = new V1ShipFactory();
+        TextPlayer player = createTextPlayer(4, 3, "A0Q\n", bytes);
+
+        assertThrows(EOFException.class, () -> {player.doOnePlacement("Destroyer", (p) -> factory.makeDestroyer(p));});
+
+        String out = bytes.toString();
+        assertTrue(out.contains("That placement is invalid: it does not have the correct format."));
+    }
+    @Test
+    void test_doOnePlacement_printsProblem() throws IOException {
+        ByteArrayOutputStream bytes = new ByteArrayOutputStream();
+        V1ShipFactory factory = new V1ShipFactory();
+        TextPlayer player = createTextPlayer(4, 3, "A3H\n", bytes);
+        assertThrows(EOFException.class, () -> player.doOnePlacement("Destroyer", (p) -> factory.makeDestroyer(p)));
+        String out = bytes.toString();
+        assertTrue(out.contains("That placement is invalid: the ship goes off the right of the board.\n"));
+    }
 
 }
