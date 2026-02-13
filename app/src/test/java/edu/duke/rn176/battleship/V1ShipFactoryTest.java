@@ -10,7 +10,7 @@ class V1ShipFactoryTest {
         assertEquals(expectedName, testShip.getName());
         for (Coordinate expectedLoc : expectedLocs) {
             assertTrue(testShip.occupiesCoordinates(expectedLoc));
-            assertEquals(testShip.getDisplayInfoAt(expectedLoc), expectedLetter);
+            assertEquals(testShip.getDisplayInfoAt(expectedLoc, true), expectedLetter);
         }
     }
 
@@ -76,7 +76,7 @@ class V1ShipFactoryTest {
         Placement v1_2 = new Placement(new Coordinate(1, 2), 'H');
         Ship<Character> dst = f.makeDestroyer(v1_2);
         checkShip(dst, "Destroyer", 'd', new Coordinate(1, 2), new Coordinate(1, 3), new Coordinate(1, 4));
-        assertThrows(IllegalArgumentException.class, () -> dst.getDisplayInfoAt(new Coordinate(0, 0)));
+        assertThrows(IllegalArgumentException.class, () -> dst.getDisplayInfoAt(new Coordinate(0, 0),true));
     }
 
     @Test

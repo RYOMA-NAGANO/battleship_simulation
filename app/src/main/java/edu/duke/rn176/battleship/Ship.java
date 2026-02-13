@@ -53,7 +53,7 @@ public interface Ship<T> {
      * @return The view-specific information at that coordinate.
      * @throws IllegalArgumentException if where is not part of the Ship
      */
-    public T getDisplayInfoAt(Coordinate where);
+    public T getDisplayInfoAt(Coordinate where, boolean myShip);
 
     /**
      * Get the name of this Ship, such as "submarine".

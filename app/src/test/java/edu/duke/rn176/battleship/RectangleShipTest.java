@@ -33,11 +33,11 @@ class RectangleShipTest {
     void test_recordHitAt_and_wasHitAt_and_display_and_isSunk() {
         RectangleShip<Character> s = new RectangleShip<>("submarine", new Coordinate(1, 2), 2, 3, 's', '*');
         assertFalse(s.wasHitAt(new Coordinate(1, 2)));
-        assertEquals('s', s.getDisplayInfoAt(new Coordinate(1, 2)));
+        assertEquals('s', s.getDisplayInfoAt(new Coordinate(1, 2), true));
         assertFalse(s.isSunk());
         s.recordHitAt(new Coordinate(1, 2));
         assertTrue(s.wasHitAt(new Coordinate(1, 2)));
-        assertEquals('*', s.getDisplayInfoAt(new Coordinate(1, 2)));
+        assertEquals('*', s.getDisplayInfoAt(new Coordinate(1, 2), true));
         assertFalse(s.isSunk());
         s.recordHitAt(new Coordinate(1, 3));
         s.recordHitAt(new Coordinate(2, 2));
@@ -46,7 +46,7 @@ class RectangleShipTest {
         s.recordHitAt(new Coordinate(3, 3));
         assertTrue(s.isSunk());
         assertTrue(s.wasHitAt(new Coordinate(1, 2)));
-        assertEquals('*', s.getDisplayInfoAt(new Coordinate(1, 2)));
+        assertEquals('*', s.getDisplayInfoAt(new Coordinate(1, 2), true));
     }
 
     @Test

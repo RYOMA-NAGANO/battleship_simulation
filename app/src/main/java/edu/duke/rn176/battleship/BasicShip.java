@@ -6,6 +6,7 @@ public abstract class BasicShip<T> implements Ship<T> {
 
     protected HashMap<Coordinate, Boolean> myPieces;
     protected ShipDisplayInfo<T> myDisplayInfo;
+    protected ShipDisplayInfo<T> enemyDisplayInfo;
 
     /**
      * Constructor for a ship given ships' occupied coordinates and displayed information
@@ -13,12 +14,13 @@ public abstract class BasicShip<T> implements Ship<T> {
      * @param where         Iterable of ships' occupied coordinates
      * @param myDisplayInfo displayed information
      */
-    public BasicShip(Iterable<Coordinate> where, ShipDisplayInfo<T> myDisplayInfo) {
+    public BasicShip(Iterable<Coordinate> where, ShipDisplayInfo<T> myDisplayInfo, ShipDisplayInfo<T> enemyDisplayInfo) {
         this.myPieces = new HashMap<>();
         for (Coordinate c : where) {
             this.myPieces.put(c, false);
         }
         this.myDisplayInfo = myDisplayInfo;
+        this.enemyDisplayInfo = enemyDisplayInfo;
     }
 
     /**
@@ -49,10 +51,11 @@ public abstract class BasicShip<T> implements Ship<T> {
      * @return the info at given location
      */
     @Override
-    public T getDisplayInfoAt(Coordinate where) {
+    public T getDisplayInfoAt(Coordinate where, boolean myShip) {
         checkCoordinateInThisShip(where);
         boolean hit = myPieces.get(where);
-        return myDisplayInfo.getInfo(where, hit);
+        ShipDisplayInfo<T> displayedInfo = myShip ? myDisplayInfo : enemyDisplayInfo;
+        return displayedInfo.getInfo(where, hit);
     }
 
     /**

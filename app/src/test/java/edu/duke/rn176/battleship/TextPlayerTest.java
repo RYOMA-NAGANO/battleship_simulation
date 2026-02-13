@@ -10,7 +10,7 @@ class TextPlayerTest {
     private TextPlayer createTextPlayer(int w, int h, String inputData, OutputStream bytes) {
         BufferedReader input = new BufferedReader(new StringReader(inputData));
         PrintStream output = new PrintStream(bytes, true);
-        Board<Character> board = new BattleShipBoard<>(w, h);
+        Board<Character> board = new BattleShipBoard<>(w, h, 'X');
         V1ShipFactory shipFactory = new V1ShipFactory();
         return new TextPlayer("A", board, input, output, shipFactory);
     }
@@ -67,7 +67,7 @@ class TextPlayerTest {
                         "K2V\n";
         ByteArrayOutputStream bytes = new ByteArrayOutputStream();
         TextPlayer player = createTextPlayer(10, 20, input, bytes);
-        BoardTextView empty = new BoardTextView(new BattleShipBoard<Character>(10, 20));
+        BoardTextView empty = new BoardTextView(new BattleShipBoard<Character>(10, 20, 'X'));
         String expectedEmptyBoardString = empty.displayMyOwnBoard();
         player.doPlacementPhase();
         String actualOutput = bytes.toString();

@@ -1,5 +1,7 @@
 package edu.duke.rn176.battleship;
 
+import java.util.function.Function;
+
 /**
  * This class handles textual display of
  * a Board (i.e., converting it to a string to show
@@ -50,7 +52,7 @@ public class BoardTextView {
      *
      * @return String that shows our board
      */
-    public String displayMyOwnBoard() {
+    public String displayAnyBoard(Function<Coordinate, Character> getSquareFn) {
         String header = makeHeader();
         StringBuilder result = new StringBuilder();
         result.append(header);
@@ -63,7 +65,7 @@ public class BoardTextView {
                     result.append('|');
                 }
                 Coordinate where = new Coordinate(row, col);
-                Character c = toDisplay.whatIsAt(where);
+                Character c = getSquareFn.apply(where);
                 result.append(c == null ? ' ' : c);
             }
             result.append(' ');
@@ -73,5 +75,11 @@ public class BoardTextView {
         result.append(header);
         return result.toString();
     }
+    public String displayMyOwnBoard() {
+        return displayAnyBoard((c) -> toDisplay.whatIsAtForSelf(c));
+    }
 
+    public String displayEnemyBoard() {
+        return displayAnyBoard((c) -> toDisplay.whatIsAtForEnemy(c));
+    }
 }
