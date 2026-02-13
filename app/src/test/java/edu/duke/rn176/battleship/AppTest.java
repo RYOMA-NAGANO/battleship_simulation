@@ -15,7 +15,6 @@ import java.io.*;
 import static org.junit.jupiter.api.Assertions.*;
 
 class AppTest {
-    @Disabled
     @Test
     @ResourceLock(value = Resources.SYSTEM_OUT, mode = ResourceAccessMode.READ_WRITE)
     void test_main() throws IOException {
