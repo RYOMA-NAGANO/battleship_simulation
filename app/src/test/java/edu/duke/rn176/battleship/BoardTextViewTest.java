@@ -95,6 +95,30 @@ public class BoardTextViewTest {
 
         assertEquals(expected, view.displayEnemyBoard());
     }
+    @Test
+    public void test_displayMyBoardWithEnemyBoard() {
+        BattleShipBoard<Character> myBoard = new BattleShipBoard<>(4, 3, 'X');
+        BattleShipBoard<Character> enemyBoard = new BattleShipBoard<>(4, 3, 'X');
+        V1ShipFactory f = new V1ShipFactory();
+
+        myBoard.tryAddShip(f.makeDestroyer(new Placement("A1V")));
+        enemyBoard.tryAddShip(f.makeDestroyer(new Placement("A1V")));
+
+        enemyBoard.fireAt(new Coordinate(0, 0));
+        enemyBoard.fireAt(new Coordinate(0, 1));
+
+        BoardTextView myBoardView = new BoardTextView(myBoard);
+        BoardTextView enemyBoardView = new BoardTextView(enemyBoard);
+        String out = myBoardView.displayMyBoardWithEnemyNextToIt(enemyBoardView, "Your ocean", "Player B's ocean");
+        String[] myLines = myBoardView.displayMyOwnBoard().split("\n");
+        String[] enemyLines = enemyBoardView.displayEnemyBoard().split("\n");
+        int w = myBoard.getWidth();
+        int spaceBetweenBoard = (2 * w + 19) - (2 * w + 3);
+        String expected = myLines[0] + " ".repeat(spaceBetweenBoard) + enemyLines[0];
+        assertTrue(out.contains(expected));
+        assertTrue(enemyBoardView.displayEnemyBoard().contains("A X|d| |  A"));
+    }
+
 
 }
 

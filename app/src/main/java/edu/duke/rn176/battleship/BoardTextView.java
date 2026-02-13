@@ -75,6 +75,7 @@ public class BoardTextView {
         result.append(header);
         return result.toString();
     }
+
     public String displayMyOwnBoard() {
         return displayAnyBoard((c) -> toDisplay.whatIsAtForSelf(c));
     }
@@ -82,4 +83,46 @@ public class BoardTextView {
     public String displayEnemyBoard() {
         return displayAnyBoard((c) -> toDisplay.whatIsAtForEnemy(c));
     }
+
+    public String displayMyBoardWithEnemyNextToIt(BoardTextView enemyView, String myHeader, String enemyHeader) {
+
+        // give us array of all lines
+        String[] myBoard = this.displayMyOwnBoard().split("\n");
+        String[] enemyBoard = enemyView.displayEnemyBoard().split("\n");
+
+        int n = myBoard.length;
+
+        int width = toDisplay.getWidth();
+        // A board of width W takes up 2*W+3 characters
+        int first = 2 * width + 3;
+        // the second board start at column number 2*W+19
+        int second = 2 * width + 19;
+        // space between two boards
+        int spaceBetween = second - first;
+
+        // first header starts at column number 5
+        int myHeaderStart = 5;
+        // second starts at 2*W+22
+        int enemyHeaderStart = 2 * width + 22;
+        StringBuilder sb = new StringBuilder();
+        // .repeat helps repeat the character
+        sb.append(" ".repeat(myHeaderStart));
+        sb.append(myHeader);
+        // 2 * width + 22 - (5 + myHeader.length()) will get space between two headers
+        int spacesBetweenHeaders = enemyHeaderStart - (myHeaderStart + myHeader.length());
+        sb.append(" ".repeat(spacesBetweenHeaders));
+        sb.append(enemyHeader);
+        sb.append("\n");
+        sb.append("\n");
+        // header done, start with actual board
+        // append my board row, append space, append enemy board row, do new line and then we're done
+        for (int i = 0; i < n; i++) {
+            sb.append(myBoard[i]);
+            sb.append(" ".repeat(spaceBetween));
+            sb.append(enemyBoard[i]);
+            sb.append("\n");
+        }
+        return sb.toString();
+    }
+
 }
