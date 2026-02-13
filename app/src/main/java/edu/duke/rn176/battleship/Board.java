@@ -13,5 +13,7 @@ public interface Board<T> {
     public T whatIsAtForEnemy(Coordinate where);
 
     public Ship<T> fireAt(Coordinate where);
+
+    public boolean checkLost();
 }
 

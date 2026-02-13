@@ -92,6 +92,16 @@ public class BattleShipBoardTest {
         board.tryAddShip(s);
         assertNull(board.fireAt(new Coordinate(3, 3)));
     }
-
+    @Test
+    public void test_checkLost(){
+        BattleShipBoard<Character> board = new BattleShipBoard<>(5, 5, 'X');
+        V1ShipFactory factory = new V1ShipFactory();
+        Ship<Character> s = factory.makeSubmarine(new Placement("A0V"));
+        board.tryAddShip(s);
+        board.fireAt(new Coordinate(0, 0));
+        assertFalse(board.checkLost());
+        board.fireAt(new Coordinate(1, 0));
+        assertTrue(board.checkLost());
+    }
 
 }

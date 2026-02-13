@@ -42,7 +42,7 @@ public class BattleShipBoard<T> implements Board<T> {
         this.height = h;
         this.myShips = new ArrayList<Ship<T>>();
         this.placementChecker = placementChecker;
-        this.enemyMisses =  new HashSet<>();
+        this.enemyMisses = new HashSet<>();
         this.missInfo = missInfo;
     }
 
@@ -75,8 +75,9 @@ public class BattleShipBoard<T> implements Board<T> {
         if (!isSelf && enemyMisses.contains(where)) {
             return missInfo;
         }
-            return null;
+        return null;
     }
+
     @Override
     public T whatIsAtForSelf(Coordinate where) {
         return whatIsAt(where, true);
@@ -86,8 +87,10 @@ public class BattleShipBoard<T> implements Board<T> {
     public T whatIsAtForEnemy(Coordinate where) {
         return whatIsAt(where, false);
     }
+
     /**
      * search for any ship that occupies coordinate c,if hit, record and return it, if not, record miss
+     *
      * @param where coordinate where ship occupied
      * @return null if not hit, ship if hit.
      */
@@ -102,4 +105,12 @@ public class BattleShipBoard<T> implements Board<T> {
         return null;
     }
 
+    public boolean checkLost() {
+        for (Ship<T> s : myShips) {
+            if (!s.isSunk()) {
+                return false;
+            }
+        }
+        return true;
+    }
 }
