@@ -31,6 +31,27 @@ public class App {
         player2.doPlacementPhase();
     }
 
+    public void doAttackingPhase() throws IOException {
+        Board<Character> a1 = player1.getBoard();
+        Board<Character> b2 = player2.getBoard();
+
+        BoardTextView p1EnemyView = new BoardTextView(b2);
+        BoardTextView p2EnemyView = new BoardTextView(a1);
+
+        while (true) {
+            player1.playOneTurn(b2, p1EnemyView, "Your ocean", "Player B's ocean");
+            if (b2.checkLost()) {
+                System.out.println("Player A won!");
+                return;
+            }
+
+            player2.playOneTurn(a1, p2EnemyView, "Your ocean", "Player A's ocean");
+            if (a1.checkLost()) {
+                System.out.println("Player B won!");
+                return;
+            }
+        }
+    }
     /**
      * main for running game
      */
@@ -44,6 +65,7 @@ public class App {
 
         App app = new App(p1, p2);
         app.doPlacementPhase();
+        app.doAttackingPhase();
     }
 
 }

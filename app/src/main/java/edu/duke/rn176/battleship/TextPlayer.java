@@ -40,7 +40,9 @@ public class TextPlayer {
         setupShipCreationMap();
         setupShipCreationList();
     }
-
+    public Board<Character> getBoard() {
+        return theBoard;
+    }
     /**
      * setup ship's map using lambda
      */
@@ -128,5 +130,29 @@ public class TextPlayer {
             doOnePlacement(s, f);
         }
     }
+
+    public void playOneTurn(Board<Character> enemyBoard,
+                            BoardTextView enemyView,
+                            String myHeader,
+                            String enemyHeader) throws IOException {
+
+        out.print(view.displayMyBoardWithEnemyNextToIt(enemyView, myHeader, enemyHeader));
+
+        Coordinate target;
+        while (true) {
+            out.println("Player " + name + ", where would you like to fire at?");
+            String s = inputReader.readLine();
+            target = new Coordinate(s);
+            break;
+        }
+
+        Ship<Character> hit = enemyBoard.fireAt(target);
+        if (hit == null) {
+            out.println("You missed!");
+        } else {
+            out.println("You hit a " + hit.getName() + "!");
+        }
+    }
+
 
 }

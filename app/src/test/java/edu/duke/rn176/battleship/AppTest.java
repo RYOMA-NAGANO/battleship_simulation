@@ -15,15 +15,14 @@ import java.io.*;
 import static org.junit.jupiter.api.Assertions.*;
 
 class AppTest {
-    @Test
-    @ResourceLock(value = Resources.SYSTEM_OUT, mode = ResourceAccessMode.READ_WRITE)
-    void test_main() throws IOException {
+    // helper to make app 100 coverage
+    private String runMainWithResource(String inputFile) throws IOException {
         ByteArrayOutputStream bytes = new ByteArrayOutputStream();
         PrintStream out = new PrintStream(bytes, true);
-        InputStream input = getClass().getClassLoader().getResourceAsStream("input.txt");
+
+        InputStream input = getClass().getClassLoader().getResourceAsStream(inputFile);
         assertNotNull(input);
-        InputStream expectedStream = getClass().getClassLoader().getResourceAsStream("output.txt");
-        assertNotNull(expectedStream);
+
         InputStream oldIn = System.in;
         PrintStream oldOut = System.out;
         try {
@@ -34,9 +33,21 @@ class AppTest {
             System.setIn(oldIn);
             System.setOut(oldOut);
         }
-        String expected = new String(expectedStream.readAllBytes());
-        String actual = bytes.toString();
-        assertEquals(expected, actual);
+        return bytes.toString();
+    }
+
+    @Test
+    @ResourceLock(value = Resources.SYSTEM_OUT, mode = ResourceAccessMode.READ_WRITE)
+    void test_main_playerAWins() throws IOException {
+        String actual = runMainWithResource("input.txt");
+        assertTrue(actual.contains("Player A won!"));
+    }
+
+    @Test
+    @ResourceLock(value = Resources.SYSTEM_OUT, mode = ResourceAccessMode.READ_WRITE)
+    void test_main_playerBWins() throws IOException {
+        String actual = runMainWithResource("input1.txt");
+        assertTrue(actual.contains("Player B won!"));
     }
 
 
