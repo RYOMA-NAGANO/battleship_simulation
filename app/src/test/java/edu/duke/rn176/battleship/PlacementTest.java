@@ -4,7 +4,13 @@ import org.junit.jupiter.api.Test;
 
 import static org.junit.jupiter.api.Assertions.*;
 
+/**
+ * Unit tests for Placement
+ */
 class PlacementTest {
+    /**
+     * test orientation is normalized to uppercase
+     */
     @Test
     public void test_uppercases_orientation() {
         Coordinate c1 = new Coordinate(0, 0);
@@ -14,6 +20,9 @@ class PlacementTest {
         assertEquals(p1, p2);
     }
 
+    /**
+     * test equals behavior
+     */
     @Test
     public void test_equals() {
         Placement p1 = new Placement(new Coordinate(0, 0), 'v');
@@ -28,12 +37,18 @@ class PlacementTest {
         assertNotEquals(p1, "(0, 0)V");
     }
 
+    /**
+     * test toString format
+     */
     @Test
     public void test_toString() {
         Placement p1 = new Placement(new Coordinate(0, 0), 'V');
         assertEquals("(0, 0)V", p1.toString());
     }
 
+    /**
+     * test hashCode
+     */
     @Test
     public void test_hashcode() {
         Placement p1 = new Placement(new Coordinate(0, 0), 'V');
@@ -44,6 +59,9 @@ class PlacementTest {
         assertNotEquals(p1.hashCode(), p2.hashCode());
     }
 
+    /**
+     * test valid string constructor cases
+     */
     @Test
     public void test_string_constructor_valid_cases() {
         Placement p = new Placement("A0V");
@@ -55,6 +73,9 @@ class PlacementTest {
         assertEquals('H', p2.getOrientation());
     }
 
+    /**
+     * test invalid string constructor cases
+     */
     @Test
     public void test_string_constructor_error_cases() {
         assertThrows(IllegalArgumentException.class, () -> new Placement("A0"));

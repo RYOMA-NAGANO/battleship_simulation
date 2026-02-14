@@ -2,6 +2,11 @@ package edu.duke.rn176.battleship;
 
 import java.util.HashMap;
 
+/**
+ * Basic ship implementation that tracks hit status per occupied coordinate
+ *
+ * @param <T> the display information type
+ */
 public abstract class BasicShip<T> implements Ship<T> {
 
     protected HashMap<Coordinate, Boolean> myPieces;
@@ -11,8 +16,9 @@ public abstract class BasicShip<T> implements Ship<T> {
     /**
      * Constructor for a ship given ships' occupied coordinates and displayed information
      *
-     * @param where         Iterable of ships' occupied coordinates
-     * @param myDisplayInfo displayed information
+     * @param where            Iterable of all coordinates occupied by this ship
+     * @param myDisplayInfo    display behavior for the starting player
+     * @param enemyDisplayInfo display behavior for the opponent
      */
     public BasicShip(Iterable<Coordinate> where, ShipDisplayInfo<T> myDisplayInfo, ShipDisplayInfo<T> enemyDisplayInfo) {
         this.myPieces = new HashMap<>();
@@ -24,9 +30,9 @@ public abstract class BasicShip<T> implements Ship<T> {
     }
 
     /**
-     * helper to check if coordinate in this ship
+     * helper to ensure that the given coordinate is part of this ship
      *
-     * @param c coordinate given
+     * @param c coordinate to validate
      */
     protected void checkCoordinateInThisShip(Coordinate c) {
         if (!myPieces.containsKey(c)) {
@@ -35,9 +41,10 @@ public abstract class BasicShip<T> implements Ship<T> {
     }
 
     /**
+     * Checks whether this ship occupies the given coordinate
      *
-     * @param where is the Coordinate to check if this Ship occupies
-     * @return true if this ship occupies the given coordinate, false if not occupied
+     * @param where the Coordinate to check if this Ship occupies
+     * @return true if occupied, otherwise false
      */
     @Override
     public boolean occupiesCoordinates(Coordinate where) {
@@ -45,10 +52,11 @@ public abstract class BasicShip<T> implements Ship<T> {
     }
 
     /**
-     * display information based on where it is
+     * Returns display info at a coordinate, using either the owner's view or enemy view rules
      *
-     * @param where is the coordinate to return information for
-     * @return the info at given location
+     * @param where  is the coordinate to return information for
+     * @param myShip true if is on owner's board; false if for enemy board
+     * @return display information at that place
      */
     @Override
     public T getDisplayInfoAt(Coordinate where, boolean myShip) {
@@ -59,7 +67,7 @@ public abstract class BasicShip<T> implements Ship<T> {
     }
 
     /**
-     * Ship is sunk if ALL pieces have been hit
+     * A ship is sunk if and only if all its occupied coordinates have been hit
      *
      * @return true if sunk, false if not
      */
@@ -85,6 +93,7 @@ public abstract class BasicShip<T> implements Ship<T> {
     }
 
     /**
+     * Checks whether this ship was hit at the specified coordinate
      *
      * @param where is the coordinates to check.
      * @return whether this ship was hit at the given coordinate
@@ -96,8 +105,9 @@ public abstract class BasicShip<T> implements Ship<T> {
     }
 
     /**
+     * Returns all coordinates occupied by this ship
      *
-     * @return all the coordinates occupied by this ship
+     * @return iterable over occupied coordinates
      */
     @Override
     public Iterable<Coordinate> getCoordinates() {

@@ -14,8 +14,16 @@ import java.io.*;
 
 import static org.junit.jupiter.api.Assertions.*;
 
+/**
+ * Integration tests for App.main
+ */
 class AppTest {
-    // helper to make app 100 coverage
+    /**
+     *
+     * @param inputFile Run App.main using a resource file as stdin and capture stdout output
+     * @return the captured output
+     * @throws IOException iO fails
+     */
     private String runMainWithResource(String inputFile) throws IOException {
         ByteArrayOutputStream bytes = new ByteArrayOutputStream();
         PrintStream out = new PrintStream(bytes, true);
@@ -36,6 +44,11 @@ class AppTest {
         return bytes.toString();
     }
 
+    /**
+     * With input.txt, assert that Player A win message appears
+     *
+     * @throws IOException IO fails
+     */
     @Test
     @ResourceLock(value = Resources.SYSTEM_OUT, mode = ResourceAccessMode.READ_WRITE)
     void test_main_playerAWins() throws IOException {
@@ -43,6 +56,11 @@ class AppTest {
         assertTrue(actual.contains("Player A won!"));
     }
 
+    /**
+     * With input1.txt, assert that Player B win message appears
+     *
+     * @throws IOException IO fails
+     */
     @Test
     @ResourceLock(value = Resources.SYSTEM_OUT, mode = ResourceAccessMode.READ_WRITE)
     void test_main_playerBWins() throws IOException {

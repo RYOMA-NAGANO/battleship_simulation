@@ -4,11 +4,17 @@ import org.junit.jupiter.api.Test;
 
 import static org.junit.jupiter.api.Assertions.*;
 
+/**
+ * Unit tests for NoCollisionRuleChecker
+ */
 class NoCollisionRuleCheckerTest {
+    /**
+     * test no collision returns null
+     */
     @Test
     void test_noCollision() {
         NoCollisionRuleChecker<Character> checker = new NoCollisionRuleChecker<>(null);
-        BattleShipBoard<Character> board = new BattleShipBoard<>(5, 5, 'X',checker);
+        BattleShipBoard<Character> board = new BattleShipBoard<>(5, 5, 'X', checker);
         V1ShipFactory factory = new V1ShipFactory();
         Ship<Character> ship1 = factory.makeBattleship(new Placement(new Coordinate(1, 2), 'V'));
         board.tryAddShip(ship1);
@@ -16,10 +22,13 @@ class NoCollisionRuleCheckerTest {
         assertNull(checker.checkPlacement(ship2, board));
     }
 
+    /**
+     * test collision returns overlap message
+     */
     @Test
     void test_isCollision() {
         NoCollisionRuleChecker<Character> checker = new NoCollisionRuleChecker<>(null);
-        BattleShipBoard<Character> board = new BattleShipBoard<>(5, 5,'X', checker);
+        BattleShipBoard<Character> board = new BattleShipBoard<>(5, 5, 'X', checker);
         V1ShipFactory factory = new V1ShipFactory();
         Ship<Character> ship1 = factory.makeBattleship(new Placement(new Coordinate(1, 1), 'V'));
         board.tryAddShip(ship1);
@@ -27,10 +36,13 @@ class NoCollisionRuleCheckerTest {
         assertEquals("That placement is invalid: the ship overlaps another ship.", checker.checkPlacement(ship2, board));
     }
 
+    /**
+     * Tests NoCollision then InBounds
+     */
     @Test
     void test_combinedRule() {
         NoCollisionRuleChecker<Character> checker = new NoCollisionRuleChecker<>(new InBoundsRuleChecker<>(null));
-        BattleShipBoard<Character> board = new BattleShipBoard<>(5, 5, 'X',checker);
+        BattleShipBoard<Character> board = new BattleShipBoard<>(5, 5, 'X', checker);
         V1ShipFactory factory = new V1ShipFactory();
         // place a valid ship
         Ship<Character> ship1 = factory.makeBattleship(new Placement(new Coordinate(1, 1), 'V'));

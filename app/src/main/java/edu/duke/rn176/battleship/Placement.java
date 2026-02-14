@@ -2,6 +2,10 @@ package edu.duke.rn176.battleship;
 
 import java.util.Objects;
 
+/**
+ * Represents a placement instruction
+ *
+ */
 public class Placement {
     private final Coordinate where;
     private final char orientation;
@@ -58,10 +62,10 @@ public class Placement {
     }
 
     /**
-     * Equality override
+     * Placements are equal if they are the same class and have equal where+orientation
      *
-     * @param o input object
-     * @return true if equal, false or not
+     * @param o other object
+     * @return true if equal, false otherwise
      */
     @Override
     public boolean equals(Object o) {

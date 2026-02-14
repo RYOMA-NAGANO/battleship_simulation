@@ -1,5 +1,8 @@
 package edu.duke.rn176.battleship;
 
+/**
+ * Ship factory
+ */
 public class V1ShipFactory implements AbstractShipFactory<Character> {
     /**
      *

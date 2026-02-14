@@ -4,7 +4,17 @@ import static org.junit.jupiter.api.Assertions.*;
 
 import org.junit.jupiter.api.Test;
 
+/**
+ * Unit tests for BoardTextView
+ */
 public class BoardTextViewTest {
+    /**
+     * helper for empty board tests
+     * @param w width
+     * @param h height
+     * @param expectedHeader expected header string
+     * @param expectedBody expected body string
+     */
     private void emptyBoardHelper(int w, int h, String expectedHeader, String expectedBody) {
         Board b1 = new BattleShipBoard(w, h, 'X');
         BoardTextView view = new BoardTextView(b1);
@@ -13,6 +23,9 @@ public class BoardTextViewTest {
         assertEquals(expected, view.displayMyOwnBoard());
     }
 
+    /**
+     * test empty 2x2 display
+     */
     @Test
     public void test_display_empty_2by2() {
         String expectedHeader = "  0|1\n";
@@ -22,6 +35,9 @@ public class BoardTextViewTest {
         emptyBoardHelper(2, 2, expectedHeader, expectedBody);
     }
 
+    /**
+     * test empty 3x2 display
+     */
     @Test
     public void test_display_empty_3by2() {
         String header = "  0|1|2\n";
@@ -30,22 +46,39 @@ public class BoardTextViewTest {
         emptyBoardHelper(3, 2, header, body);
     }
 
+    /**
+     * test empty 3x5 display
+     */
     @Test
     public void test_display_empty_3by5() {
         String header = "  0|1|2\n";
         String body =
-                "A  | |  A\n" + "B  | |  B\n" + "C  | |  C\n" + "D  | |  D\n" + "E  | |  E\n";
+                "A  | |  A\n" +
+                "B  | |  B\n" +
+                "C  | |  C\n" +
+                "D  | |  D\n" +
+                "E  | |  E\n";
         emptyBoardHelper(3, 5, header, body);
     }
 
+    /**
+     * test empty 5x5 display
+     */
     @Test
     public void test_display_empty_5by5() {
         String header = "  0|1|2|3|4\n";
         String body =
-                "A  | | | |  A\n" + "B  | | | |  B\n" + "C  | | | |  C\n" + "D  | | | |  D\n" + "E  | | | |  E\n";
+                "A  | | | |  A\n" +
+                "B  | | | |  B\n" +
+                "C  | | | |  C\n" +
+                "D  | | | |  D\n" +
+                "E  | | | |  E\n";
         emptyBoardHelper(5, 5, header, body);
     }
 
+    /**
+     * Verify BoardTextView rejects boards larger than 10x26
+     */
     @Test
     public void test_invalid_board_size() {
         Board<Character> wideBoard = new BattleShipBoard<>(11, 20, 'X');
@@ -54,13 +87,15 @@ public class BoardTextViewTest {
         assertThrows(IllegalArgumentException.class, () -> new BoardTextView(tallBoard));
     }
 
+    /**
+     * Verify displayMyOwnBoard renders ships after placement
+     */
     @Test
     public void test_board_with_ships() {
         BattleShipBoard<Character> b = new BattleShipBoard<>(4, 3, 'X');
         b.tryAddShip(new RectangleShip<>(new Coordinate(0, 1), 's', '*'));
         BoardTextView view = new BoardTextView(b);
-        String expected =
-                "  0|1|2|3\n" +
+        String expected = "  0|1|2|3\n" +
                         "A  |s| |  A\n" +
                         "B  | | |  B\n" +
                         "C  | | |  C\n" +
@@ -70,14 +105,17 @@ public class BoardTextViewTest {
         b.tryAddShip(new RectangleShip<>(new Coordinate(2, 2), 's', '*'));
         String expected1 =
                 "  0|1|2|3\n" +
-                        "A  |s| |  A\n" +
-                        "B  | | |  B\n" +
-                        "C  | |s|  C\n" +
-                        "  0|1|2|3\n";
+                "A  |s| |  A\n" +
+                "B  | | |  B\n" +
+                "C  | |s|  C\n" +
+                "  0|1|2|3\n";
 
         assertEquals(expected1, view.displayMyOwnBoard());
     }
 
+    /**
+     * Verify enemy view shows only hits and misses
+     */
     @Test
     public void test_displayEnemyBoard() {
         BattleShipBoard<Character> b = new BattleShipBoard<>(4, 3, 'X');
@@ -95,6 +133,10 @@ public class BoardTextViewTest {
 
         assertEquals(expected, view.displayEnemyBoard());
     }
+
+    /**
+     * Verify side-by-side display formatting
+     */
     @Test
     public void test_displayMyBoardWithEnemyBoard() {
         BattleShipBoard<Character> myBoard = new BattleShipBoard<>(4, 3, 'X');

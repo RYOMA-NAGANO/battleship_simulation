@@ -9,6 +9,10 @@ import java.util.Collections;
 import java.util.HashMap;
 import java.util.function.Function;
 
+/**
+ * Implements a text player for Battleship.
+ *
+ */
 public class TextPlayer {
     private final String name;
     private final Board<Character> theBoard;
@@ -20,7 +24,7 @@ public class TextPlayer {
     private final HashMap<String, Function<Placement, Ship<Character>>> shipCreationFns;
 
     /**
-     * Constructor for variable
+     * Constructs a text player.
      *
      * @param name        player name
      * @param theBoard    player's board
@@ -40,11 +44,18 @@ public class TextPlayer {
         setupShipCreationMap();
         setupShipCreationList();
     }
+
+    /**
+     * Returns this player's own board.
+     *
+     * @return the board owned by this player
+     */
     public Board<Character> getBoard() {
         return theBoard;
     }
+
     /**
-     * setup ship's map using lambda
+     * Initializes the mapping from ship name strings to ship-construction functions
      */
     protected void setupShipCreationMap() {
         shipCreationFns.put("Submarine", (p) -> shipFactory.makeSubmarine(p));
@@ -54,7 +65,7 @@ public class TextPlayer {
     }
 
     /**
-     * setup ship we want to add in list
+     * Initializes the ordered list of ships that must be placed in placement phas
      */
     protected void setupShipCreationList() {
         shipsToPlace.addAll(Collections.nCopies(2, "Submarine"));
@@ -80,9 +91,11 @@ public class TextPlayer {
     }
 
     /**
-     * place one ship
+     * Places one ship of the specified type
      *
-     * @throws IOException if read fails
+     * @param shipName ship name
+     * @param createFn function that creates the ship
+     * @throws IOException if input reading fails
      */
     public void doOnePlacement(String shipName, Function<Placement, Ship<Character>> createFn) throws IOException {
         while (true) {
@@ -96,8 +109,7 @@ public class TextPlayer {
                     return;
                 }
                 out.println(problem);
-            }
-            catch (IllegalArgumentException e) {
+            } catch (IllegalArgumentException e) {
                 out.println("That placement is invalid: it does not have the correct format.");
             }
         }

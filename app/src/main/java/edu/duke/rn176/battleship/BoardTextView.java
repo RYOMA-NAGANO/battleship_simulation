@@ -76,14 +76,32 @@ public class BoardTextView {
         return result.toString();
     }
 
+    /**
+     * Displays the player's own board.
+     *
+     * @return the player's board
+     */
     public String displayMyOwnBoard() {
         return displayAnyBoard((c) -> toDisplay.whatIsAtForSelf(c));
     }
 
+    /**
+     * Displays the enemy board.
+     *
+     * @return the enemy view of the board
+     */
     public String displayEnemyBoard() {
         return displayAnyBoard((c) -> toDisplay.whatIsAtForEnemy(c));
     }
 
+    /**
+     * Displays the player's own board side-by-side with the enemy board view.
+     *
+     * @param enemyView   a BoardTextView created from the enemy board
+     * @param myHeader    label shown above the player's board
+     * @param enemyHeader label shown above the enemy board
+     * @return a formatted string containing both boards side-by-side
+     */
     public String displayMyBoardWithEnemyNextToIt(BoardTextView enemyView, String myHeader, String enemyHeader) {
 
         // give us array of all lines

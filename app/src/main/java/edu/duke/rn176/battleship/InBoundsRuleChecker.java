@@ -1,16 +1,26 @@
 package edu.duke.rn176.battleship;
 
+/**
+ * Placement rule checker that ensures all ship coordinates are within board bounds
+ *
+ * @param <T> board display type
+ */
 public class InBoundsRuleChecker<T> extends PlacementRuleChecker<T> {
-
+    /**
+     * Constructs an in-bounds checker with a next checker in the chain
+     *
+     * @param next next rule checker
+     */
     public InBoundsRuleChecker(PlacementRuleChecker<T> next) {
         super(next);
     }
 
     /**
+     * Checks this rule: every occupied coordinate must satisfy
      *
      * @param theShip  the ship being placed
      * @param theBoard the board we are placing on
-     * @return null if nothing violated, return rules if violated some rules
+     * @return null if rule passes; otherwise an error message
      */
     @Override
     protected String checkMyRule(Ship<T> theShip, Board<T> theBoard) {

@@ -4,7 +4,13 @@ import org.junit.jupiter.api.Test;
 
 import static org.junit.jupiter.api.Assertions.*;
 
+/**
+ * Unit tests for Coordinate
+ */
 class CoordinateTest {
+    /**
+     * test equals
+     */
     @Test
     public void test_equals() {
         Coordinate c1 = new Coordinate(1, 2);
@@ -19,6 +25,9 @@ class CoordinateTest {
         assertNotEquals(c1, "(1, 2)"); // different types
     }
 
+    /**
+     * test hashCode
+     */
     @Test
     public void test_hashCode() {
         Coordinate c1 = new Coordinate(1, 2);
@@ -30,12 +39,18 @@ class CoordinateTest {
         assertNotEquals(c1.hashCode(), c4.hashCode());
     }
 
+    /**
+     * test toString
+     */
     @Test
     public void test_toString() {
         Coordinate c = new Coordinate(2, 3);
         assertEquals("(2, 3)", c.toString());
     }
 
+    /**
+     * test string constructor valid cases
+     */
     @Test
     void test_string_constructor_valid_cases() {
         Coordinate c1 = new Coordinate("B3");
@@ -53,6 +68,9 @@ class CoordinateTest {
 
     }
 
+    /**
+     * test string constructor invalid cases
+     */
     @Test
     public void test_string_constructor_error_cases() {
         assertThrows(IllegalArgumentException.class, () -> new Coordinate("00"));

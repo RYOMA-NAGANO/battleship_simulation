@@ -6,7 +6,13 @@ import java.util.HashSet;
 
 import static org.junit.jupiter.api.Assertions.*;
 
+/**
+ * Unit tests for RectangleShip
+ */
 class RectangleShipTest {
+    /**
+     * test makeCoords returns correct rectangle coordinates
+     */
     @Test
     void test_makeCoords() {
         HashSet<Coordinate> actual = RectangleShip.makeCoords(new Coordinate(1, 2), 2, 3);
@@ -20,6 +26,9 @@ class RectangleShipTest {
         assertEquals(expected, actual);
     }
 
+    /**
+     * test occupiesCoordinates
+     */
     @Test
     void test_occupies() {
         RectangleShip<Character> s = new RectangleShip<>("submarine", new Coordinate(1, 2), 2, 3, 's', '*');
@@ -29,6 +38,9 @@ class RectangleShipTest {
         assertFalse(s.occupiesCoordinates(new Coordinate(1, 4)));
     }
 
+    /**
+     * Test hit recording, display changes, and sunk logic
+     */
     @Test
     void test_recordHitAt_and_wasHitAt_and_display_and_isSunk() {
         RectangleShip<Character> s = new RectangleShip<>("submarine", new Coordinate(1, 2), 2, 3, 's', '*');
@@ -49,6 +61,9 @@ class RectangleShipTest {
         assertEquals('*', s.getDisplayInfoAt(new Coordinate(1, 2), true));
     }
 
+    /**
+     * test occupiesCoordinates
+     */
     @Test
     void test_occupiesCoordinates() {
         RectangleShip<Character> s = new RectangleShip<>("submarine", new Coordinate(1, 2), 2, 3, 's', '*');
@@ -56,6 +71,9 @@ class RectangleShipTest {
         assertFalse(s.occupiesCoordinates(new Coordinate(1, 4)));
     }
 
+    /**
+     * test getCoordinates
+     */
     @Test
     void test_getCoordinates() {
         RectangleShip<Character> s = new RectangleShip<>("submarine", new Coordinate(1, 2), 2, 3, 's', '*');

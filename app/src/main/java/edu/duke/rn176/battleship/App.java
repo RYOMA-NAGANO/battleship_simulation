@@ -5,7 +5,9 @@ package edu.duke.rn176.battleship;
 
 import java.io.*;
 
-
+/**
+ * Top Level game driver for our battleship game
+ */
 public class App {
     // two players
     private final TextPlayer player1;
@@ -23,14 +25,18 @@ public class App {
     }
 
     /**
-     * do entire phase for two players
-     *
+     * Runs the placement phase for both players.
      */
     public void doPlacementPhase() throws IOException {
         player1.doPlacementPhase();
         player2.doPlacementPhase();
     }
 
+    /**
+     * Runs the attacking phase until one player loses
+     *
+     * @throws IOException if reading input fails
+     */
     public void doAttackingPhase() throws IOException {
         Board<Character> a1 = player1.getBoard();
         Board<Character> b2 = player2.getBoard();
@@ -52,8 +58,9 @@ public class App {
             }
         }
     }
+
     /**
-     * main for running game
+     * Program's entry point. Creates the boards, factory, players, and then runs the game
      */
     public static void main(String[] args) throws IOException {
         Board<Character> b1 = new BattleShipBoard<>(10, 20, 'X');

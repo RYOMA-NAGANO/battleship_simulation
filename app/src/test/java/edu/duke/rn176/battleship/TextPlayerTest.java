@@ -6,7 +6,19 @@ import java.io.*;
 
 import static org.junit.jupiter.api.Assertions.*;
 
+/**
+ * Unit tests for TextPlayer
+ */
 class TextPlayerTest {
+    /**
+     * Construct a TextPlayer
+     *
+     * @param w         board width
+     * @param h         board height
+     * @param inputData input text
+     * @param bytes     output stream
+     * @return constructed TextPlayer
+     */
     private TextPlayer createTextPlayer(int w, int h, String inputData, OutputStream bytes) {
         BufferedReader input = new BufferedReader(new StringReader(inputData));
         PrintStream output = new PrintStream(bytes, true);
@@ -15,6 +27,11 @@ class TextPlayerTest {
         return new TextPlayer("A", board, input, output, shipFactory);
     }
 
+    /**
+     * test readPlacement prompt and parsing
+     *
+     * @throws IOException IO fails
+     */
     @Test
     public void test_readPlacement() throws IOException {
         ByteArrayOutputStream bytes = new ByteArrayOutputStream();
@@ -34,6 +51,11 @@ class TextPlayerTest {
         }
     }
 
+    /**
+     * test doOnePlacement outputs updated board
+     *
+     * @throws IOException IO fails
+     */
     @Test
     public void test_doOnePlacement() throws IOException {
         ByteArrayOutputStream bytes = new ByteArrayOutputStream();
@@ -52,19 +74,23 @@ class TextPlayerTest {
         assertEquals(expected, bytes.toString());
     }
 
+    /**
+     * test doPlacementPhase output contains empty board and prompts for different ship types
+     *
+     * @throws IOException IO fails
+     */
     @Test
     public void test_doPlacementPhase() throws IOException {
-        String input =
-                "A0V\n" +
-                        "A2V\n" +
-                        "C0V\n" +
-                        "C2V\n" +
-                        "C4V\n" +
-                        "F0V\n" +
-                        "F2V\n" +
-                        "F4V\n" +
-                        "K0V\n" +
-                        "K2V\n";
+        String input = "A0V\n" +
+                "A2V\n" +
+                "C0V\n" +
+                "C2V\n" +
+                "C4V\n" +
+                "F0V\n" +
+                "F2V\n" +
+                "F4V\n" +
+                "K0V\n" +
+                "K2V\n";
         ByteArrayOutputStream bytes = new ByteArrayOutputStream();
         TextPlayer player = createTextPlayer(10, 20, input, bytes);
         BoardTextView empty = new BoardTextView(new BattleShipBoard<Character>(10, 20, 'X'));
@@ -78,25 +104,39 @@ class TextPlayerTest {
         assertTrue(actualOutput.contains("Player A where do you want to place a Battleship?"));
 
     }
+
+    /**
+     * test EOF
+     */
     @Test
     void test_readPlacement_EOF() {
         ByteArrayOutputStream bytes = new ByteArrayOutputStream();
         TextPlayer player = createTextPlayer(4, 3, "", bytes);
         assertThrows(EOFException.class, () -> player.readPlacement(""));
     }
+
+    /**
+     * test invalid placement format triggers an error message
+     */
     @Test
     void test_doOnePlacement_invalidOrientation() {
         ByteArrayOutputStream bytes = new ByteArrayOutputStream();
         V1ShipFactory factory = new V1ShipFactory();
         TextPlayer player = createTextPlayer(4, 3, "A0Q\n", bytes);
 
-        assertThrows(EOFException.class, () -> {player.doOnePlacement("Destroyer", (p) -> factory.makeDestroyer(p));});
+        assertThrows(EOFException.class, () -> {
+            player.doOnePlacement("Destroyer", (p) -> factory.makeDestroyer(p));
+        });
 
         String out = bytes.toString();
         assertTrue(out.contains("That placement is invalid: it does not have the correct format."));
     }
+
+    /**
+     * test out-of-bounds placement prints the rule-checker problem message
+     */
     @Test
-    void test_doOnePlacement_printsProblem() throws IOException {
+    void test_doOnePlacement_printsProblem() {
         ByteArrayOutputStream bytes = new ByteArrayOutputStream();
         V1ShipFactory factory = new V1ShipFactory();
         TextPlayer player = createTextPlayer(4, 3, "A3H\n", bytes);

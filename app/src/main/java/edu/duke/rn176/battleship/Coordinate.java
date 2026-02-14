@@ -1,5 +1,8 @@
 package edu.duke.rn176.battleship;
 
+/**
+ * Represents a board coordinate
+ */
 public class Coordinate {
     private final int row;
     private final int column;
@@ -55,10 +58,10 @@ public class Coordinate {
     }
 
     /**
-     * override equals
+     * Two Coordinates are equal if they are the same class and have equal row/column
      *
-     * @param o input coordinate
-     * @return two coordinates are equal or not
+     * @param o other object
+     * @return true if equal, false otherwise
      */
     @Override
     public boolean equals(Object o) {
@@ -70,7 +73,6 @@ public class Coordinate {
     }
 
     /**
-     * String Representation
      *
      * @return String representation in format "(row, column)"
      */
