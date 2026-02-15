@@ -1,0 +1,2607 @@
+  0|1|2|3|4|5|6|7|8|9
+A  | | | | | | | | |  A
+B  | | | | | | | | |  B
+C  | | | | | | | | |  C
+D  | | | | | | | | |  D
+E  | | | | | | | | |  E
+F  | | | | | | | | |  F
+G  | | | | | | | | |  G
+H  | | | | | | | | |  H
+I  | | | | | | | | |  I
+J  | | | | | | | | |  J
+K  | | | | | | | | |  K
+L  | | | | | | | | |  L
+M  | | | | | | | | |  M
+N  | | | | | | | | |  N
+O  | | | | | | | | |  O
+P  | | | | | | | | |  P
+Q  | | | | | | | | |  Q
+R  | | | | | | | | |  R
+S  | | | | | | | | |  S
+T  | | | | | | | | |  T
+  0|1|2|3|4|5|6|7|8|9
+Player A: you are going to place the following ships (which are all
+rectangular). For each ship, type the coordinate of the upper left
+side of the ship, followed by either H (for horizontal) or V (for
+vertical).  For example M4H would place a ship horizontally starting
+at M4 and going to the right.  You have
+
+2 "Submarines" ships that are 1x2 
+3 "Destroyers" that are 1x3
+3 "Battleships" that are 1x4
+2 "Carriers" that are 1x6
+Player A where do you want to place a Submarine?
+  0|1|2|3|4|5|6|7|8|9
+A s|s| | | | | | | |  A
+B  | | | | | | | | |  B
+C  | | | | | | | | |  C
+D  | | | | | | | | |  D
+E  | | | | | | | | |  E
+F  | | | | | | | | |  F
+G  | | | | | | | | |  G
+H  | | | | | | | | |  H
+I  | | | | | | | | |  I
+J  | | | | | | | | |  J
+K  | | | | | | | | |  K
+L  | | | | | | | | |  L
+M  | | | | | | | | |  M
+N  | | | | | | | | |  N
+O  | | | | | | | | |  O
+P  | | | | | | | | |  P
+Q  | | | | | | | | |  Q
+R  | | | | | | | | |  R
+S  | | | | | | | | |  S
+T  | | | | | | | | |  T
+  0|1|2|3|4|5|6|7|8|9
+Player A where do you want to place a Submarine?
+  0|1|2|3|4|5|6|7|8|9
+A s|s|s|s| | | | | |  A
+B  | | | | | | | | |  B
+C  | | | | | | | | |  C
+D  | | | | | | | | |  D
+E  | | | | | | | | |  E
+F  | | | | | | | | |  F
+G  | | | | | | | | |  G
+H  | | | | | | | | |  H
+I  | | | | | | | | |  I
+J  | | | | | | | | |  J
+K  | | | | | | | | |  K
+L  | | | | | | | | |  L
+M  | | | | | | | | |  M
+N  | | | | | | | | |  N
+O  | | | | | | | | |  O
+P  | | | | | | | | |  P
+Q  | | | | | | | | |  Q
+R  | | | | | | | | |  R
+S  | | | | | | | | |  S
+T  | | | | | | | | |  T
+  0|1|2|3|4|5|6|7|8|9
+Player A where do you want to place a Destroyer?
+  0|1|2|3|4|5|6|7|8|9
+A s|s|s|s|d|d|d| | |  A
+B  | | | | | | | | |  B
+C  | | | | | | | | |  C
+D  | | | | | | | | |  D
+E  | | | | | | | | |  E
+F  | | | | | | | | |  F
+G  | | | | | | | | |  G
+H  | | | | | | | | |  H
+I  | | | | | | | | |  I
+J  | | | | | | | | |  J
+K  | | | | | | | | |  K
+L  | | | | | | | | |  L
+M  | | | | | | | | |  M
+N  | | | | | | | | |  N
+O  | | | | | | | | |  O
+P  | | | | | | | | |  P
+Q  | | | | | | | | |  Q
+R  | | | | | | | | |  R
+S  | | | | | | | | |  S
+T  | | | | | | | | |  T
+  0|1|2|3|4|5|6|7|8|9
+Player A where do you want to place a Destroyer?
+  0|1|2|3|4|5|6|7|8|9
+A s|s|s|s|d|d|d|d|d|d A
+B  | | | | | | | | |  B
+C  | | | | | | | | |  C
+D  | | | | | | | | |  D
+E  | | | | | | | | |  E
+F  | | | | | | | | |  F
+G  | | | | | | | | |  G
+H  | | | | | | | | |  H
+I  | | | | | | | | |  I
+J  | | | | | | | | |  J
+K  | | | | | | | | |  K
+L  | | | | | | | | |  L
+M  | | | | | | | | |  M
+N  | | | | | | | | |  N
+O  | | | | | | | | |  O
+P  | | | | | | | | |  P
+Q  | | | | | | | | |  Q
+R  | | | | | | | | |  R
+S  | | | | | | | | |  S
+T  | | | | | | | | |  T
+  0|1|2|3|4|5|6|7|8|9
+Player A where do you want to place a Destroyer?
+  0|1|2|3|4|5|6|7|8|9
+A s|s|s|s|d|d|d|d|d|d A
+B d|d|d| | | | | | |  B
+C  | | | | | | | | |  C
+D  | | | | | | | | |  D
+E  | | | | | | | | |  E
+F  | | | | | | | | |  F
+G  | | | | | | | | |  G
+H  | | | | | | | | |  H
+I  | | | | | | | | |  I
+J  | | | | | | | | |  J
+K  | | | | | | | | |  K
+L  | | | | | | | | |  L
+M  | | | | | | | | |  M
+N  | | | | | | | | |  N
+O  | | | | | | | | |  O
+P  | | | | | | | | |  P
+Q  | | | | | | | | |  Q
+R  | | | | | | | | |  R
+S  | | | | | | | | |  S
+T  | | | | | | | | |  T
+  0|1|2|3|4|5|6|7|8|9
+Player A where do you want to place a Battleship?
+  0|1|2|3|4|5|6|7|8|9
+A s|s|s|s|d|d|d|d|d|d A
+B d|d|d| |b| | | | |  B
+C  | | |b|b|b| | | |  C
+D  | | | | | | | | |  D
+E  | | | | | | | | |  E
+F  | | | | | | | | |  F
+G  | | | | | | | | |  G
+H  | | | | | | | | |  H
+I  | | | | | | | | |  I
+J  | | | | | | | | |  J
+K  | | | | | | | | |  K
+L  | | | | | | | | |  L
+M  | | | | | | | | |  M
+N  | | | | | | | | |  N
+O  | | | | | | | | |  O
+P  | | | | | | | | |  P
+Q  | | | | | | | | |  Q
+R  | | | | | | | | |  R
+S  | | | | | | | | |  S
+T  | | | | | | | | |  T
+  0|1|2|3|4|5|6|7|8|9
+Player A where do you want to place a Battleship?
+  0|1|2|3|4|5|6|7|8|9
+A s|s|s|s|d|d|d|d|d|d A
+B d|d|d| |b| | | |b|  B
+C  | | |b|b|b| |b|b|b C
+D  | | | | | | | | |  D
+E  | | | | | | | | |  E
+F  | | | | | | | | |  F
+G  | | | | | | | | |  G
+H  | | | | | | | | |  H
+I  | | | | | | | | |  I
+J  | | | | | | | | |  J
+K  | | | | | | | | |  K
+L  | | | | | | | | |  L
+M  | | | | | | | | |  M
+N  | | | | | | | | |  N
+O  | | | | | | | | |  O
+P  | | | | | | | | |  P
+Q  | | | | | | | | |  Q
+R  | | | | | | | | |  R
+S  | | | | | | | | |  S
+T  | | | | | | | | |  T
+  0|1|2|3|4|5|6|7|8|9
+Player A where do you want to place a Battleship?
+  0|1|2|3|4|5|6|7|8|9
+A s|s|s|s|d|d|d|d|d|d A
+B d|d|d| |b| | | |b|  B
+C  | | |b|b|b| |b|b|b C
+D  |b| | | | | | | |  D
+E b|b|b| | | | | | |  E
+F  | | | | | | | | |  F
+G  | | | | | | | | |  G
+H  | | | | | | | | |  H
+I  | | | | | | | | |  I
+J  | | | | | | | | |  J
+K  | | | | | | | | |  K
+L  | | | | | | | | |  L
+M  | | | | | | | | |  M
+N  | | | | | | | | |  N
+O  | | | | | | | | |  O
+P  | | | | | | | | |  P
+Q  | | | | | | | | |  Q
+R  | | | | | | | | |  R
+S  | | | | | | | | |  S
+T  | | | | | | | | |  T
+  0|1|2|3|4|5|6|7|8|9
+Player A where do you want to place a Carrier?
+  0|1|2|3|4|5|6|7|8|9
+A s|s|s|s|d|d|d|d|d|d A
+B d|d|d| |b| | | |b|  B
+C  | | |b|b|b| |b|b|b C
+D  |b| | |c| | | | |  D
+E b|b|b| |c| | | | |  E
+F  | | | |c|c| | | |  F
+G  | | | |c|c| | | |  G
+H  | | | | |c| | | |  H
+I  | | | | | | | | |  I
+J  | | | | | | | | |  J
+K  | | | | | | | | |  K
+L  | | | | | | | | |  L
+M  | | | | | | | | |  M
+N  | | | | | | | | |  N
+O  | | | | | | | | |  O
+P  | | | | | | | | |  P
+Q  | | | | | | | | |  Q
+R  | | | | | | | | |  R
+S  | | | | | | | | |  S
+T  | | | | | | | | |  T
+  0|1|2|3|4|5|6|7|8|9
+Player A where do you want to place a Carrier?
+  0|1|2|3|4|5|6|7|8|9
+A s|s|s|s|d|d|d|d|d|d A
+B d|d|d| |b| | | |b|  B
+C  | | |b|b|b| |b|b|b C
+D  |b| | |c| |c| | |  D
+E b|b|b| |c| |c| | |  E
+F  | | | |c|c|c|c| |  F
+G  | | | |c|c|c|c| |  G
+H  | | | | |c| |c| |  H
+I  | | | | | | | | |  I
+J  | | | | | | | | |  J
+K  | | | | | | | | |  K
+L  | | | | | | | | |  L
+M  | | | | | | | | |  M
+N  | | | | | | | | |  N
+O  | | | | | | | | |  O
+P  | | | | | | | | |  P
+Q  | | | | | | | | |  Q
+R  | | | | | | | | |  R
+S  | | | | | | | | |  S
+T  | | | | | | | | |  T
+  0|1|2|3|4|5|6|7|8|9
+  0|1|2|3|4|5|6|7|8|9
+A  | | | | | | | | |  A
+B  | | | | | | | | |  B
+C  | | | | | | | | |  C
+D  | | | | | | | | |  D
+E  | | | | | | | | |  E
+F  | | | | | | | | |  F
+G  | | | | | | | | |  G
+H  | | | | | | | | |  H
+I  | | | | | | | | |  I
+J  | | | | | | | | |  J
+K  | | | | | | | | |  K
+L  | | | | | | | | |  L
+M  | | | | | | | | |  M
+N  | | | | | | | | |  N
+O  | | | | | | | | |  O
+P  | | | | | | | | |  P
+Q  | | | | | | | | |  Q
+R  | | | | | | | | |  R
+S  | | | | | | | | |  S
+T  | | | | | | | | |  T
+  0|1|2|3|4|5|6|7|8|9
+Player B: you are going to place the following ships (which are all
+rectangular). For each ship, type the coordinate of the upper left
+side of the ship, followed by either H (for horizontal) or V (for
+vertical).  For example M4H would place a ship horizontally starting
+at M4 and going to the right.  You have
+
+2 "Submarines" ships that are 1x2 
+3 "Destroyers" that are 1x3
+3 "Battleships" that are 1x4
+2 "Carriers" that are 1x6
+Player B where do you want to place a Submarine?
+  0|1|2|3|4|5|6|7|8|9
+A s|s| | | | | | | |  A
+B  | | | | | | | | |  B
+C  | | | | | | | | |  C
+D  | | | | | | | | |  D
+E  | | | | | | | | |  E
+F  | | | | | | | | |  F
+G  | | | | | | | | |  G
+H  | | | | | | | | |  H
+I  | | | | | | | | |  I
+J  | | | | | | | | |  J
+K  | | | | | | | | |  K
+L  | | | | | | | | |  L
+M  | | | | | | | | |  M
+N  | | | | | | | | |  N
+O  | | | | | | | | |  O
+P  | | | | | | | | |  P
+Q  | | | | | | | | |  Q
+R  | | | | | | | | |  R
+S  | | | | | | | | |  S
+T  | | | | | | | | |  T
+  0|1|2|3|4|5|6|7|8|9
+Player B where do you want to place a Submarine?
+  0|1|2|3|4|5|6|7|8|9
+A s|s|s|s| | | | | |  A
+B  | | | | | | | | |  B
+C  | | | | | | | | |  C
+D  | | | | | | | | |  D
+E  | | | | | | | | |  E
+F  | | | | | | | | |  F
+G  | | | | | | | | |  G
+H  | | | | | | | | |  H
+I  | | | | | | | | |  I
+J  | | | | | | | | |  J
+K  | | | | | | | | |  K
+L  | | | | | | | | |  L
+M  | | | | | | | | |  M
+N  | | | | | | | | |  N
+O  | | | | | | | | |  O
+P  | | | | | | | | |  P
+Q  | | | | | | | | |  Q
+R  | | | | | | | | |  R
+S  | | | | | | | | |  S
+T  | | | | | | | | |  T
+  0|1|2|3|4|5|6|7|8|9
+Player B where do you want to place a Destroyer?
+  0|1|2|3|4|5|6|7|8|9
+A s|s|s|s|d|d|d| | |  A
+B  | | | | | | | | |  B
+C  | | | | | | | | |  C
+D  | | | | | | | | |  D
+E  | | | | | | | | |  E
+F  | | | | | | | | |  F
+G  | | | | | | | | |  G
+H  | | | | | | | | |  H
+I  | | | | | | | | |  I
+J  | | | | | | | | |  J
+K  | | | | | | | | |  K
+L  | | | | | | | | |  L
+M  | | | | | | | | |  M
+N  | | | | | | | | |  N
+O  | | | | | | | | |  O
+P  | | | | | | | | |  P
+Q  | | | | | | | | |  Q
+R  | | | | | | | | |  R
+S  | | | | | | | | |  S
+T  | | | | | | | | |  T
+  0|1|2|3|4|5|6|7|8|9
+Player B where do you want to place a Destroyer?
+  0|1|2|3|4|5|6|7|8|9
+A s|s|s|s|d|d|d|d|d|d A
+B  | | | | | | | | |  B
+C  | | | | | | | | |  C
+D  | | | | | | | | |  D
+E  | | | | | | | | |  E
+F  | | | | | | | | |  F
+G  | | | | | | | | |  G
+H  | | | | | | | | |  H
+I  | | | | | | | | |  I
+J  | | | | | | | | |  J
+K  | | | | | | | | |  K
+L  | | | | | | | | |  L
+M  | | | | | | | | |  M
+N  | | | | | | | | |  N
+O  | | | | | | | | |  O
+P  | | | | | | | | |  P
+Q  | | | | | | | | |  Q
+R  | | | | | | | | |  R
+S  | | | | | | | | |  S
+T  | | | | | | | | |  T
+  0|1|2|3|4|5|6|7|8|9
+Player B where do you want to place a Destroyer?
+  0|1|2|3|4|5|6|7|8|9
+A s|s|s|s|d|d|d|d|d|d A
+B d|d|d| | | | | | |  B
+C  | | | | | | | | |  C
+D  | | | | | | | | |  D
+E  | | | | | | | | |  E
+F  | | | | | | | | |  F
+G  | | | | | | | | |  G
+H  | | | | | | | | |  H
+I  | | | | | | | | |  I
+J  | | | | | | | | |  J
+K  | | | | | | | | |  K
+L  | | | | | | | | |  L
+M  | | | | | | | | |  M
+N  | | | | | | | | |  N
+O  | | | | | | | | |  O
+P  | | | | | | | | |  P
+Q  | | | | | | | | |  Q
+R  | | | | | | | | |  R
+S  | | | | | | | | |  S
+T  | | | | | | | | |  T
+  0|1|2|3|4|5|6|7|8|9
+Player B where do you want to place a Battleship?
+  0|1|2|3|4|5|6|7|8|9
+A s|s|s|s|d|d|d|d|d|d A
+B d|d|d| |b| | | | |  B
+C  | | |b|b|b| | | |  C
+D  | | | | | | | | |  D
+E  | | | | | | | | |  E
+F  | | | | | | | | |  F
+G  | | | | | | | | |  G
+H  | | | | | | | | |  H
+I  | | | | | | | | |  I
+J  | | | | | | | | |  J
+K  | | | | | | | | |  K
+L  | | | | | | | | |  L
+M  | | | | | | | | |  M
+N  | | | | | | | | |  N
+O  | | | | | | | | |  O
+P  | | | | | | | | |  P
+Q  | | | | | | | | |  Q
+R  | | | | | | | | |  R
+S  | | | | | | | | |  S
+T  | | | | | | | | |  T
+  0|1|2|3|4|5|6|7|8|9
+Player B where do you want to place a Battleship?
+That placement is invalid: the ship overlaps another ship.
+Player B where do you want to place a Battleship?
+  0|1|2|3|4|5|6|7|8|9
+A s|s|s|s|d|d|d|d|d|d A
+B d|d|d| |b| | | |b|  B
+C  | | |b|b|b| |b|b|b C
+D  | | | | | | | | |  D
+E  | | | | | | | | |  E
+F  | | | | | | | | |  F
+G  | | | | | | | | |  G
+H  | | | | | | | | |  H
+I  | | | | | | | | |  I
+J  | | | | | | | | |  J
+K  | | | | | | | | |  K
+L  | | | | | | | | |  L
+M  | | | | | | | | |  M
+N  | | | | | | | | |  N
+O  | | | | | | | | |  O
+P  | | | | | | | | |  P
+Q  | | | | | | | | |  Q
+R  | | | | | | | | |  R
+S  | | | | | | | | |  S
+T  | | | | | | | | |  T
+  0|1|2|3|4|5|6|7|8|9
+Player B where do you want to place a Battleship?
+  0|1|2|3|4|5|6|7|8|9
+A s|s|s|s|d|d|d|d|d|d A
+B d|d|d| |b| | | |b|  B
+C  | | |b|b|b| |b|b|b C
+D  |b| | | | | | | |  D
+E b|b|b| | | | | | |  E
+F  | | | | | | | | |  F
+G  | | | | | | | | |  G
+H  | | | | | | | | |  H
+I  | | | | | | | | |  I
+J  | | | | | | | | |  J
+K  | | | | | | | | |  K
+L  | | | | | | | | |  L
+M  | | | | | | | | |  M
+N  | | | | | | | | |  N
+O  | | | | | | | | |  O
+P  | | | | | | | | |  P
+Q  | | | | | | | | |  Q
+R  | | | | | | | | |  R
+S  | | | | | | | | |  S
+T  | | | | | | | | |  T
+  0|1|2|3|4|5|6|7|8|9
+Player B where do you want to place a Carrier?
+  0|1|2|3|4|5|6|7|8|9
+A s|s|s|s|d|d|d|d|d|d A
+B d|d|d| |b| | | |b|  B
+C  | | |b|b|b| |b|b|b C
+D  |b| | | | |c|c|c|c D
+E b|b|b| | |c|c|c| |  E
+F  | | | | | | | | |  F
+G  | | | | | | | | |  G
+H  | | | | | | | | |  H
+I  | | | | | | | | |  I
+J  | | | | | | | | |  J
+K  | | | | | | | | |  K
+L  | | | | | | | | |  L
+M  | | | | | | | | |  M
+N  | | | | | | | | |  N
+O  | | | | | | | | |  O
+P  | | | | | | | | |  P
+Q  | | | | | | | | |  Q
+R  | | | | | | | | |  R
+S  | | | | | | | | |  S
+T  | | | | | | | | |  T
+  0|1|2|3|4|5|6|7|8|9
+Player B where do you want to place a Carrier?
+  0|1|2|3|4|5|6|7|8|9
+A s|s|s|s|d|d|d|d|d|d A
+B d|d|d| |b| | | |b|  B
+C  | | |b|b|b| |b|b|b C
+D  |b| | | | |c|c|c|c D
+E b|b|b| | |c|c|c| |  E
+F  | | | | | |c|c|c|c F
+G  | | | | |c|c|c| |  G
+H  | | | | | | | | |  H
+I  | | | | | | | | |  I
+J  | | | | | | | | |  J
+K  | | | | | | | | |  K
+L  | | | | | | | | |  L
+M  | | | | | | | | |  M
+N  | | | | | | | | |  N
+O  | | | | | | | | |  O
+P  | | | | | | | | |  P
+Q  | | | | | | | | |  Q
+R  | | | | | | | | |  R
+S  | | | | | | | | |  S
+T  | | | | | | | | |  T
+  0|1|2|3|4|5|6|7|8|9
+     Your ocean                           Player B's ocean
+
+  0|1|2|3|4|5|6|7|8|9                  0|1|2|3|4|5|6|7|8|9
+A s|s|s|s|d|d|d|d|d|d A                A  | | | | | | | | |  A
+B d|d|d| |b| | | |b|  B                B  | | | | | | | | |  B
+C  | | |b|b|b| |b|b|b C                C  | | | | | | | | |  C
+D  |b| | |c| |c| | |  D                D  | | | | | | | | |  D
+E b|b|b| |c| |c| | |  E                E  | | | | | | | | |  E
+F  | | | |c|c|c|c| |  F                F  | | | | | | | | |  F
+G  | | | |c|c|c|c| |  G                G  | | | | | | | | |  G
+H  | | | | |c| |c| |  H                H  | | | | | | | | |  H
+I  | | | | | | | | |  I                I  | | | | | | | | |  I
+J  | | | | | | | | |  J                J  | | | | | | | | |  J
+K  | | | | | | | | |  K                K  | | | | | | | | |  K
+L  | | | | | | | | |  L                L  | | | | | | | | |  L
+M  | | | | | | | | |  M                M  | | | | | | | | |  M
+N  | | | | | | | | |  N                N  | | | | | | | | |  N
+O  | | | | | | | | |  O                O  | | | | | | | | |  O
+P  | | | | | | | | |  P                P  | | | | | | | | |  P
+Q  | | | | | | | | |  Q                Q  | | | | | | | | |  Q
+R  | | | | | | | | |  R                R  | | | | | | | | |  R
+S  | | | | | | | | |  S                S  | | | | | | | | |  S
+T  | | | | | | | | |  T                T  | | | | | | | | |  T
+  0|1|2|3|4|5|6|7|8|9                  0|1|2|3|4|5|6|7|8|9
+Player A, where would you like to fire at?
+You hit a Submarine!
+     Your ocean                           Player A's ocean
+
+  0|1|2|3|4|5|6|7|8|9                  0|1|2|3|4|5|6|7|8|9
+A *|s|s|s|d|d|d|d|d|d A                A  | | | | | | | | |  A
+B d|d|d| |b| | | |b|  B                B  | | | | | | | | |  B
+C  | | |b|b|b| |b|b|b C                C  | | | | | | | | |  C
+D  |b| | | | |c|c|c|c D                D  | | | | | | | | |  D
+E b|b|b| | |c|c|c| |  E                E  | | | | | | | | |  E
+F  | | | | | |c|c|c|c F                F  | | | | | | | | |  F
+G  | | | | |c|c|c| |  G                G  | | | | | | | | |  G
+H  | | | | | | | | |  H                H  | | | | | | | | |  H
+I  | | | | | | | | |  I                I  | | | | | | | | |  I
+J  | | | | | | | | |  J                J  | | | | | | | | |  J
+K  | | | | | | | | |  K                K  | | | | | | | | |  K
+L  | | | | | | | | |  L                L  | | | | | | | | |  L
+M  | | | | | | | | |  M                M  | | | | | | | | |  M
+N  | | | | | | | | |  N                N  | | | | | | | | |  N
+O  | | | | | | | | |  O                O  | | | | | | | | |  O
+P  | | | | | | | | |  P                P  | | | | | | | | |  P
+Q  | | | | | | | | |  Q                Q  | | | | | | | | |  Q
+R  | | | | | | | | |  R                R  | | | | | | | | |  R
+S  | | | | | | | | |  S                S  | | | | | | | | |  S
+T  | | | | | | | | |  T                T  | | | | | | | | |  T
+  0|1|2|3|4|5|6|7|8|9                  0|1|2|3|4|5|6|7|8|9
+Player B, where would you like to fire at?
+You hit a Submarine!
+     Your ocean                           Player B's ocean
+
+  0|1|2|3|4|5|6|7|8|9                  0|1|2|3|4|5|6|7|8|9
+A *|s|s|s|d|d|d|d|d|d A                A s| | | | | | | | |  A
+B d|d|d| |b| | | |b|  B                B  | | | | | | | | |  B
+C  | | |b|b|b| |b|b|b C                C  | | | | | | | | |  C
+D  |b| | |c| |c| | |  D                D  | | | | | | | | |  D
+E b|b|b| |c| |c| | |  E                E  | | | | | | | | |  E
+F  | | | |c|c|c|c| |  F                F  | | | | | | | | |  F
+G  | | | |c|c|c|c| |  G                G  | | | | | | | | |  G
+H  | | | | |c| |c| |  H                H  | | | | | | | | |  H
+I  | | | | | | | | |  I                I  | | | | | | | | |  I
+J  | | | | | | | | |  J                J  | | | | | | | | |  J
+K  | | | | | | | | |  K                K  | | | | | | | | |  K
+L  | | | | | | | | |  L                L  | | | | | | | | |  L
+M  | | | | | | | | |  M                M  | | | | | | | | |  M
+N  | | | | | | | | |  N                N  | | | | | | | | |  N
+O  | | | | | | | | |  O                O  | | | | | | | | |  O
+P  | | | | | | | | |  P                P  | | | | | | | | |  P
+Q  | | | | | | | | |  Q                Q  | | | | | | | | |  Q
+R  | | | | | | | | |  R                R  | | | | | | | | |  R
+S  | | | | | | | | |  S                S  | | | | | | | | |  S
+T  | | | | | | | | |  T                T  | | | | | | | | |  T
+  0|1|2|3|4|5|6|7|8|9                  0|1|2|3|4|5|6|7|8|9
+Player A, where would you like to fire at?
+You hit a Submarine!
+     Your ocean                           Player A's ocean
+
+  0|1|2|3|4|5|6|7|8|9                  0|1|2|3|4|5|6|7|8|9
+A *|*|s|s|d|d|d|d|d|d A                A s| | | | | | | | |  A
+B d|d|d| |b| | | |b|  B                B  | | | | | | | | |  B
+C  | | |b|b|b| |b|b|b C                C  | | | | | | | | |  C
+D  |b| | | | |c|c|c|c D                D  | | | | | | | | |  D
+E b|b|b| | |c|c|c| |  E                E  | | | | | | | | |  E
+F  | | | | | |c|c|c|c F                F  | | | | | | | | |  F
+G  | | | | |c|c|c| |  G                G  | | | | | | | | |  G
+H  | | | | | | | | |  H                H  | | | | | | | | |  H
+I  | | | | | | | | |  I                I  | | | | | | | | |  I
+J  | | | | | | | | |  J                J  | | | | | | | | |  J
+K  | | | | | | | | |  K                K  | | | | | | | | |  K
+L  | | | | | | | | |  L                L  | | | | | | | | |  L
+M  | | | | | | | | |  M                M  | | | | | | | | |  M
+N  | | | | | | | | |  N                N  | | | | | | | | |  N
+O  | | | | | | | | |  O                O  | | | | | | | | |  O
+P  | | | | | | | | |  P                P  | | | | | | | | |  P
+Q  | | | | | | | | |  Q                Q  | | | | | | | | |  Q
+R  | | | | | | | | |  R                R  | | | | | | | | |  R
+S  | | | | | | | | |  S                S  | | | | | | | | |  S
+T  | | | | | | | | |  T                T  | | | | | | | | |  T
+  0|1|2|3|4|5|6|7|8|9                  0|1|2|3|4|5|6|7|8|9
+Player B, where would you like to fire at?
+You hit a Submarine!
+     Your ocean                           Player B's ocean
+
+  0|1|2|3|4|5|6|7|8|9                  0|1|2|3|4|5|6|7|8|9
+A *|*|s|s|d|d|d|d|d|d A                A s|s| | | | | | | |  A
+B d|d|d| |b| | | |b|  B                B  | | | | | | | | |  B
+C  | | |b|b|b| |b|b|b C                C  | | | | | | | | |  C
+D  |b| | |c| |c| | |  D                D  | | | | | | | | |  D
+E b|b|b| |c| |c| | |  E                E  | | | | | | | | |  E
+F  | | | |c|c|c|c| |  F                F  | | | | | | | | |  F
+G  | | | |c|c|c|c| |  G                G  | | | | | | | | |  G
+H  | | | | |c| |c| |  H                H  | | | | | | | | |  H
+I  | | | | | | | | |  I                I  | | | | | | | | |  I
+J  | | | | | | | | |  J                J  | | | | | | | | |  J
+K  | | | | | | | | |  K                K  | | | | | | | | |  K
+L  | | | | | | | | |  L                L  | | | | | | | | |  L
+M  | | | | | | | | |  M                M  | | | | | | | | |  M
+N  | | | | | | | | |  N                N  | | | | | | | | |  N
+O  | | | | | | | | |  O                O  | | | | | | | | |  O
+P  | | | | | | | | |  P                P  | | | | | | | | |  P
+Q  | | | | | | | | |  Q                Q  | | | | | | | | |  Q
+R  | | | | | | | | |  R                R  | | | | | | | | |  R
+S  | | | | | | | | |  S                S  | | | | | | | | |  S
+T  | | | | | | | | |  T                T  | | | | | | | | |  T
+  0|1|2|3|4|5|6|7|8|9                  0|1|2|3|4|5|6|7|8|9
+Player A, where would you like to fire at?
+You hit a Submarine!
+     Your ocean                           Player A's ocean
+
+  0|1|2|3|4|5|6|7|8|9                  0|1|2|3|4|5|6|7|8|9
+A *|*|*|s|d|d|d|d|d|d A                A s|s| | | | | | | |  A
+B d|d|d| |b| | | |b|  B                B  | | | | | | | | |  B
+C  | | |b|b|b| |b|b|b C                C  | | | | | | | | |  C
+D  |b| | | | |c|c|c|c D                D  | | | | | | | | |  D
+E b|b|b| | |c|c|c| |  E                E  | | | | | | | | |  E
+F  | | | | | |c|c|c|c F                F  | | | | | | | | |  F
+G  | | | | |c|c|c| |  G                G  | | | | | | | | |  G
+H  | | | | | | | | |  H                H  | | | | | | | | |  H
+I  | | | | | | | | |  I                I  | | | | | | | | |  I
+J  | | | | | | | | |  J                J  | | | | | | | | |  J
+K  | | | | | | | | |  K                K  | | | | | | | | |  K
+L  | | | | | | | | |  L                L  | | | | | | | | |  L
+M  | | | | | | | | |  M                M  | | | | | | | | |  M
+N  | | | | | | | | |  N                N  | | | | | | | | |  N
+O  | | | | | | | | |  O                O  | | | | | | | | |  O
+P  | | | | | | | | |  P                P  | | | | | | | | |  P
+Q  | | | | | | | | |  Q                Q  | | | | | | | | |  Q
+R  | | | | | | | | |  R                R  | | | | | | | | |  R
+S  | | | | | | | | |  S                S  | | | | | | | | |  S
+T  | | | | | | | | |  T                T  | | | | | | | | |  T
+  0|1|2|3|4|5|6|7|8|9                  0|1|2|3|4|5|6|7|8|9
+Player B, where would you like to fire at?
+You hit a Submarine!
+     Your ocean                           Player B's ocean
+
+  0|1|2|3|4|5|6|7|8|9                  0|1|2|3|4|5|6|7|8|9
+A *|*|*|s|d|d|d|d|d|d A                A s|s|s| | | | | | |  A
+B d|d|d| |b| | | |b|  B                B  | | | | | | | | |  B
+C  | | |b|b|b| |b|b|b C                C  | | | | | | | | |  C
+D  |b| | |c| |c| | |  D                D  | | | | | | | | |  D
+E b|b|b| |c| |c| | |  E                E  | | | | | | | | |  E
+F  | | | |c|c|c|c| |  F                F  | | | | | | | | |  F
+G  | | | |c|c|c|c| |  G                G  | | | | | | | | |  G
+H  | | | | |c| |c| |  H                H  | | | | | | | | |  H
+I  | | | | | | | | |  I                I  | | | | | | | | |  I
+J  | | | | | | | | |  J                J  | | | | | | | | |  J
+K  | | | | | | | | |  K                K  | | | | | | | | |  K
+L  | | | | | | | | |  L                L  | | | | | | | | |  L
+M  | | | | | | | | |  M                M  | | | | | | | | |  M
+N  | | | | | | | | |  N                N  | | | | | | | | |  N
+O  | | | | | | | | |  O                O  | | | | | | | | |  O
+P  | | | | | | | | |  P                P  | | | | | | | | |  P
+Q  | | | | | | | | |  Q                Q  | | | | | | | | |  Q
+R  | | | | | | | | |  R                R  | | | | | | | | |  R
+S  | | | | | | | | |  S                S  | | | | | | | | |  S
+T  | | | | | | | | |  T                T  | | | | | | | | |  T
+  0|1|2|3|4|5|6|7|8|9                  0|1|2|3|4|5|6|7|8|9
+Player A, where would you like to fire at?
+You hit a Submarine!
+     Your ocean                           Player A's ocean
+
+  0|1|2|3|4|5|6|7|8|9                  0|1|2|3|4|5|6|7|8|9
+A *|*|*|*|d|d|d|d|d|d A                A s|s|s| | | | | | |  A
+B d|d|d| |b| | | |b|  B                B  | | | | | | | | |  B
+C  | | |b|b|b| |b|b|b C                C  | | | | | | | | |  C
+D  |b| | | | |c|c|c|c D                D  | | | | | | | | |  D
+E b|b|b| | |c|c|c| |  E                E  | | | | | | | | |  E
+F  | | | | | |c|c|c|c F                F  | | | | | | | | |  F
+G  | | | | |c|c|c| |  G                G  | | | | | | | | |  G
+H  | | | | | | | | |  H                H  | | | | | | | | |  H
+I  | | | | | | | | |  I                I  | | | | | | | | |  I
+J  | | | | | | | | |  J                J  | | | | | | | | |  J
+K  | | | | | | | | |  K                K  | | | | | | | | |  K
+L  | | | | | | | | |  L                L  | | | | | | | | |  L
+M  | | | | | | | | |  M                M  | | | | | | | | |  M
+N  | | | | | | | | |  N                N  | | | | | | | | |  N
+O  | | | | | | | | |  O                O  | | | | | | | | |  O
+P  | | | | | | | | |  P                P  | | | | | | | | |  P
+Q  | | | | | | | | |  Q                Q  | | | | | | | | |  Q
+R  | | | | | | | | |  R                R  | | | | | | | | |  R
+S  | | | | | | | | |  S                S  | | | | | | | | |  S
+T  | | | | | | | | |  T                T  | | | | | | | | |  T
+  0|1|2|3|4|5|6|7|8|9                  0|1|2|3|4|5|6|7|8|9
+Player B, where would you like to fire at?
+You hit a Submarine!
+     Your ocean                           Player B's ocean
+
+  0|1|2|3|4|5|6|7|8|9                  0|1|2|3|4|5|6|7|8|9
+A *|*|*|*|d|d|d|d|d|d A                A s|s|s|s| | | | | |  A
+B d|d|d| |b| | | |b|  B                B  | | | | | | | | |  B
+C  | | |b|b|b| |b|b|b C                C  | | | | | | | | |  C
+D  |b| | |c| |c| | |  D                D  | | | | | | | | |  D
+E b|b|b| |c| |c| | |  E                E  | | | | | | | | |  E
+F  | | | |c|c|c|c| |  F                F  | | | | | | | | |  F
+G  | | | |c|c|c|c| |  G                G  | | | | | | | | |  G
+H  | | | | |c| |c| |  H                H  | | | | | | | | |  H
+I  | | | | | | | | |  I                I  | | | | | | | | |  I
+J  | | | | | | | | |  J                J  | | | | | | | | |  J
+K  | | | | | | | | |  K                K  | | | | | | | | |  K
+L  | | | | | | | | |  L                L  | | | | | | | | |  L
+M  | | | | | | | | |  M                M  | | | | | | | | |  M
+N  | | | | | | | | |  N                N  | | | | | | | | |  N
+O  | | | | | | | | |  O                O  | | | | | | | | |  O
+P  | | | | | | | | |  P                P  | | | | | | | | |  P
+Q  | | | | | | | | |  Q                Q  | | | | | | | | |  Q
+R  | | | | | | | | |  R                R  | | | | | | | | |  R
+S  | | | | | | | | |  S                S  | | | | | | | | |  S
+T  | | | | | | | | |  T                T  | | | | | | | | |  T
+  0|1|2|3|4|5|6|7|8|9                  0|1|2|3|4|5|6|7|8|9
+Player A, where would you like to fire at?
+You hit a Destroyer!
+     Your ocean                           Player A's ocean
+
+  0|1|2|3|4|5|6|7|8|9                  0|1|2|3|4|5|6|7|8|9
+A *|*|*|*|*|d|d|d|d|d A                A s|s|s|s| | | | | |  A
+B d|d|d| |b| | | |b|  B                B  | | | | | | | | |  B
+C  | | |b|b|b| |b|b|b C                C  | | | | | | | | |  C
+D  |b| | | | |c|c|c|c D                D  | | | | | | | | |  D
+E b|b|b| | |c|c|c| |  E                E  | | | | | | | | |  E
+F  | | | | | |c|c|c|c F                F  | | | | | | | | |  F
+G  | | | | |c|c|c| |  G                G  | | | | | | | | |  G
+H  | | | | | | | | |  H                H  | | | | | | | | |  H
+I  | | | | | | | | |  I                I  | | | | | | | | |  I
+J  | | | | | | | | |  J                J  | | | | | | | | |  J
+K  | | | | | | | | |  K                K  | | | | | | | | |  K
+L  | | | | | | | | |  L                L  | | | | | | | | |  L
+M  | | | | | | | | |  M                M  | | | | | | | | |  M
+N  | | | | | | | | |  N                N  | | | | | | | | |  N
+O  | | | | | | | | |  O                O  | | | | | | | | |  O
+P  | | | | | | | | |  P                P  | | | | | | | | |  P
+Q  | | | | | | | | |  Q                Q  | | | | | | | | |  Q
+R  | | | | | | | | |  R                R  | | | | | | | | |  R
+S  | | | | | | | | |  S                S  | | | | | | | | |  S
+T  | | | | | | | | |  T                T  | | | | | | | | |  T
+  0|1|2|3|4|5|6|7|8|9                  0|1|2|3|4|5|6|7|8|9
+Player B, where would you like to fire at?
+You hit a Destroyer!
+     Your ocean                           Player B's ocean
+
+  0|1|2|3|4|5|6|7|8|9                  0|1|2|3|4|5|6|7|8|9
+A *|*|*|*|*|d|d|d|d|d A                A s|s|s|s|d| | | | |  A
+B d|d|d| |b| | | |b|  B                B  | | | | | | | | |  B
+C  | | |b|b|b| |b|b|b C                C  | | | | | | | | |  C
+D  |b| | |c| |c| | |  D                D  | | | | | | | | |  D
+E b|b|b| |c| |c| | |  E                E  | | | | | | | | |  E
+F  | | | |c|c|c|c| |  F                F  | | | | | | | | |  F
+G  | | | |c|c|c|c| |  G                G  | | | | | | | | |  G
+H  | | | | |c| |c| |  H                H  | | | | | | | | |  H
+I  | | | | | | | | |  I                I  | | | | | | | | |  I
+J  | | | | | | | | |  J                J  | | | | | | | | |  J
+K  | | | | | | | | |  K                K  | | | | | | | | |  K
+L  | | | | | | | | |  L                L  | | | | | | | | |  L
+M  | | | | | | | | |  M                M  | | | | | | | | |  M
+N  | | | | | | | | |  N                N  | | | | | | | | |  N
+O  | | | | | | | | |  O                O  | | | | | | | | |  O
+P  | | | | | | | | |  P                P  | | | | | | | | |  P
+Q  | | | | | | | | |  Q                Q  | | | | | | | | |  Q
+R  | | | | | | | | |  R                R  | | | | | | | | |  R
+S  | | | | | | | | |  S                S  | | | | | | | | |  S
+T  | | | | | | | | |  T                T  | | | | | | | | |  T
+  0|1|2|3|4|5|6|7|8|9                  0|1|2|3|4|5|6|7|8|9
+Player A, where would you like to fire at?
+You hit a Destroyer!
+     Your ocean                           Player A's ocean
+
+  0|1|2|3|4|5|6|7|8|9                  0|1|2|3|4|5|6|7|8|9
+A *|*|*|*|*|*|d|d|d|d A                A s|s|s|s|d| | | | |  A
+B d|d|d| |b| | | |b|  B                B  | | | | | | | | |  B
+C  | | |b|b|b| |b|b|b C                C  | | | | | | | | |  C
+D  |b| | | | |c|c|c|c D                D  | | | | | | | | |  D
+E b|b|b| | |c|c|c| |  E                E  | | | | | | | | |  E
+F  | | | | | |c|c|c|c F                F  | | | | | | | | |  F
+G  | | | | |c|c|c| |  G                G  | | | | | | | | |  G
+H  | | | | | | | | |  H                H  | | | | | | | | |  H
+I  | | | | | | | | |  I                I  | | | | | | | | |  I
+J  | | | | | | | | |  J                J  | | | | | | | | |  J
+K  | | | | | | | | |  K                K  | | | | | | | | |  K
+L  | | | | | | | | |  L                L  | | | | | | | | |  L
+M  | | | | | | | | |  M                M  | | | | | | | | |  M
+N  | | | | | | | | |  N                N  | | | | | | | | |  N
+O  | | | | | | | | |  O                O  | | | | | | | | |  O
+P  | | | | | | | | |  P                P  | | | | | | | | |  P
+Q  | | | | | | | | |  Q                Q  | | | | | | | | |  Q
+R  | | | | | | | | |  R                R  | | | | | | | | |  R
+S  | | | | | | | | |  S                S  | | | | | | | | |  S
+T  | | | | | | | | |  T                T  | | | | | | | | |  T
+  0|1|2|3|4|5|6|7|8|9                  0|1|2|3|4|5|6|7|8|9
+Player B, where would you like to fire at?
+You hit a Destroyer!
+     Your ocean                           Player B's ocean
+
+  0|1|2|3|4|5|6|7|8|9                  0|1|2|3|4|5|6|7|8|9
+A *|*|*|*|*|*|d|d|d|d A                A s|s|s|s|d|d| | | |  A
+B d|d|d| |b| | | |b|  B                B  | | | | | | | | |  B
+C  | | |b|b|b| |b|b|b C                C  | | | | | | | | |  C
+D  |b| | |c| |c| | |  D                D  | | | | | | | | |  D
+E b|b|b| |c| |c| | |  E                E  | | | | | | | | |  E
+F  | | | |c|c|c|c| |  F                F  | | | | | | | | |  F
+G  | | | |c|c|c|c| |  G                G  | | | | | | | | |  G
+H  | | | | |c| |c| |  H                H  | | | | | | | | |  H
+I  | | | | | | | | |  I                I  | | | | | | | | |  I
+J  | | | | | | | | |  J                J  | | | | | | | | |  J
+K  | | | | | | | | |  K                K  | | | | | | | | |  K
+L  | | | | | | | | |  L                L  | | | | | | | | |  L
+M  | | | | | | | | |  M                M  | | | | | | | | |  M
+N  | | | | | | | | |  N                N  | | | | | | | | |  N
+O  | | | | | | | | |  O                O  | | | | | | | | |  O
+P  | | | | | | | | |  P                P  | | | | | | | | |  P
+Q  | | | | | | | | |  Q                Q  | | | | | | | | |  Q
+R  | | | | | | | | |  R                R  | | | | | | | | |  R
+S  | | | | | | | | |  S                S  | | | | | | | | |  S
+T  | | | | | | | | |  T                T  | | | | | | | | |  T
+  0|1|2|3|4|5|6|7|8|9                  0|1|2|3|4|5|6|7|8|9
+Player A, where would you like to fire at?
+You hit a Destroyer!
+     Your ocean                           Player A's ocean
+
+  0|1|2|3|4|5|6|7|8|9                  0|1|2|3|4|5|6|7|8|9
+A *|*|*|*|*|*|*|d|d|d A                A s|s|s|s|d|d| | | |  A
+B d|d|d| |b| | | |b|  B                B  | | | | | | | | |  B
+C  | | |b|b|b| |b|b|b C                C  | | | | | | | | |  C
+D  |b| | | | |c|c|c|c D                D  | | | | | | | | |  D
+E b|b|b| | |c|c|c| |  E                E  | | | | | | | | |  E
+F  | | | | | |c|c|c|c F                F  | | | | | | | | |  F
+G  | | | | |c|c|c| |  G                G  | | | | | | | | |  G
+H  | | | | | | | | |  H                H  | | | | | | | | |  H
+I  | | | | | | | | |  I                I  | | | | | | | | |  I
+J  | | | | | | | | |  J                J  | | | | | | | | |  J
+K  | | | | | | | | |  K                K  | | | | | | | | |  K
+L  | | | | | | | | |  L                L  | | | | | | | | |  L
+M  | | | | | | | | |  M                M  | | | | | | | | |  M
+N  | | | | | | | | |  N                N  | | | | | | | | |  N
+O  | | | | | | | | |  O                O  | | | | | | | | |  O
+P  | | | | | | | | |  P                P  | | | | | | | | |  P
+Q  | | | | | | | | |  Q                Q  | | | | | | | | |  Q
+R  | | | | | | | | |  R                R  | | | | | | | | |  R
+S  | | | | | | | | |  S                S  | | | | | | | | |  S
+T  | | | | | | | | |  T                T  | | | | | | | | |  T
+  0|1|2|3|4|5|6|7|8|9                  0|1|2|3|4|5|6|7|8|9
+Player B, where would you like to fire at?
+You hit a Destroyer!
+     Your ocean                           Player B's ocean
+
+  0|1|2|3|4|5|6|7|8|9                  0|1|2|3|4|5|6|7|8|9
+A *|*|*|*|*|*|*|d|d|d A                A s|s|s|s|d|d|d| | |  A
+B d|d|d| |b| | | |b|  B                B  | | | | | | | | |  B
+C  | | |b|b|b| |b|b|b C                C  | | | | | | | | |  C
+D  |b| | |c| |c| | |  D                D  | | | | | | | | |  D
+E b|b|b| |c| |c| | |  E                E  | | | | | | | | |  E
+F  | | | |c|c|c|c| |  F                F  | | | | | | | | |  F
+G  | | | |c|c|c|c| |  G                G  | | | | | | | | |  G
+H  | | | | |c| |c| |  H                H  | | | | | | | | |  H
+I  | | | | | | | | |  I                I  | | | | | | | | |  I
+J  | | | | | | | | |  J                J  | | | | | | | | |  J
+K  | | | | | | | | |  K                K  | | | | | | | | |  K
+L  | | | | | | | | |  L                L  | | | | | | | | |  L
+M  | | | | | | | | |  M                M  | | | | | | | | |  M
+N  | | | | | | | | |  N                N  | | | | | | | | |  N
+O  | | | | | | | | |  O                O  | | | | | | | | |  O
+P  | | | | | | | | |  P                P  | | | | | | | | |  P
+Q  | | | | | | | | |  Q                Q  | | | | | | | | |  Q
+R  | | | | | | | | |  R                R  | | | | | | | | |  R
+S  | | | | | | | | |  S                S  | | | | | | | | |  S
+T  | | | | | | | | |  T                T  | | | | | | | | |  T
+  0|1|2|3|4|5|6|7|8|9                  0|1|2|3|4|5|6|7|8|9
+Player A, where would you like to fire at?
+You hit a Destroyer!
+     Your ocean                           Player A's ocean
+
+  0|1|2|3|4|5|6|7|8|9                  0|1|2|3|4|5|6|7|8|9
+A *|*|*|*|*|*|*|*|d|d A                A s|s|s|s|d|d|d| | |  A
+B d|d|d| |b| | | |b|  B                B  | | | | | | | | |  B
+C  | | |b|b|b| |b|b|b C                C  | | | | | | | | |  C
+D  |b| | | | |c|c|c|c D                D  | | | | | | | | |  D
+E b|b|b| | |c|c|c| |  E                E  | | | | | | | | |  E
+F  | | | | | |c|c|c|c F                F  | | | | | | | | |  F
+G  | | | | |c|c|c| |  G                G  | | | | | | | | |  G
+H  | | | | | | | | |  H                H  | | | | | | | | |  H
+I  | | | | | | | | |  I                I  | | | | | | | | |  I
+J  | | | | | | | | |  J                J  | | | | | | | | |  J
+K  | | | | | | | | |  K                K  | | | | | | | | |  K
+L  | | | | | | | | |  L                L  | | | | | | | | |  L
+M  | | | | | | | | |  M                M  | | | | | | | | |  M
+N  | | | | | | | | |  N                N  | | | | | | | | |  N
+O  | | | | | | | | |  O                O  | | | | | | | | |  O
+P  | | | | | | | | |  P                P  | | | | | | | | |  P
+Q  | | | | | | | | |  Q                Q  | | | | | | | | |  Q
+R  | | | | | | | | |  R                R  | | | | | | | | |  R
+S  | | | | | | | | |  S                S  | | | | | | | | |  S
+T  | | | | | | | | |  T                T  | | | | | | | | |  T
+  0|1|2|3|4|5|6|7|8|9                  0|1|2|3|4|5|6|7|8|9
+Player B, where would you like to fire at?
+You hit a Destroyer!
+     Your ocean                           Player B's ocean
+
+  0|1|2|3|4|5|6|7|8|9                  0|1|2|3|4|5|6|7|8|9
+A *|*|*|*|*|*|*|*|d|d A                A s|s|s|s|d|d|d|d| |  A
+B d|d|d| |b| | | |b|  B                B  | | | | | | | | |  B
+C  | | |b|b|b| |b|b|b C                C  | | | | | | | | |  C
+D  |b| | |c| |c| | |  D                D  | | | | | | | | |  D
+E b|b|b| |c| |c| | |  E                E  | | | | | | | | |  E
+F  | | | |c|c|c|c| |  F                F  | | | | | | | | |  F
+G  | | | |c|c|c|c| |  G                G  | | | | | | | | |  G
+H  | | | | |c| |c| |  H                H  | | | | | | | | |  H
+I  | | | | | | | | |  I                I  | | | | | | | | |  I
+J  | | | | | | | | |  J                J  | | | | | | | | |  J
+K  | | | | | | | | |  K                K  | | | | | | | | |  K
+L  | | | | | | | | |  L                L  | | | | | | | | |  L
+M  | | | | | | | | |  M                M  | | | | | | | | |  M
+N  | | | | | | | | |  N                N  | | | | | | | | |  N
+O  | | | | | | | | |  O                O  | | | | | | | | |  O
+P  | | | | | | | | |  P                P  | | | | | | | | |  P
+Q  | | | | | | | | |  Q                Q  | | | | | | | | |  Q
+R  | | | | | | | | |  R                R  | | | | | | | | |  R
+S  | | | | | | | | |  S                S  | | | | | | | | |  S
+T  | | | | | | | | |  T                T  | | | | | | | | |  T
+  0|1|2|3|4|5|6|7|8|9                  0|1|2|3|4|5|6|7|8|9
+Player A, where would you like to fire at?
+You hit a Destroyer!
+     Your ocean                           Player A's ocean
+
+  0|1|2|3|4|5|6|7|8|9                  0|1|2|3|4|5|6|7|8|9
+A *|*|*|*|*|*|*|*|*|d A                A s|s|s|s|d|d|d|d| |  A
+B d|d|d| |b| | | |b|  B                B  | | | | | | | | |  B
+C  | | |b|b|b| |b|b|b C                C  | | | | | | | | |  C
+D  |b| | | | |c|c|c|c D                D  | | | | | | | | |  D
+E b|b|b| | |c|c|c| |  E                E  | | | | | | | | |  E
+F  | | | | | |c|c|c|c F                F  | | | | | | | | |  F
+G  | | | | |c|c|c| |  G                G  | | | | | | | | |  G
+H  | | | | | | | | |  H                H  | | | | | | | | |  H
+I  | | | | | | | | |  I                I  | | | | | | | | |  I
+J  | | | | | | | | |  J                J  | | | | | | | | |  J
+K  | | | | | | | | |  K                K  | | | | | | | | |  K
+L  | | | | | | | | |  L                L  | | | | | | | | |  L
+M  | | | | | | | | |  M                M  | | | | | | | | |  M
+N  | | | | | | | | |  N                N  | | | | | | | | |  N
+O  | | | | | | | | |  O                O  | | | | | | | | |  O
+P  | | | | | | | | |  P                P  | | | | | | | | |  P
+Q  | | | | | | | | |  Q                Q  | | | | | | | | |  Q
+R  | | | | | | | | |  R                R  | | | | | | | | |  R
+S  | | | | | | | | |  S                S  | | | | | | | | |  S
+T  | | | | | | | | |  T                T  | | | | | | | | |  T
+  0|1|2|3|4|5|6|7|8|9                  0|1|2|3|4|5|6|7|8|9
+Player B, where would you like to fire at?
+You hit a Destroyer!
+     Your ocean                           Player B's ocean
+
+  0|1|2|3|4|5|6|7|8|9                  0|1|2|3|4|5|6|7|8|9
+A *|*|*|*|*|*|*|*|*|d A                A s|s|s|s|d|d|d|d|d|  A
+B d|d|d| |b| | | |b|  B                B  | | | | | | | | |  B
+C  | | |b|b|b| |b|b|b C                C  | | | | | | | | |  C
+D  |b| | |c| |c| | |  D                D  | | | | | | | | |  D
+E b|b|b| |c| |c| | |  E                E  | | | | | | | | |  E
+F  | | | |c|c|c|c| |  F                F  | | | | | | | | |  F
+G  | | | |c|c|c|c| |  G                G  | | | | | | | | |  G
+H  | | | | |c| |c| |  H                H  | | | | | | | | |  H
+I  | | | | | | | | |  I                I  | | | | | | | | |  I
+J  | | | | | | | | |  J                J  | | | | | | | | |  J
+K  | | | | | | | | |  K                K  | | | | | | | | |  K
+L  | | | | | | | | |  L                L  | | | | | | | | |  L
+M  | | | | | | | | |  M                M  | | | | | | | | |  M
+N  | | | | | | | | |  N                N  | | | | | | | | |  N
+O  | | | | | | | | |  O                O  | | | | | | | | |  O
+P  | | | | | | | | |  P                P  | | | | | | | | |  P
+Q  | | | | | | | | |  Q                Q  | | | | | | | | |  Q
+R  | | | | | | | | |  R                R  | | | | | | | | |  R
+S  | | | | | | | | |  S                S  | | | | | | | | |  S
+T  | | | | | | | | |  T                T  | | | | | | | | |  T
+  0|1|2|3|4|5|6|7|8|9                  0|1|2|3|4|5|6|7|8|9
+Player A, where would you like to fire at?
+You hit a Destroyer!
+     Your ocean                           Player A's ocean
+
+  0|1|2|3|4|5|6|7|8|9                  0|1|2|3|4|5|6|7|8|9
+A *|*|*|*|*|*|*|*|*|* A                A s|s|s|s|d|d|d|d|d|  A
+B d|d|d| |b| | | |b|  B                B  | | | | | | | | |  B
+C  | | |b|b|b| |b|b|b C                C  | | | | | | | | |  C
+D  |b| | | | |c|c|c|c D                D  | | | | | | | | |  D
+E b|b|b| | |c|c|c| |  E                E  | | | | | | | | |  E
+F  | | | | | |c|c|c|c F                F  | | | | | | | | |  F
+G  | | | | |c|c|c| |  G                G  | | | | | | | | |  G
+H  | | | | | | | | |  H                H  | | | | | | | | |  H
+I  | | | | | | | | |  I                I  | | | | | | | | |  I
+J  | | | | | | | | |  J                J  | | | | | | | | |  J
+K  | | | | | | | | |  K                K  | | | | | | | | |  K
+L  | | | | | | | | |  L                L  | | | | | | | | |  L
+M  | | | | | | | | |  M                M  | | | | | | | | |  M
+N  | | | | | | | | |  N                N  | | | | | | | | |  N
+O  | | | | | | | | |  O                O  | | | | | | | | |  O
+P  | | | | | | | | |  P                P  | | | | | | | | |  P
+Q  | | | | | | | | |  Q                Q  | | | | | | | | |  Q
+R  | | | | | | | | |  R                R  | | | | | | | | |  R
+S  | | | | | | | | |  S                S  | | | | | | | | |  S
+T  | | | | | | | | |  T                T  | | | | | | | | |  T
+  0|1|2|3|4|5|6|7|8|9                  0|1|2|3|4|5|6|7|8|9
+Player B, where would you like to fire at?
+You hit a Destroyer!
+     Your ocean                           Player B's ocean
+
+  0|1|2|3|4|5|6|7|8|9                  0|1|2|3|4|5|6|7|8|9
+A *|*|*|*|*|*|*|*|*|* A                A s|s|s|s|d|d|d|d|d|d A
+B d|d|d| |b| | | |b|  B                B  | | | | | | | | |  B
+C  | | |b|b|b| |b|b|b C                C  | | | | | | | | |  C
+D  |b| | |c| |c| | |  D                D  | | | | | | | | |  D
+E b|b|b| |c| |c| | |  E                E  | | | | | | | | |  E
+F  | | | |c|c|c|c| |  F                F  | | | | | | | | |  F
+G  | | | |c|c|c|c| |  G                G  | | | | | | | | |  G
+H  | | | | |c| |c| |  H                H  | | | | | | | | |  H
+I  | | | | | | | | |  I                I  | | | | | | | | |  I
+J  | | | | | | | | |  J                J  | | | | | | | | |  J
+K  | | | | | | | | |  K                K  | | | | | | | | |  K
+L  | | | | | | | | |  L                L  | | | | | | | | |  L
+M  | | | | | | | | |  M                M  | | | | | | | | |  M
+N  | | | | | | | | |  N                N  | | | | | | | | |  N
+O  | | | | | | | | |  O                O  | | | | | | | | |  O
+P  | | | | | | | | |  P                P  | | | | | | | | |  P
+Q  | | | | | | | | |  Q                Q  | | | | | | | | |  Q
+R  | | | | | | | | |  R                R  | | | | | | | | |  R
+S  | | | | | | | | |  S                S  | | | | | | | | |  S
+T  | | | | | | | | |  T                T  | | | | | | | | |  T
+  0|1|2|3|4|5|6|7|8|9                  0|1|2|3|4|5|6|7|8|9
+Player A, where would you like to fire at?
+You hit a Destroyer!
+     Your ocean                           Player A's ocean
+
+  0|1|2|3|4|5|6|7|8|9                  0|1|2|3|4|5|6|7|8|9
+A *|*|*|*|*|*|*|*|*|* A                A s|s|s|s|d|d|d|d|d|d A
+B *|d|d| |b| | | |b|  B                B  | | | | | | | | |  B
+C  | | |b|b|b| |b|b|b C                C  | | | | | | | | |  C
+D  |b| | | | |c|c|c|c D                D  | | | | | | | | |  D
+E b|b|b| | |c|c|c| |  E                E  | | | | | | | | |  E
+F  | | | | | |c|c|c|c F                F  | | | | | | | | |  F
+G  | | | | |c|c|c| |  G                G  | | | | | | | | |  G
+H  | | | | | | | | |  H                H  | | | | | | | | |  H
+I  | | | | | | | | |  I                I  | | | | | | | | |  I
+J  | | | | | | | | |  J                J  | | | | | | | | |  J
+K  | | | | | | | | |  K                K  | | | | | | | | |  K
+L  | | | | | | | | |  L                L  | | | | | | | | |  L
+M  | | | | | | | | |  M                M  | | | | | | | | |  M
+N  | | | | | | | | |  N                N  | | | | | | | | |  N
+O  | | | | | | | | |  O                O  | | | | | | | | |  O
+P  | | | | | | | | |  P                P  | | | | | | | | |  P
+Q  | | | | | | | | |  Q                Q  | | | | | | | | |  Q
+R  | | | | | | | | |  R                R  | | | | | | | | |  R
+S  | | | | | | | | |  S                S  | | | | | | | | |  S
+T  | | | | | | | | |  T                T  | | | | | | | | |  T
+  0|1|2|3|4|5|6|7|8|9                  0|1|2|3|4|5|6|7|8|9
+Player B, where would you like to fire at?
+You hit a Destroyer!
+     Your ocean                           Player B's ocean
+
+  0|1|2|3|4|5|6|7|8|9                  0|1|2|3|4|5|6|7|8|9
+A *|*|*|*|*|*|*|*|*|* A                A s|s|s|s|d|d|d|d|d|d A
+B *|d|d| |b| | | |b|  B                B d| | | | | | | | |  B
+C  | | |b|b|b| |b|b|b C                C  | | | | | | | | |  C
+D  |b| | |c| |c| | |  D                D  | | | | | | | | |  D
+E b|b|b| |c| |c| | |  E                E  | | | | | | | | |  E
+F  | | | |c|c|c|c| |  F                F  | | | | | | | | |  F
+G  | | | |c|c|c|c| |  G                G  | | | | | | | | |  G
+H  | | | | |c| |c| |  H                H  | | | | | | | | |  H
+I  | | | | | | | | |  I                I  | | | | | | | | |  I
+J  | | | | | | | | |  J                J  | | | | | | | | |  J
+K  | | | | | | | | |  K                K  | | | | | | | | |  K
+L  | | | | | | | | |  L                L  | | | | | | | | |  L
+M  | | | | | | | | |  M                M  | | | | | | | | |  M
+N  | | | | | | | | |  N                N  | | | | | | | | |  N
+O  | | | | | | | | |  O                O  | | | | | | | | |  O
+P  | | | | | | | | |  P                P  | | | | | | | | |  P
+Q  | | | | | | | | |  Q                Q  | | | | | | | | |  Q
+R  | | | | | | | | |  R                R  | | | | | | | | |  R
+S  | | | | | | | | |  S                S  | | | | | | | | |  S
+T  | | | | | | | | |  T                T  | | | | | | | | |  T
+  0|1|2|3|4|5|6|7|8|9                  0|1|2|3|4|5|6|7|8|9
+Player A, where would you like to fire at?
+You hit a Destroyer!
+     Your ocean                           Player A's ocean
+
+  0|1|2|3|4|5|6|7|8|9                  0|1|2|3|4|5|6|7|8|9
+A *|*|*|*|*|*|*|*|*|* A                A s|s|s|s|d|d|d|d|d|d A
+B *|*|d| |b| | | |b|  B                B d| | | | | | | | |  B
+C  | | |b|b|b| |b|b|b C                C  | | | | | | | | |  C
+D  |b| | | | |c|c|c|c D                D  | | | | | | | | |  D
+E b|b|b| | |c|c|c| |  E                E  | | | | | | | | |  E
+F  | | | | | |c|c|c|c F                F  | | | | | | | | |  F
+G  | | | | |c|c|c| |  G                G  | | | | | | | | |  G
+H  | | | | | | | | |  H                H  | | | | | | | | |  H
+I  | | | | | | | | |  I                I  | | | | | | | | |  I
+J  | | | | | | | | |  J                J  | | | | | | | | |  J
+K  | | | | | | | | |  K                K  | | | | | | | | |  K
+L  | | | | | | | | |  L                L  | | | | | | | | |  L
+M  | | | | | | | | |  M                M  | | | | | | | | |  M
+N  | | | | | | | | |  N                N  | | | | | | | | |  N
+O  | | | | | | | | |  O                O  | | | | | | | | |  O
+P  | | | | | | | | |  P                P  | | | | | | | | |  P
+Q  | | | | | | | | |  Q                Q  | | | | | | | | |  Q
+R  | | | | | | | | |  R                R  | | | | | | | | |  R
+S  | | | | | | | | |  S                S  | | | | | | | | |  S
+T  | | | | | | | | |  T                T  | | | | | | | | |  T
+  0|1|2|3|4|5|6|7|8|9                  0|1|2|3|4|5|6|7|8|9
+Player B, where would you like to fire at?
+You hit a Destroyer!
+     Your ocean                           Player B's ocean
+
+  0|1|2|3|4|5|6|7|8|9                  0|1|2|3|4|5|6|7|8|9
+A *|*|*|*|*|*|*|*|*|* A                A s|s|s|s|d|d|d|d|d|d A
+B *|*|d| |b| | | |b|  B                B d|d| | | | | | | |  B
+C  | | |b|b|b| |b|b|b C                C  | | | | | | | | |  C
+D  |b| | |c| |c| | |  D                D  | | | | | | | | |  D
+E b|b|b| |c| |c| | |  E                E  | | | | | | | | |  E
+F  | | | |c|c|c|c| |  F                F  | | | | | | | | |  F
+G  | | | |c|c|c|c| |  G                G  | | | | | | | | |  G
+H  | | | | |c| |c| |  H                H  | | | | | | | | |  H
+I  | | | | | | | | |  I                I  | | | | | | | | |  I
+J  | | | | | | | | |  J                J  | | | | | | | | |  J
+K  | | | | | | | | |  K                K  | | | | | | | | |  K
+L  | | | | | | | | |  L                L  | | | | | | | | |  L
+M  | | | | | | | | |  M                M  | | | | | | | | |  M
+N  | | | | | | | | |  N                N  | | | | | | | | |  N
+O  | | | | | | | | |  O                O  | | | | | | | | |  O
+P  | | | | | | | | |  P                P  | | | | | | | | |  P
+Q  | | | | | | | | |  Q                Q  | | | | | | | | |  Q
+R  | | | | | | | | |  R                R  | | | | | | | | |  R
+S  | | | | | | | | |  S                S  | | | | | | | | |  S
+T  | | | | | | | | |  T                T  | | | | | | | | |  T
+  0|1|2|3|4|5|6|7|8|9                  0|1|2|3|4|5|6|7|8|9
+Player A, where would you like to fire at?
+You hit a Destroyer!
+     Your ocean                           Player A's ocean
+
+  0|1|2|3|4|5|6|7|8|9                  0|1|2|3|4|5|6|7|8|9
+A *|*|*|*|*|*|*|*|*|* A                A s|s|s|s|d|d|d|d|d|d A
+B *|*|*| |b| | | |b|  B                B d|d| | | | | | | |  B
+C  | | |b|b|b| |b|b|b C                C  | | | | | | | | |  C
+D  |b| | | | |c|c|c|c D                D  | | | | | | | | |  D
+E b|b|b| | |c|c|c| |  E                E  | | | | | | | | |  E
+F  | | | | | |c|c|c|c F                F  | | | | | | | | |  F
+G  | | | | |c|c|c| |  G                G  | | | | | | | | |  G
+H  | | | | | | | | |  H                H  | | | | | | | | |  H
+I  | | | | | | | | |  I                I  | | | | | | | | |  I
+J  | | | | | | | | |  J                J  | | | | | | | | |  J
+K  | | | | | | | | |  K                K  | | | | | | | | |  K
+L  | | | | | | | | |  L                L  | | | | | | | | |  L
+M  | | | | | | | | |  M                M  | | | | | | | | |  M
+N  | | | | | | | | |  N                N  | | | | | | | | |  N
+O  | | | | | | | | |  O                O  | | | | | | | | |  O
+P  | | | | | | | | |  P                P  | | | | | | | | |  P
+Q  | | | | | | | | |  Q                Q  | | | | | | | | |  Q
+R  | | | | | | | | |  R                R  | | | | | | | | |  R
+S  | | | | | | | | |  S                S  | | | | | | | | |  S
+T  | | | | | | | | |  T                T  | | | | | | | | |  T
+  0|1|2|3|4|5|6|7|8|9                  0|1|2|3|4|5|6|7|8|9
+Player B, where would you like to fire at?
+You hit a Destroyer!
+     Your ocean                           Player B's ocean
+
+  0|1|2|3|4|5|6|7|8|9                  0|1|2|3|4|5|6|7|8|9
+A *|*|*|*|*|*|*|*|*|* A                A s|s|s|s|d|d|d|d|d|d A
+B *|*|*| |b| | | |b|  B                B d|d|d| | | | | | |  B
+C  | | |b|b|b| |b|b|b C                C  | | | | | | | | |  C
+D  |b| | |c| |c| | |  D                D  | | | | | | | | |  D
+E b|b|b| |c| |c| | |  E                E  | | | | | | | | |  E
+F  | | | |c|c|c|c| |  F                F  | | | | | | | | |  F
+G  | | | |c|c|c|c| |  G                G  | | | | | | | | |  G
+H  | | | | |c| |c| |  H                H  | | | | | | | | |  H
+I  | | | | | | | | |  I                I  | | | | | | | | |  I
+J  | | | | | | | | |  J                J  | | | | | | | | |  J
+K  | | | | | | | | |  K                K  | | | | | | | | |  K
+L  | | | | | | | | |  L                L  | | | | | | | | |  L
+M  | | | | | | | | |  M                M  | | | | | | | | |  M
+N  | | | | | | | | |  N                N  | | | | | | | | |  N
+O  | | | | | | | | |  O                O  | | | | | | | | |  O
+P  | | | | | | | | |  P                P  | | | | | | | | |  P
+Q  | | | | | | | | |  Q                Q  | | | | | | | | |  Q
+R  | | | | | | | | |  R                R  | | | | | | | | |  R
+S  | | | | | | | | |  S                S  | | | | | | | | |  S
+T  | | | | | | | | |  T                T  | | | | | | | | |  T
+  0|1|2|3|4|5|6|7|8|9                  0|1|2|3|4|5|6|7|8|9
+Player A, where would you like to fire at?
+You hit a Battleship!
+     Your ocean                           Player A's ocean
+
+  0|1|2|3|4|5|6|7|8|9                  0|1|2|3|4|5|6|7|8|9
+A *|*|*|*|*|*|*|*|*|* A                A s|s|s|s|d|d|d|d|d|d A
+B *|*|*| |*| | | |b|  B                B d|d|d| | | | | | |  B
+C  | | |b|b|b| |b|b|b C                C  | | | | | | | | |  C
+D  |b| | | | |c|c|c|c D                D  | | | | | | | | |  D
+E b|b|b| | |c|c|c| |  E                E  | | | | | | | | |  E
+F  | | | | | |c|c|c|c F                F  | | | | | | | | |  F
+G  | | | | |c|c|c| |  G                G  | | | | | | | | |  G
+H  | | | | | | | | |  H                H  | | | | | | | | |  H
+I  | | | | | | | | |  I                I  | | | | | | | | |  I
+J  | | | | | | | | |  J                J  | | | | | | | | |  J
+K  | | | | | | | | |  K                K  | | | | | | | | |  K
+L  | | | | | | | | |  L                L  | | | | | | | | |  L
+M  | | | | | | | | |  M                M  | | | | | | | | |  M
+N  | | | | | | | | |  N                N  | | | | | | | | |  N
+O  | | | | | | | | |  O                O  | | | | | | | | |  O
+P  | | | | | | | | |  P                P  | | | | | | | | |  P
+Q  | | | | | | | | |  Q                Q  | | | | | | | | |  Q
+R  | | | | | | | | |  R                R  | | | | | | | | |  R
+S  | | | | | | | | |  S                S  | | | | | | | | |  S
+T  | | | | | | | | |  T                T  | | | | | | | | |  T
+  0|1|2|3|4|5|6|7|8|9                  0|1|2|3|4|5|6|7|8|9
+Player B, where would you like to fire at?
+You hit a Battleship!
+     Your ocean                           Player B's ocean
+
+  0|1|2|3|4|5|6|7|8|9                  0|1|2|3|4|5|6|7|8|9
+A *|*|*|*|*|*|*|*|*|* A                A s|s|s|s|d|d|d|d|d|d A
+B *|*|*| |*| | | |b|  B                B d|d|d| |b| | | | |  B
+C  | | |b|b|b| |b|b|b C                C  | | | | | | | | |  C
+D  |b| | |c| |c| | |  D                D  | | | | | | | | |  D
+E b|b|b| |c| |c| | |  E                E  | | | | | | | | |  E
+F  | | | |c|c|c|c| |  F                F  | | | | | | | | |  F
+G  | | | |c|c|c|c| |  G                G  | | | | | | | | |  G
+H  | | | | |c| |c| |  H                H  | | | | | | | | |  H
+I  | | | | | | | | |  I                I  | | | | | | | | |  I
+J  | | | | | | | | |  J                J  | | | | | | | | |  J
+K  | | | | | | | | |  K                K  | | | | | | | | |  K
+L  | | | | | | | | |  L                L  | | | | | | | | |  L
+M  | | | | | | | | |  M                M  | | | | | | | | |  M
+N  | | | | | | | | |  N                N  | | | | | | | | |  N
+O  | | | | | | | | |  O                O  | | | | | | | | |  O
+P  | | | | | | | | |  P                P  | | | | | | | | |  P
+Q  | | | | | | | | |  Q                Q  | | | | | | | | |  Q
+R  | | | | | | | | |  R                R  | | | | | | | | |  R
+S  | | | | | | | | |  S                S  | | | | | | | | |  S
+T  | | | | | | | | |  T                T  | | | | | | | | |  T
+  0|1|2|3|4|5|6|7|8|9                  0|1|2|3|4|5|6|7|8|9
+Player A, where would you like to fire at?
+You hit a Battleship!
+     Your ocean                           Player A's ocean
+
+  0|1|2|3|4|5|6|7|8|9                  0|1|2|3|4|5|6|7|8|9
+A *|*|*|*|*|*|*|*|*|* A                A s|s|s|s|d|d|d|d|d|d A
+B *|*|*| |*| | | |*|  B                B d|d|d| |b| | | | |  B
+C  | | |b|b|b| |b|b|b C                C  | | | | | | | | |  C
+D  |b| | | | |c|c|c|c D                D  | | | | | | | | |  D
+E b|b|b| | |c|c|c| |  E                E  | | | | | | | | |  E
+F  | | | | | |c|c|c|c F                F  | | | | | | | | |  F
+G  | | | | |c|c|c| |  G                G  | | | | | | | | |  G
+H  | | | | | | | | |  H                H  | | | | | | | | |  H
+I  | | | | | | | | |  I                I  | | | | | | | | |  I
+J  | | | | | | | | |  J                J  | | | | | | | | |  J
+K  | | | | | | | | |  K                K  | | | | | | | | |  K
+L  | | | | | | | | |  L                L  | | | | | | | | |  L
+M  | | | | | | | | |  M                M  | | | | | | | | |  M
+N  | | | | | | | | |  N                N  | | | | | | | | |  N
+O  | | | | | | | | |  O                O  | | | | | | | | |  O
+P  | | | | | | | | |  P                P  | | | | | | | | |  P
+Q  | | | | | | | | |  Q                Q  | | | | | | | | |  Q
+R  | | | | | | | | |  R                R  | | | | | | | | |  R
+S  | | | | | | | | |  S                S  | | | | | | | | |  S
+T  | | | | | | | | |  T                T  | | | | | | | | |  T
+  0|1|2|3|4|5|6|7|8|9                  0|1|2|3|4|5|6|7|8|9
+Player B, where would you like to fire at?
+You hit a Battleship!
+     Your ocean                           Player B's ocean
+
+  0|1|2|3|4|5|6|7|8|9                  0|1|2|3|4|5|6|7|8|9
+A *|*|*|*|*|*|*|*|*|* A                A s|s|s|s|d|d|d|d|d|d A
+B *|*|*| |*| | | |*|  B                B d|d|d| |b| | | |b|  B
+C  | | |b|b|b| |b|b|b C                C  | | | | | | | | |  C
+D  |b| | |c| |c| | |  D                D  | | | | | | | | |  D
+E b|b|b| |c| |c| | |  E                E  | | | | | | | | |  E
+F  | | | |c|c|c|c| |  F                F  | | | | | | | | |  F
+G  | | | |c|c|c|c| |  G                G  | | | | | | | | |  G
+H  | | | | |c| |c| |  H                H  | | | | | | | | |  H
+I  | | | | | | | | |  I                I  | | | | | | | | |  I
+J  | | | | | | | | |  J                J  | | | | | | | | |  J
+K  | | | | | | | | |  K                K  | | | | | | | | |  K
+L  | | | | | | | | |  L                L  | | | | | | | | |  L
+M  | | | | | | | | |  M                M  | | | | | | | | |  M
+N  | | | | | | | | |  N                N  | | | | | | | | |  N
+O  | | | | | | | | |  O                O  | | | | | | | | |  O
+P  | | | | | | | | |  P                P  | | | | | | | | |  P
+Q  | | | | | | | | |  Q                Q  | | | | | | | | |  Q
+R  | | | | | | | | |  R                R  | | | | | | | | |  R
+S  | | | | | | | | |  S                S  | | | | | | | | |  S
+T  | | | | | | | | |  T                T  | | | | | | | | |  T
+  0|1|2|3|4|5|6|7|8|9                  0|1|2|3|4|5|6|7|8|9
+Player A, where would you like to fire at?
+You hit a Battleship!
+     Your ocean                           Player A's ocean
+
+  0|1|2|3|4|5|6|7|8|9                  0|1|2|3|4|5|6|7|8|9
+A *|*|*|*|*|*|*|*|*|* A                A s|s|s|s|d|d|d|d|d|d A
+B *|*|*| |*| | | |*|  B                B d|d|d| |b| | | |b|  B
+C  | | |*|b|b| |b|b|b C                C  | | | | | | | | |  C
+D  |b| | | | |c|c|c|c D                D  | | | | | | | | |  D
+E b|b|b| | |c|c|c| |  E                E  | | | | | | | | |  E
+F  | | | | | |c|c|c|c F                F  | | | | | | | | |  F
+G  | | | | |c|c|c| |  G                G  | | | | | | | | |  G
+H  | | | | | | | | |  H                H  | | | | | | | | |  H
+I  | | | | | | | | |  I                I  | | | | | | | | |  I
+J  | | | | | | | | |  J                J  | | | | | | | | |  J
+K  | | | | | | | | |  K                K  | | | | | | | | |  K
+L  | | | | | | | | |  L                L  | | | | | | | | |  L
+M  | | | | | | | | |  M                M  | | | | | | | | |  M
+N  | | | | | | | | |  N                N  | | | | | | | | |  N
+O  | | | | | | | | |  O                O  | | | | | | | | |  O
+P  | | | | | | | | |  P                P  | | | | | | | | |  P
+Q  | | | | | | | | |  Q                Q  | | | | | | | | |  Q
+R  | | | | | | | | |  R                R  | | | | | | | | |  R
+S  | | | | | | | | |  S                S  | | | | | | | | |  S
+T  | | | | | | | | |  T                T  | | | | | | | | |  T
+  0|1|2|3|4|5|6|7|8|9                  0|1|2|3|4|5|6|7|8|9
+Player B, where would you like to fire at?
+You hit a Battleship!
+     Your ocean                           Player B's ocean
+
+  0|1|2|3|4|5|6|7|8|9                  0|1|2|3|4|5|6|7|8|9
+A *|*|*|*|*|*|*|*|*|* A                A s|s|s|s|d|d|d|d|d|d A
+B *|*|*| |*| | | |*|  B                B d|d|d| |b| | | |b|  B
+C  | | |*|b|b| |b|b|b C                C  | | |b| | | | | |  C
+D  |b| | |c| |c| | |  D                D  | | | | | | | | |  D
+E b|b|b| |c| |c| | |  E                E  | | | | | | | | |  E
+F  | | | |c|c|c|c| |  F                F  | | | | | | | | |  F
+G  | | | |c|c|c|c| |  G                G  | | | | | | | | |  G
+H  | | | | |c| |c| |  H                H  | | | | | | | | |  H
+I  | | | | | | | | |  I                I  | | | | | | | | |  I
+J  | | | | | | | | |  J                J  | | | | | | | | |  J
+K  | | | | | | | | |  K                K  | | | | | | | | |  K
+L  | | | | | | | | |  L                L  | | | | | | | | |  L
+M  | | | | | | | | |  M                M  | | | | | | | | |  M
+N  | | | | | | | | |  N                N  | | | | | | | | |  N
+O  | | | | | | | | |  O                O  | | | | | | | | |  O
+P  | | | | | | | | |  P                P  | | | | | | | | |  P
+Q  | | | | | | | | |  Q                Q  | | | | | | | | |  Q
+R  | | | | | | | | |  R                R  | | | | | | | | |  R
+S  | | | | | | | | |  S                S  | | | | | | | | |  S
+T  | | | | | | | | |  T                T  | | | | | | | | |  T
+  0|1|2|3|4|5|6|7|8|9                  0|1|2|3|4|5|6|7|8|9
+Player A, where would you like to fire at?
+You hit a Battleship!
+     Your ocean                           Player A's ocean
+
+  0|1|2|3|4|5|6|7|8|9                  0|1|2|3|4|5|6|7|8|9
+A *|*|*|*|*|*|*|*|*|* A                A s|s|s|s|d|d|d|d|d|d A
+B *|*|*| |*| | | |*|  B                B d|d|d| |b| | | |b|  B
+C  | | |*|*|b| |b|b|b C                C  | | |b| | | | | |  C
+D  |b| | | | |c|c|c|c D                D  | | | | | | | | |  D
+E b|b|b| | |c|c|c| |  E                E  | | | | | | | | |  E
+F  | | | | | |c|c|c|c F                F  | | | | | | | | |  F
+G  | | | | |c|c|c| |  G                G  | | | | | | | | |  G
+H  | | | | | | | | |  H                H  | | | | | | | | |  H
+I  | | | | | | | | |  I                I  | | | | | | | | |  I
+J  | | | | | | | | |  J                J  | | | | | | | | |  J
+K  | | | | | | | | |  K                K  | | | | | | | | |  K
+L  | | | | | | | | |  L                L  | | | | | | | | |  L
+M  | | | | | | | | |  M                M  | | | | | | | | |  M
+N  | | | | | | | | |  N                N  | | | | | | | | |  N
+O  | | | | | | | | |  O                O  | | | | | | | | |  O
+P  | | | | | | | | |  P                P  | | | | | | | | |  P
+Q  | | | | | | | | |  Q                Q  | | | | | | | | |  Q
+R  | | | | | | | | |  R                R  | | | | | | | | |  R
+S  | | | | | | | | |  S                S  | | | | | | | | |  S
+T  | | | | | | | | |  T                T  | | | | | | | | |  T
+  0|1|2|3|4|5|6|7|8|9                  0|1|2|3|4|5|6|7|8|9
+Player B, where would you like to fire at?
+You hit a Battleship!
+     Your ocean                           Player B's ocean
+
+  0|1|2|3|4|5|6|7|8|9                  0|1|2|3|4|5|6|7|8|9
+A *|*|*|*|*|*|*|*|*|* A                A s|s|s|s|d|d|d|d|d|d A
+B *|*|*| |*| | | |*|  B                B d|d|d| |b| | | |b|  B
+C  | | |*|*|b| |b|b|b C                C  | | |b|b| | | | |  C
+D  |b| | |c| |c| | |  D                D  | | | | | | | | |  D
+E b|b|b| |c| |c| | |  E                E  | | | | | | | | |  E
+F  | | | |c|c|c|c| |  F                F  | | | | | | | | |  F
+G  | | | |c|c|c|c| |  G                G  | | | | | | | | |  G
+H  | | | | |c| |c| |  H                H  | | | | | | | | |  H
+I  | | | | | | | | |  I                I  | | | | | | | | |  I
+J  | | | | | | | | |  J                J  | | | | | | | | |  J
+K  | | | | | | | | |  K                K  | | | | | | | | |  K
+L  | | | | | | | | |  L                L  | | | | | | | | |  L
+M  | | | | | | | | |  M                M  | | | | | | | | |  M
+N  | | | | | | | | |  N                N  | | | | | | | | |  N
+O  | | | | | | | | |  O                O  | | | | | | | | |  O
+P  | | | | | | | | |  P                P  | | | | | | | | |  P
+Q  | | | | | | | | |  Q                Q  | | | | | | | | |  Q
+R  | | | | | | | | |  R                R  | | | | | | | | |  R
+S  | | | | | | | | |  S                S  | | | | | | | | |  S
+T  | | | | | | | | |  T                T  | | | | | | | | |  T
+  0|1|2|3|4|5|6|7|8|9                  0|1|2|3|4|5|6|7|8|9
+Player A, where would you like to fire at?
+You hit a Battleship!
+     Your ocean                           Player A's ocean
+
+  0|1|2|3|4|5|6|7|8|9                  0|1|2|3|4|5|6|7|8|9
+A *|*|*|*|*|*|*|*|*|* A                A s|s|s|s|d|d|d|d|d|d A
+B *|*|*| |*| | | |*|  B                B d|d|d| |b| | | |b|  B
+C  | | |*|*|*| |b|b|b C                C  | | |b|b| | | | |  C
+D  |b| | | | |c|c|c|c D                D  | | | | | | | | |  D
+E b|b|b| | |c|c|c| |  E                E  | | | | | | | | |  E
+F  | | | | | |c|c|c|c F                F  | | | | | | | | |  F
+G  | | | | |c|c|c| |  G                G  | | | | | | | | |  G
+H  | | | | | | | | |  H                H  | | | | | | | | |  H
+I  | | | | | | | | |  I                I  | | | | | | | | |  I
+J  | | | | | | | | |  J                J  | | | | | | | | |  J
+K  | | | | | | | | |  K                K  | | | | | | | | |  K
+L  | | | | | | | | |  L                L  | | | | | | | | |  L
+M  | | | | | | | | |  M                M  | | | | | | | | |  M
+N  | | | | | | | | |  N                N  | | | | | | | | |  N
+O  | | | | | | | | |  O                O  | | | | | | | | |  O
+P  | | | | | | | | |  P                P  | | | | | | | | |  P
+Q  | | | | | | | | |  Q                Q  | | | | | | | | |  Q
+R  | | | | | | | | |  R                R  | | | | | | | | |  R
+S  | | | | | | | | |  S                S  | | | | | | | | |  S
+T  | | | | | | | | |  T                T  | | | | | | | | |  T
+  0|1|2|3|4|5|6|7|8|9                  0|1|2|3|4|5|6|7|8|9
+Player B, where would you like to fire at?
+You hit a Battleship!
+     Your ocean                           Player B's ocean
+
+  0|1|2|3|4|5|6|7|8|9                  0|1|2|3|4|5|6|7|8|9
+A *|*|*|*|*|*|*|*|*|* A                A s|s|s|s|d|d|d|d|d|d A
+B *|*|*| |*| | | |*|  B                B d|d|d| |b| | | |b|  B
+C  | | |*|*|*| |b|b|b C                C  | | |b|b|b| | | |  C
+D  |b| | |c| |c| | |  D                D  | | | | | | | | |  D
+E b|b|b| |c| |c| | |  E                E  | | | | | | | | |  E
+F  | | | |c|c|c|c| |  F                F  | | | | | | | | |  F
+G  | | | |c|c|c|c| |  G                G  | | | | | | | | |  G
+H  | | | | |c| |c| |  H                H  | | | | | | | | |  H
+I  | | | | | | | | |  I                I  | | | | | | | | |  I
+J  | | | | | | | | |  J                J  | | | | | | | | |  J
+K  | | | | | | | | |  K                K  | | | | | | | | |  K
+L  | | | | | | | | |  L                L  | | | | | | | | |  L
+M  | | | | | | | | |  M                M  | | | | | | | | |  M
+N  | | | | | | | | |  N                N  | | | | | | | | |  N
+O  | | | | | | | | |  O                O  | | | | | | | | |  O
+P  | | | | | | | | |  P                P  | | | | | | | | |  P
+Q  | | | | | | | | |  Q                Q  | | | | | | | | |  Q
+R  | | | | | | | | |  R                R  | | | | | | | | |  R
+S  | | | | | | | | |  S                S  | | | | | | | | |  S
+T  | | | | | | | | |  T                T  | | | | | | | | |  T
+  0|1|2|3|4|5|6|7|8|9                  0|1|2|3|4|5|6|7|8|9
+Player A, where would you like to fire at?
+You hit a Battleship!
+     Your ocean                           Player A's ocean
+
+  0|1|2|3|4|5|6|7|8|9                  0|1|2|3|4|5|6|7|8|9
+A *|*|*|*|*|*|*|*|*|* A                A s|s|s|s|d|d|d|d|d|d A
+B *|*|*| |*| | | |*|  B                B d|d|d| |b| | | |b|  B
+C  | | |*|*|*| |*|b|b C                C  | | |b|b|b| | | |  C
+D  |b| | | | |c|c|c|c D                D  | | | | | | | | |  D
+E b|b|b| | |c|c|c| |  E                E  | | | | | | | | |  E
+F  | | | | | |c|c|c|c F                F  | | | | | | | | |  F
+G  | | | | |c|c|c| |  G                G  | | | | | | | | |  G
+H  | | | | | | | | |  H                H  | | | | | | | | |  H
+I  | | | | | | | | |  I                I  | | | | | | | | |  I
+J  | | | | | | | | |  J                J  | | | | | | | | |  J
+K  | | | | | | | | |  K                K  | | | | | | | | |  K
+L  | | | | | | | | |  L                L  | | | | | | | | |  L
+M  | | | | | | | | |  M                M  | | | | | | | | |  M
+N  | | | | | | | | |  N                N  | | | | | | | | |  N
+O  | | | | | | | | |  O                O  | | | | | | | | |  O
+P  | | | | | | | | |  P                P  | | | | | | | | |  P
+Q  | | | | | | | | |  Q                Q  | | | | | | | | |  Q
+R  | | | | | | | | |  R                R  | | | | | | | | |  R
+S  | | | | | | | | |  S                S  | | | | | | | | |  S
+T  | | | | | | | | |  T                T  | | | | | | | | |  T
+  0|1|2|3|4|5|6|7|8|9                  0|1|2|3|4|5|6|7|8|9
+Player B, where would you like to fire at?
+You hit a Battleship!
+     Your ocean                           Player B's ocean
+
+  0|1|2|3|4|5|6|7|8|9                  0|1|2|3|4|5|6|7|8|9
+A *|*|*|*|*|*|*|*|*|* A                A s|s|s|s|d|d|d|d|d|d A
+B *|*|*| |*| | | |*|  B                B d|d|d| |b| | | |b|  B
+C  | | |*|*|*| |*|b|b C                C  | | |b|b|b| |b| |  C
+D  |b| | |c| |c| | |  D                D  | | | | | | | | |  D
+E b|b|b| |c| |c| | |  E                E  | | | | | | | | |  E
+F  | | | |c|c|c|c| |  F                F  | | | | | | | | |  F
+G  | | | |c|c|c|c| |  G                G  | | | | | | | | |  G
+H  | | | | |c| |c| |  H                H  | | | | | | | | |  H
+I  | | | | | | | | |  I                I  | | | | | | | | |  I
+J  | | | | | | | | |  J                J  | | | | | | | | |  J
+K  | | | | | | | | |  K                K  | | | | | | | | |  K
+L  | | | | | | | | |  L                L  | | | | | | | | |  L
+M  | | | | | | | | |  M                M  | | | | | | | | |  M
+N  | | | | | | | | |  N                N  | | | | | | | | |  N
+O  | | | | | | | | |  O                O  | | | | | | | | |  O
+P  | | | | | | | | |  P                P  | | | | | | | | |  P
+Q  | | | | | | | | |  Q                Q  | | | | | | | | |  Q
+R  | | | | | | | | |  R                R  | | | | | | | | |  R
+S  | | | | | | | | |  S                S  | | | | | | | | |  S
+T  | | | | | | | | |  T                T  | | | | | | | | |  T
+  0|1|2|3|4|5|6|7|8|9                  0|1|2|3|4|5|6|7|8|9
+Player A, where would you like to fire at?
+You hit a Battleship!
+     Your ocean                           Player A's ocean
+
+  0|1|2|3|4|5|6|7|8|9                  0|1|2|3|4|5|6|7|8|9
+A *|*|*|*|*|*|*|*|*|* A                A s|s|s|s|d|d|d|d|d|d A
+B *|*|*| |*| | | |*|  B                B d|d|d| |b| | | |b|  B
+C  | | |*|*|*| |*|*|b C                C  | | |b|b|b| |b| |  C
+D  |b| | | | |c|c|c|c D                D  | | | | | | | | |  D
+E b|b|b| | |c|c|c| |  E                E  | | | | | | | | |  E
+F  | | | | | |c|c|c|c F                F  | | | | | | | | |  F
+G  | | | | |c|c|c| |  G                G  | | | | | | | | |  G
+H  | | | | | | | | |  H                H  | | | | | | | | |  H
+I  | | | | | | | | |  I                I  | | | | | | | | |  I
+J  | | | | | | | | |  J                J  | | | | | | | | |  J
+K  | | | | | | | | |  K                K  | | | | | | | | |  K
+L  | | | | | | | | |  L                L  | | | | | | | | |  L
+M  | | | | | | | | |  M                M  | | | | | | | | |  M
+N  | | | | | | | | |  N                N  | | | | | | | | |  N
+O  | | | | | | | | |  O                O  | | | | | | | | |  O
+P  | | | | | | | | |  P                P  | | | | | | | | |  P
+Q  | | | | | | | | |  Q                Q  | | | | | | | | |  Q
+R  | | | | | | | | |  R                R  | | | | | | | | |  R
+S  | | | | | | | | |  S                S  | | | | | | | | |  S
+T  | | | | | | | | |  T                T  | | | | | | | | |  T
+  0|1|2|3|4|5|6|7|8|9                  0|1|2|3|4|5|6|7|8|9
+Player B, where would you like to fire at?
+You hit a Battleship!
+     Your ocean                           Player B's ocean
+
+  0|1|2|3|4|5|6|7|8|9                  0|1|2|3|4|5|6|7|8|9
+A *|*|*|*|*|*|*|*|*|* A                A s|s|s|s|d|d|d|d|d|d A
+B *|*|*| |*| | | |*|  B                B d|d|d| |b| | | |b|  B
+C  | | |*|*|*| |*|*|b C                C  | | |b|b|b| |b|b|  C
+D  |b| | |c| |c| | |  D                D  | | | | | | | | |  D
+E b|b|b| |c| |c| | |  E                E  | | | | | | | | |  E
+F  | | | |c|c|c|c| |  F                F  | | | | | | | | |  F
+G  | | | |c|c|c|c| |  G                G  | | | | | | | | |  G
+H  | | | | |c| |c| |  H                H  | | | | | | | | |  H
+I  | | | | | | | | |  I                I  | | | | | | | | |  I
+J  | | | | | | | | |  J                J  | | | | | | | | |  J
+K  | | | | | | | | |  K                K  | | | | | | | | |  K
+L  | | | | | | | | |  L                L  | | | | | | | | |  L
+M  | | | | | | | | |  M                M  | | | | | | | | |  M
+N  | | | | | | | | |  N                N  | | | | | | | | |  N
+O  | | | | | | | | |  O                O  | | | | | | | | |  O
+P  | | | | | | | | |  P                P  | | | | | | | | |  P
+Q  | | | | | | | | |  Q                Q  | | | | | | | | |  Q
+R  | | | | | | | | |  R                R  | | | | | | | | |  R
+S  | | | | | | | | |  S                S  | | | | | | | | |  S
+T  | | | | | | | | |  T                T  | | | | | | | | |  T
+  0|1|2|3|4|5|6|7|8|9                  0|1|2|3|4|5|6|7|8|9
+Player A, where would you like to fire at?
+You hit a Battleship!
+     Your ocean                           Player A's ocean
+
+  0|1|2|3|4|5|6|7|8|9                  0|1|2|3|4|5|6|7|8|9
+A *|*|*|*|*|*|*|*|*|* A                A s|s|s|s|d|d|d|d|d|d A
+B *|*|*| |*| | | |*|  B                B d|d|d| |b| | | |b|  B
+C  | | |*|*|*| |*|*|* C                C  | | |b|b|b| |b|b|  C
+D  |b| | | | |c|c|c|c D                D  | | | | | | | | |  D
+E b|b|b| | |c|c|c| |  E                E  | | | | | | | | |  E
+F  | | | | | |c|c|c|c F                F  | | | | | | | | |  F
+G  | | | | |c|c|c| |  G                G  | | | | | | | | |  G
+H  | | | | | | | | |  H                H  | | | | | | | | |  H
+I  | | | | | | | | |  I                I  | | | | | | | | |  I
+J  | | | | | | | | |  J                J  | | | | | | | | |  J
+K  | | | | | | | | |  K                K  | | | | | | | | |  K
+L  | | | | | | | | |  L                L  | | | | | | | | |  L
+M  | | | | | | | | |  M                M  | | | | | | | | |  M
+N  | | | | | | | | |  N                N  | | | | | | | | |  N
+O  | | | | | | | | |  O                O  | | | | | | | | |  O
+P  | | | | | | | | |  P                P  | | | | | | | | |  P
+Q  | | | | | | | | |  Q                Q  | | | | | | | | |  Q
+R  | | | | | | | | |  R                R  | | | | | | | | |  R
+S  | | | | | | | | |  S                S  | | | | | | | | |  S
+T  | | | | | | | | |  T                T  | | | | | | | | |  T
+  0|1|2|3|4|5|6|7|8|9                  0|1|2|3|4|5|6|7|8|9
+Player B, where would you like to fire at?
+You hit a Battleship!
+     Your ocean                           Player B's ocean
+
+  0|1|2|3|4|5|6|7|8|9                  0|1|2|3|4|5|6|7|8|9
+A *|*|*|*|*|*|*|*|*|* A                A s|s|s|s|d|d|d|d|d|d A
+B *|*|*| |*| | | |*|  B                B d|d|d| |b| | | |b|  B
+C  | | |*|*|*| |*|*|* C                C  | | |b|b|b| |b|b|b C
+D  |b| | |c| |c| | |  D                D  | | | | | | | | |  D
+E b|b|b| |c| |c| | |  E                E  | | | | | | | | |  E
+F  | | | |c|c|c|c| |  F                F  | | | | | | | | |  F
+G  | | | |c|c|c|c| |  G                G  | | | | | | | | |  G
+H  | | | | |c| |c| |  H                H  | | | | | | | | |  H
+I  | | | | | | | | |  I                I  | | | | | | | | |  I
+J  | | | | | | | | |  J                J  | | | | | | | | |  J
+K  | | | | | | | | |  K                K  | | | | | | | | |  K
+L  | | | | | | | | |  L                L  | | | | | | | | |  L
+M  | | | | | | | | |  M                M  | | | | | | | | |  M
+N  | | | | | | | | |  N                N  | | | | | | | | |  N
+O  | | | | | | | | |  O                O  | | | | | | | | |  O
+P  | | | | | | | | |  P                P  | | | | | | | | |  P
+Q  | | | | | | | | |  Q                Q  | | | | | | | | |  Q
+R  | | | | | | | | |  R                R  | | | | | | | | |  R
+S  | | | | | | | | |  S                S  | | | | | | | | |  S
+T  | | | | | | | | |  T                T  | | | | | | | | |  T
+  0|1|2|3|4|5|6|7|8|9                  0|1|2|3|4|5|6|7|8|9
+Player A, where would you like to fire at?
+You hit a Battleship!
+     Your ocean                           Player A's ocean
+
+  0|1|2|3|4|5|6|7|8|9                  0|1|2|3|4|5|6|7|8|9
+A *|*|*|*|*|*|*|*|*|* A                A s|s|s|s|d|d|d|d|d|d A
+B *|*|*| |*| | | |*|  B                B d|d|d| |b| | | |b|  B
+C  | | |*|*|*| |*|*|* C                C  | | |b|b|b| |b|b|b C
+D  |*| | | | |c|c|c|c D                D  | | | | | | | | |  D
+E b|b|b| | |c|c|c| |  E                E  | | | | | | | | |  E
+F  | | | | | |c|c|c|c F                F  | | | | | | | | |  F
+G  | | | | |c|c|c| |  G                G  | | | | | | | | |  G
+H  | | | | | | | | |  H                H  | | | | | | | | |  H
+I  | | | | | | | | |  I                I  | | | | | | | | |  I
+J  | | | | | | | | |  J                J  | | | | | | | | |  J
+K  | | | | | | | | |  K                K  | | | | | | | | |  K
+L  | | | | | | | | |  L                L  | | | | | | | | |  L
+M  | | | | | | | | |  M                M  | | | | | | | | |  M
+N  | | | | | | | | |  N                N  | | | | | | | | |  N
+O  | | | | | | | | |  O                O  | | | | | | | | |  O
+P  | | | | | | | | |  P                P  | | | | | | | | |  P
+Q  | | | | | | | | |  Q                Q  | | | | | | | | |  Q
+R  | | | | | | | | |  R                R  | | | | | | | | |  R
+S  | | | | | | | | |  S                S  | | | | | | | | |  S
+T  | | | | | | | | |  T                T  | | | | | | | | |  T
+  0|1|2|3|4|5|6|7|8|9                  0|1|2|3|4|5|6|7|8|9
+Player B, where would you like to fire at?
+You hit a Battleship!
+     Your ocean                           Player B's ocean
+
+  0|1|2|3|4|5|6|7|8|9                  0|1|2|3|4|5|6|7|8|9
+A *|*|*|*|*|*|*|*|*|* A                A s|s|s|s|d|d|d|d|d|d A
+B *|*|*| |*| | | |*|  B                B d|d|d| |b| | | |b|  B
+C  | | |*|*|*| |*|*|* C                C  | | |b|b|b| |b|b|b C
+D  |*| | |c| |c| | |  D                D  |b| | | | | | | |  D
+E b|b|b| |c| |c| | |  E                E  | | | | | | | | |  E
+F  | | | |c|c|c|c| |  F                F  | | | | | | | | |  F
+G  | | | |c|c|c|c| |  G                G  | | | | | | | | |  G
+H  | | | | |c| |c| |  H                H  | | | | | | | | |  H
+I  | | | | | | | | |  I                I  | | | | | | | | |  I
+J  | | | | | | | | |  J                J  | | | | | | | | |  J
+K  | | | | | | | | |  K                K  | | | | | | | | |  K
+L  | | | | | | | | |  L                L  | | | | | | | | |  L
+M  | | | | | | | | |  M                M  | | | | | | | | |  M
+N  | | | | | | | | |  N                N  | | | | | | | | |  N
+O  | | | | | | | | |  O                O  | | | | | | | | |  O
+P  | | | | | | | | |  P                P  | | | | | | | | |  P
+Q  | | | | | | | | |  Q                Q  | | | | | | | | |  Q
+R  | | | | | | | | |  R                R  | | | | | | | | |  R
+S  | | | | | | | | |  S                S  | | | | | | | | |  S
+T  | | | | | | | | |  T                T  | | | | | | | | |  T
+  0|1|2|3|4|5|6|7|8|9                  0|1|2|3|4|5|6|7|8|9
+Player A, where would you like to fire at?
+You missed!
+     Your ocean                           Player A's ocean
+
+  0|1|2|3|4|5|6|7|8|9                  0|1|2|3|4|5|6|7|8|9
+A *|*|*|*|*|*|*|*|*|* A                A s|s|s|s|d|d|d|d|d|d A
+B *|*|*| |*| | | |*|  B                B d|d|d| |b| | | |b|  B
+C  | | |*|*|*| |*|*|* C                C  | | |b|b|b| |b|b|b C
+D  |*| | | | |c|c|c|c D                D  |b| | | | | | | |  D
+E b|b|b| | |c|c|c| |  E                E  | | | | | | | | |  E
+F  | | | | | |c|c|c|c F                F  | | | | | | | | |  F
+G  | | | | |c|c|c| |  G                G  | | | | | | | | |  G
+H  | | | | | | | | |  H                H  | | | | | | | | |  H
+I  | | | | | | | | |  I                I  | | | | | | | | |  I
+J  | | | | | | | | |  J                J  | | | | | | | | |  J
+K  | | | | | | | | |  K                K  | | | | | | | | |  K
+L  | | | | | | | | |  L                L  | | | | | | | | |  L
+M  | | | | | | | | |  M                M  | | | | | | | | |  M
+N  | | | | | | | | |  N                N  | | | | | | | | |  N
+O  | | | | | | | | |  O                O  | | | | | | | | |  O
+P  | | | | | | | | |  P                P  | | | | | | | | |  P
+Q  | | | | | | | | |  Q                Q  | | | | | | | | |  Q
+R  | | | | | | | | |  R                R  | | | | | | | | |  R
+S  | | | | | | | | |  S                S  | | | | | | | | |  S
+T  | | | | | | | | |  T                T  | | | | | | | | |  T
+  0|1|2|3|4|5|6|7|8|9                  0|1|2|3|4|5|6|7|8|9
+Player B, where would you like to fire at?
+You hit a Carrier!
+     Your ocean                           Player B's ocean
+
+  0|1|2|3|4|5|6|7|8|9                  0|1|2|3|4|5|6|7|8|9
+A *|*|*|*|*|*|*|*|*|* A                A s|s|s|s|d|d|d|d|d|d A
+B *|*|*| |*| | | |*|  B                B d|d|d| |b| | | |b|  B
+C  | | |*|*|*| |*|*|* C                C  | | |b|b|b| |b|b|b C
+D  |*| | |*| |c| | |  D                D  |b| | |X| | | | |  D
+E b|b|b| |c| |c| | |  E                E  | | | | | | | | |  E
+F  | | | |c|c|c|c| |  F                F  | | | | | | | | |  F
+G  | | | |c|c|c|c| |  G                G  | | | | | | | | |  G
+H  | | | | |c| |c| |  H                H  | | | | | | | | |  H
+I  | | | | | | | | |  I                I  | | | | | | | | |  I
+J  | | | | | | | | |  J                J  | | | | | | | | |  J
+K  | | | | | | | | |  K                K  | | | | | | | | |  K
+L  | | | | | | | | |  L                L  | | | | | | | | |  L
+M  | | | | | | | | |  M                M  | | | | | | | | |  M
+N  | | | | | | | | |  N                N  | | | | | | | | |  N
+O  | | | | | | | | |  O                O  | | | | | | | | |  O
+P  | | | | | | | | |  P                P  | | | | | | | | |  P
+Q  | | | | | | | | |  Q                Q  | | | | | | | | |  Q
+R  | | | | | | | | |  R                R  | | | | | | | | |  R
+S  | | | | | | | | |  S                S  | | | | | | | | |  S
+T  | | | | | | | | |  T                T  | | | | | | | | |  T
+  0|1|2|3|4|5|6|7|8|9                  0|1|2|3|4|5|6|7|8|9
+Player A, where would you like to fire at?
+You hit a Carrier!
+     Your ocean                           Player A's ocean
+
+  0|1|2|3|4|5|6|7|8|9                  0|1|2|3|4|5|6|7|8|9
+A *|*|*|*|*|*|*|*|*|* A                A s|s|s|s|d|d|d|d|d|d A
+B *|*|*| |*| | | |*|  B                B d|d|d| |b| | | |b|  B
+C  | | |*|*|*| |*|*|* C                C  | | |b|b|b| |b|b|b C
+D  |*| | | | |*|c|c|c D                D  |b| | |c| | | | |  D
+E b|b|b| | |c|c|c| |  E                E  | | | | | | | | |  E
+F  | | | | | |c|c|c|c F                F  | | | | | | | | |  F
+G  | | | | |c|c|c| |  G                G  | | | | | | | | |  G
+H  | | | | | | | | |  H                H  | | | | | | | | |  H
+I  | | | | | | | | |  I                I  | | | | | | | | |  I
+J  | | | | | | | | |  J                J  | | | | | | | | |  J
+K  | | | | | | | | |  K                K  | | | | | | | | |  K
+L  | | | | | | | | |  L                L  | | | | | | | | |  L
+M  | | | | | | | | |  M                M  | | | | | | | | |  M
+N  | | | | | | | | |  N                N  | | | | | | | | |  N
+O  | | | | | | | | |  O                O  | | | | | | | | |  O
+P  | | | | | | | | |  P                P  | | | | | | | | |  P
+Q  | | | | | | | | |  Q                Q  | | | | | | | | |  Q
+R  | | | | | | | | |  R                R  | | | | | | | | |  R
+S  | | | | | | | | |  S                S  | | | | | | | | |  S
+T  | | | | | | | | |  T                T  | | | | | | | | |  T
+  0|1|2|3|4|5|6|7|8|9                  0|1|2|3|4|5|6|7|8|9
+Player B, where would you like to fire at?
+You hit a Carrier!
+     Your ocean                           Player B's ocean
+
+  0|1|2|3|4|5|6|7|8|9                  0|1|2|3|4|5|6|7|8|9
+A *|*|*|*|*|*|*|*|*|* A                A s|s|s|s|d|d|d|d|d|d A
+B *|*|*| |*| | | |*|  B                B d|d|d| |b| | | |b|  B
+C  | | |*|*|*| |*|*|* C                C  | | |b|b|b| |b|b|b C
+D  |*| | |*| |*| | |  D                D  |b| | |X| |c| | |  D
+E b|b|b| |c| |c| | |  E                E  | | | | | | | | |  E
+F  | | | |c|c|c|c| |  F                F  | | | | | | | | |  F
+G  | | | |c|c|c|c| |  G                G  | | | | | | | | |  G
+H  | | | | |c| |c| |  H                H  | | | | | | | | |  H
+I  | | | | | | | | |  I                I  | | | | | | | | |  I
+J  | | | | | | | | |  J                J  | | | | | | | | |  J
+K  | | | | | | | | |  K                K  | | | | | | | | |  K
+L  | | | | | | | | |  L                L  | | | | | | | | |  L
+M  | | | | | | | | |  M                M  | | | | | | | | |  M
+N  | | | | | | | | |  N                N  | | | | | | | | |  N
+O  | | | | | | | | |  O                O  | | | | | | | | |  O
+P  | | | | | | | | |  P                P  | | | | | | | | |  P
+Q  | | | | | | | | |  Q                Q  | | | | | | | | |  Q
+R  | | | | | | | | |  R                R  | | | | | | | | |  R
+S  | | | | | | | | |  S                S  | | | | | | | | |  S
+T  | | | | | | | | |  T                T  | | | | | | | | |  T
+  0|1|2|3|4|5|6|7|8|9                  0|1|2|3|4|5|6|7|8|9
+Player A, where would you like to fire at?
+You hit a Battleship!
+     Your ocean                           Player A's ocean
+
+  0|1|2|3|4|5|6|7|8|9                  0|1|2|3|4|5|6|7|8|9
+A *|*|*|*|*|*|*|*|*|* A                A s|s|s|s|d|d|d|d|d|d A
+B *|*|*| |*| | | |*|  B                B d|d|d| |b| | | |b|  B
+C  | | |*|*|*| |*|*|* C                C  | | |b|b|b| |b|b|b C
+D  |*| | | | |*|c|c|c D                D  |b| | |c| |c| | |  D
+E *|b|b| | |c|c|c| |  E                E  | | | | | | | | |  E
+F  | | | | | |c|c|c|c F                F  | | | | | | | | |  F
+G  | | | | |c|c|c| |  G                G  | | | | | | | | |  G
+H  | | | | | | | | |  H                H  | | | | | | | | |  H
+I  | | | | | | | | |  I                I  | | | | | | | | |  I
+J  | | | | | | | | |  J                J  | | | | | | | | |  J
+K  | | | | | | | | |  K                K  | | | | | | | | |  K
+L  | | | | | | | | |  L                L  | | | | | | | | |  L
+M  | | | | | | | | |  M                M  | | | | | | | | |  M
+N  | | | | | | | | |  N                N  | | | | | | | | |  N
+O  | | | | | | | | |  O                O  | | | | | | | | |  O
+P  | | | | | | | | |  P                P  | | | | | | | | |  P
+Q  | | | | | | | | |  Q                Q  | | | | | | | | |  Q
+R  | | | | | | | | |  R                R  | | | | | | | | |  R
+S  | | | | | | | | |  S                S  | | | | | | | | |  S
+T  | | | | | | | | |  T                T  | | | | | | | | |  T
+  0|1|2|3|4|5|6|7|8|9                  0|1|2|3|4|5|6|7|8|9
+Player B, where would you like to fire at?
+You hit a Battleship!
+     Your ocean                           Player B's ocean
+
+  0|1|2|3|4|5|6|7|8|9                  0|1|2|3|4|5|6|7|8|9
+A *|*|*|*|*|*|*|*|*|* A                A s|s|s|s|d|d|d|d|d|d A
+B *|*|*| |*| | | |*|  B                B d|d|d| |b| | | |b|  B
+C  | | |*|*|*| |*|*|* C                C  | | |b|b|b| |b|b|b C
+D  |*| | |*| |*| | |  D                D  |b| | |X| |c| | |  D
+E *|b|b| |c| |c| | |  E                E b| | | | | | | | |  E
+F  | | | |c|c|c|c| |  F                F  | | | | | | | | |  F
+G  | | | |c|c|c|c| |  G                G  | | | | | | | | |  G
+H  | | | | |c| |c| |  H                H  | | | | | | | | |  H
+I  | | | | | | | | |  I                I  | | | | | | | | |  I
+J  | | | | | | | | |  J                J  | | | | | | | | |  J
+K  | | | | | | | | |  K                K  | | | | | | | | |  K
+L  | | | | | | | | |  L                L  | | | | | | | | |  L
+M  | | | | | | | | |  M                M  | | | | | | | | |  M
+N  | | | | | | | | |  N                N  | | | | | | | | |  N
+O  | | | | | | | | |  O                O  | | | | | | | | |  O
+P  | | | | | | | | |  P                P  | | | | | | | | |  P
+Q  | | | | | | | | |  Q                Q  | | | | | | | | |  Q
+R  | | | | | | | | |  R                R  | | | | | | | | |  R
+S  | | | | | | | | |  S                S  | | | | | | | | |  S
+T  | | | | | | | | |  T                T  | | | | | | | | |  T
+  0|1|2|3|4|5|6|7|8|9                  0|1|2|3|4|5|6|7|8|9
+Player A, where would you like to fire at?
+You hit a Battleship!
+     Your ocean                           Player A's ocean
+
+  0|1|2|3|4|5|6|7|8|9                  0|1|2|3|4|5|6|7|8|9
+A *|*|*|*|*|*|*|*|*|* A                A s|s|s|s|d|d|d|d|d|d A
+B *|*|*| |*| | | |*|  B                B d|d|d| |b| | | |b|  B
+C  | | |*|*|*| |*|*|* C                C  | | |b|b|b| |b|b|b C
+D  |*| | | | |*|c|c|c D                D  |b| | |c| |c| | |  D
+E *|*|b| | |c|c|c| |  E                E b| | | | | | | | |  E
+F  | | | | | |c|c|c|c F                F  | | | | | | | | |  F
+G  | | | | |c|c|c| |  G                G  | | | | | | | | |  G
+H  | | | | | | | | |  H                H  | | | | | | | | |  H
+I  | | | | | | | | |  I                I  | | | | | | | | |  I
+J  | | | | | | | | |  J                J  | | | | | | | | |  J
+K  | | | | | | | | |  K                K  | | | | | | | | |  K
+L  | | | | | | | | |  L                L  | | | | | | | | |  L
+M  | | | | | | | | |  M                M  | | | | | | | | |  M
+N  | | | | | | | | |  N                N  | | | | | | | | |  N
+O  | | | | | | | | |  O                O  | | | | | | | | |  O
+P  | | | | | | | | |  P                P  | | | | | | | | |  P
+Q  | | | | | | | | |  Q                Q  | | | | | | | | |  Q
+R  | | | | | | | | |  R                R  | | | | | | | | |  R
+S  | | | | | | | | |  S                S  | | | | | | | | |  S
+T  | | | | | | | | |  T                T  | | | | | | | | |  T
+  0|1|2|3|4|5|6|7|8|9                  0|1|2|3|4|5|6|7|8|9
+Player B, where would you like to fire at?
+You hit a Battleship!
+     Your ocean                           Player B's ocean
+
+  0|1|2|3|4|5|6|7|8|9                  0|1|2|3|4|5|6|7|8|9
+A *|*|*|*|*|*|*|*|*|* A                A s|s|s|s|d|d|d|d|d|d A
+B *|*|*| |*| | | |*|  B                B d|d|d| |b| | | |b|  B
+C  | | |*|*|*| |*|*|* C                C  | | |b|b|b| |b|b|b C
+D  |*| | |*| |*| | |  D                D  |b| | |X| |c| | |  D
+E *|*|b| |c| |c| | |  E                E b|b| | | | | | | |  E
+F  | | | |c|c|c|c| |  F                F  | | | | | | | | |  F
+G  | | | |c|c|c|c| |  G                G  | | | | | | | | |  G
+H  | | | | |c| |c| |  H                H  | | | | | | | | |  H
+I  | | | | | | | | |  I                I  | | | | | | | | |  I
+J  | | | | | | | | |  J                J  | | | | | | | | |  J
+K  | | | | | | | | |  K                K  | | | | | | | | |  K
+L  | | | | | | | | |  L                L  | | | | | | | | |  L
+M  | | | | | | | | |  M                M  | | | | | | | | |  M
+N  | | | | | | | | |  N                N  | | | | | | | | |  N
+O  | | | | | | | | |  O                O  | | | | | | | | |  O
+P  | | | | | | | | |  P                P  | | | | | | | | |  P
+Q  | | | | | | | | |  Q                Q  | | | | | | | | |  Q
+R  | | | | | | | | |  R                R  | | | | | | | | |  R
+S  | | | | | | | | |  S                S  | | | | | | | | |  S
+T  | | | | | | | | |  T                T  | | | | | | | | |  T
+  0|1|2|3|4|5|6|7|8|9                  0|1|2|3|4|5|6|7|8|9
+Player A, where would you like to fire at?
+You hit a Battleship!
+     Your ocean                           Player A's ocean
+
+  0|1|2|3|4|5|6|7|8|9                  0|1|2|3|4|5|6|7|8|9
+A *|*|*|*|*|*|*|*|*|* A                A s|s|s|s|d|d|d|d|d|d A
+B *|*|*| |*| | | |*|  B                B d|d|d| |b| | | |b|  B
+C  | | |*|*|*| |*|*|* C                C  | | |b|b|b| |b|b|b C
+D  |*| | | | |*|c|c|c D                D  |b| | |c| |c| | |  D
+E *|*|*| | |c|c|c| |  E                E b|b| | | | | | | |  E
+F  | | | | | |c|c|c|c F                F  | | | | | | | | |  F
+G  | | | | |c|c|c| |  G                G  | | | | | | | | |  G
+H  | | | | | | | | |  H                H  | | | | | | | | |  H
+I  | | | | | | | | |  I                I  | | | | | | | | |  I
+J  | | | | | | | | |  J                J  | | | | | | | | |  J
+K  | | | | | | | | |  K                K  | | | | | | | | |  K
+L  | | | | | | | | |  L                L  | | | | | | | | |  L
+M  | | | | | | | | |  M                M  | | | | | | | | |  M
+N  | | | | | | | | |  N                N  | | | | | | | | |  N
+O  | | | | | | | | |  O                O  | | | | | | | | |  O
+P  | | | | | | | | |  P                P  | | | | | | | | |  P
+Q  | | | | | | | | |  Q                Q  | | | | | | | | |  Q
+R  | | | | | | | | |  R                R  | | | | | | | | |  R
+S  | | | | | | | | |  S                S  | | | | | | | | |  S
+T  | | | | | | | | |  T                T  | | | | | | | | |  T
+  0|1|2|3|4|5|6|7|8|9                  0|1|2|3|4|5|6|7|8|9
+Player B, where would you like to fire at?
+You hit a Battleship!
+     Your ocean                           Player B's ocean
+
+  0|1|2|3|4|5|6|7|8|9                  0|1|2|3|4|5|6|7|8|9
+A *|*|*|*|*|*|*|*|*|* A                A s|s|s|s|d|d|d|d|d|d A
+B *|*|*| |*| | | |*|  B                B d|d|d| |b| | | |b|  B
+C  | | |*|*|*| |*|*|* C                C  | | |b|b|b| |b|b|b C
+D  |*| | |*| |*| | |  D                D  |b| | |X| |c| | |  D
+E *|*|*| |c| |c| | |  E                E b|b|b| | | | | | |  E
+F  | | | |c|c|c|c| |  F                F  | | | | | | | | |  F
+G  | | | |c|c|c|c| |  G                G  | | | | | | | | |  G
+H  | | | | |c| |c| |  H                H  | | | | | | | | |  H
+I  | | | | | | | | |  I                I  | | | | | | | | |  I
+J  | | | | | | | | |  J                J  | | | | | | | | |  J
+K  | | | | | | | | |  K                K  | | | | | | | | |  K
+L  | | | | | | | | |  L                L  | | | | | | | | |  L
+M  | | | | | | | | |  M                M  | | | | | | | | |  M
+N  | | | | | | | | |  N                N  | | | | | | | | |  N
+O  | | | | | | | | |  O                O  | | | | | | | | |  O
+P  | | | | | | | | |  P                P  | | | | | | | | |  P
+Q  | | | | | | | | |  Q                Q  | | | | | | | | |  Q
+R  | | | | | | | | |  R                R  | | | | | | | | |  R
+S  | | | | | | | | |  S                S  | | | | | | | | |  S
+T  | | | | | | | | |  T                T  | | | | | | | | |  T
+  0|1|2|3|4|5|6|7|8|9                  0|1|2|3|4|5|6|7|8|9
+Player A, where would you like to fire at?
+You missed!
+     Your ocean                           Player A's ocean
+
+  0|1|2|3|4|5|6|7|8|9                  0|1|2|3|4|5|6|7|8|9
+A *|*|*|*|*|*|*|*|*|* A                A s|s|s|s|d|d|d|d|d|d A
+B *|*|*| |*| | | |*|  B                B d|d|d| |b| | | |b|  B
+C  | | |*|*|*| |*|*|* C                C  | | |b|b|b| |b|b|b C
+D  |*| | | | |*|c|c|c D                D  |b| | |c| |c| | |  D
+E *|*|*| | |c|c|c| |  E                E b|b|b| | | | | | |  E
+F  | | | | | |c|c|c|c F                F  | | | | | | | | |  F
+G  | | | | |c|c|c| |  G                G  | | | | | | | | |  G
+H  | | | | | | | | |  H                H  | | | | | | | | |  H
+I  | | | | | | | | |  I                I  | | | | | | | | |  I
+J  | | | | | | | | |  J                J  | | | | | | | | |  J
+K  | | | | | | | | |  K                K  | | | | | | | | |  K
+L  | | | | | | | | |  L                L  | | | | | | | | |  L
+M  | | | | | | | | |  M                M  | | | | | | | | |  M
+N  | | | | | | | | |  N                N  | | | | | | | | |  N
+O  | | | | | | | | |  O                O  | | | | | | | | |  O
+P  | | | | | | | | |  P                P  | | | | | | | | |  P
+Q  | | | | | | | | |  Q                Q  | | | | | | | | |  Q
+R  | | | | | | | | |  R                R  | | | | | | | | |  R
+S  | | | | | | | | |  S                S  | | | | | | | | |  S
+T  | | | | | | | | |  T                T  | | | | | | | | |  T
+  0|1|2|3|4|5|6|7|8|9                  0|1|2|3|4|5|6|7|8|9
+Player B, where would you like to fire at?
+You hit a Carrier!
+     Your ocean                           Player B's ocean
+
+  0|1|2|3|4|5|6|7|8|9                  0|1|2|3|4|5|6|7|8|9
+A *|*|*|*|*|*|*|*|*|* A                A s|s|s|s|d|d|d|d|d|d A
+B *|*|*| |*| | | |*|  B                B d|d|d| |b| | | |b|  B
+C  | | |*|*|*| |*|*|* C                C  | | |b|b|b| |b|b|b C
+D  |*| | |*| |*| | |  D                D  |b| | |X| |c| | |  D
+E *|*|*| |*| |c| | |  E                E b|b|b| |X| | | | |  E
+F  | | | |c|c|c|c| |  F                F  | | | | | | | | |  F
+G  | | | |c|c|c|c| |  G                G  | | | | | | | | |  G
+H  | | | | |c| |c| |  H                H  | | | | | | | | |  H
+I  | | | | | | | | |  I                I  | | | | | | | | |  I
+J  | | | | | | | | |  J                J  | | | | | | | | |  J
+K  | | | | | | | | |  K                K  | | | | | | | | |  K
+L  | | | | | | | | |  L                L  | | | | | | | | |  L
+M  | | | | | | | | |  M                M  | | | | | | | | |  M
+N  | | | | | | | | |  N                N  | | | | | | | | |  N
+O  | | | | | | | | |  O                O  | | | | | | | | |  O
+P  | | | | | | | | |  P                P  | | | | | | | | |  P
+Q  | | | | | | | | |  Q                Q  | | | | | | | | |  Q
+R  | | | | | | | | |  R                R  | | | | | | | | |  R
+S  | | | | | | | | |  S                S  | | | | | | | | |  S
+T  | | | | | | | | |  T                T  | | | | | | | | |  T
+  0|1|2|3|4|5|6|7|8|9                  0|1|2|3|4|5|6|7|8|9
+Player A, where would you like to fire at?
+You hit a Carrier!
+     Your ocean                           Player A's ocean
+
+  0|1|2|3|4|5|6|7|8|9                  0|1|2|3|4|5|6|7|8|9
+A *|*|*|*|*|*|*|*|*|* A                A s|s|s|s|d|d|d|d|d|d A
+B *|*|*| |*| | | |*|  B                B d|d|d| |b| | | |b|  B
+C  | | |*|*|*| |*|*|* C                C  | | |b|b|b| |b|b|b C
+D  |*| | | | |*|c|c|c D                D  |b| | |c| |c| | |  D
+E *|*|*| | |c|*|c| |  E                E b|b|b| |c| | | | |  E
+F  | | | | | |c|c|c|c F                F  | | | | | | | | |  F
+G  | | | | |c|c|c| |  G                G  | | | | | | | | |  G
+H  | | | | | | | | |  H                H  | | | | | | | | |  H
+I  | | | | | | | | |  I                I  | | | | | | | | |  I
+J  | | | | | | | | |  J                J  | | | | | | | | |  J
+K  | | | | | | | | |  K                K  | | | | | | | | |  K
+L  | | | | | | | | |  L                L  | | | | | | | | |  L
+M  | | | | | | | | |  M                M  | | | | | | | | |  M
+N  | | | | | | | | |  N                N  | | | | | | | | |  N
+O  | | | | | | | | |  O                O  | | | | | | | | |  O
+P  | | | | | | | | |  P                P  | | | | | | | | |  P
+Q  | | | | | | | | |  Q                Q  | | | | | | | | |  Q
+R  | | | | | | | | |  R                R  | | | | | | | | |  R
+S  | | | | | | | | |  S                S  | | | | | | | | |  S
+T  | | | | | | | | |  T                T  | | | | | | | | |  T
+  0|1|2|3|4|5|6|7|8|9                  0|1|2|3|4|5|6|7|8|9
+Player B, where would you like to fire at?
+You hit a Carrier!
+     Your ocean                           Player B's ocean
+
+  0|1|2|3|4|5|6|7|8|9                  0|1|2|3|4|5|6|7|8|9
+A *|*|*|*|*|*|*|*|*|* A                A s|s|s|s|d|d|d|d|d|d A
+B *|*|*| |*| | | |*|  B                B d|d|d| |b| | | |b|  B
+C  | | |*|*|*| |*|*|* C                C  | | |b|b|b| |b|b|b C
+D  |*| | |*| |*| | |  D                D  |b| | |X| |c| | |  D
+E *|*|*| |*| |*| | |  E                E b|b|b| |X| |c| | |  E
+F  | | | |c|c|c|c| |  F                F  | | | | | | | | |  F
+G  | | | |c|c|c|c| |  G                G  | | | | | | | | |  G
+H  | | | | |c| |c| |  H                H  | | | | | | | | |  H
+I  | | | | | | | | |  I                I  | | | | | | | | |  I
+J  | | | | | | | | |  J                J  | | | | | | | | |  J
+K  | | | | | | | | |  K                K  | | | | | | | | |  K
+L  | | | | | | | | |  L                L  | | | | | | | | |  L
+M  | | | | | | | | |  M                M  | | | | | | | | |  M
+N  | | | | | | | | |  N                N  | | | | | | | | |  N
+O  | | | | | | | | |  O                O  | | | | | | | | |  O
+P  | | | | | | | | |  P                P  | | | | | | | | |  P
+Q  | | | | | | | | |  Q                Q  | | | | | | | | |  Q
+R  | | | | | | | | |  R                R  | | | | | | | | |  R
+S  | | | | | | | | |  S                S  | | | | | | | | |  S
+T  | | | | | | | | |  T                T  | | | | | | | | |  T
+  0|1|2|3|4|5|6|7|8|9                  0|1|2|3|4|5|6|7|8|9
+Player A, where would you like to fire at?
+You missed!
+     Your ocean                           Player A's ocean
+
+  0|1|2|3|4|5|6|7|8|9                  0|1|2|3|4|5|6|7|8|9
+A *|*|*|*|*|*|*|*|*|* A                A s|s|s|s|d|d|d|d|d|d A
+B *|*|*| |*| | | |*|  B                B d|d|d| |b| | | |b|  B
+C  | | |*|*|*| |*|*|* C                C  | | |b|b|b| |b|b|b C
+D  |*| | | | |*|c|c|c D                D  |b| | |c| |c| | |  D
+E *|*|*| | |c|*|c| |  E                E b|b|b| |c| |c| | |  E
+F  | | | | | |c|c|c|c F                F  | | | | | | | | |  F
+G  | | | | |c|c|c| |  G                G  | | | | | | | | |  G
+H  | | | | | | | | |  H                H  | | | | | | | | |  H
+I  | | | | | | | | |  I                I  | | | | | | | | |  I
+J  | | | | | | | | |  J                J  | | | | | | | | |  J
+K  | | | | | | | | |  K                K  | | | | | | | | |  K
+L  | | | | | | | | |  L                L  | | | | | | | | |  L
+M  | | | | | | | | |  M                M  | | | | | | | | |  M
+N  | | | | | | | | |  N                N  | | | | | | | | |  N
+O  | | | | | | | | |  O                O  | | | | | | | | |  O
+P  | | | | | | | | |  P                P  | | | | | | | | |  P
+Q  | | | | | | | | |  Q                Q  | | | | | | | | |  Q
+R  | | | | | | | | |  R                R  | | | | | | | | |  R
+S  | | | | | | | | |  S                S  | | | | | | | | |  S
+T  | | | | | | | | |  T                T  | | | | | | | | |  T
+  0|1|2|3|4|5|6|7|8|9                  0|1|2|3|4|5|6|7|8|9
+Player B, where would you like to fire at?
+You hit a Carrier!
+     Your ocean                           Player B's ocean
+
+  0|1|2|3|4|5|6|7|8|9                  0|1|2|3|4|5|6|7|8|9
+A *|*|*|*|*|*|*|*|*|* A                A s|s|s|s|d|d|d|d|d|d A
+B *|*|*| |*| | | |*|  B                B d|d|d| |b| | | |b|  B
+C  | | |*|*|*| |*|*|* C                C  | | |b|b|b| |b|b|b C
+D  |*| | |*| |*| | |  D                D  |b| | |X| |c| | |  D
+E *|*|*| |*| |*| | |  E                E b|b|b| |X| |c| | |  E
+F  | | | |*|c|c|c| |  F                F  | | | |X| | | | |  F
+G  | | | |c|c|c|c| |  G                G  | | | | | | | | |  G
+H  | | | | |c| |c| |  H                H  | | | | | | | | |  H
+I  | | | | | | | | |  I                I  | | | | | | | | |  I
+J  | | | | | | | | |  J                J  | | | | | | | | |  J
+K  | | | | | | | | |  K                K  | | | | | | | | |  K
+L  | | | | | | | | |  L                L  | | | | | | | | |  L
+M  | | | | | | | | |  M                M  | | | | | | | | |  M
+N  | | | | | | | | |  N                N  | | | | | | | | |  N
+O  | | | | | | | | |  O                O  | | | | | | | | |  O
+P  | | | | | | | | |  P                P  | | | | | | | | |  P
+Q  | | | | | | | | |  Q                Q  | | | | | | | | |  Q
+R  | | | | | | | | |  R                R  | | | | | | | | |  R
+S  | | | | | | | | |  S                S  | | | | | | | | |  S
+T  | | | | | | | | |  T                T  | | | | | | | | |  T
+  0|1|2|3|4|5|6|7|8|9                  0|1|2|3|4|5|6|7|8|9
+Player A, where would you like to fire at?
+You missed!
+     Your ocean                           Player A's ocean
+
+  0|1|2|3|4|5|6|7|8|9                  0|1|2|3|4|5|6|7|8|9
+A *|*|*|*|*|*|*|*|*|* A                A s|s|s|s|d|d|d|d|d|d A
+B *|*|*| |*| | | |*|  B                B d|d|d| |b| | | |b|  B
+C  | | |*|*|*| |*|*|* C                C  | | |b|b|b| |b|b|b C
+D  |*| | | | |*|c|c|c D                D  |b| | |c| |c| | |  D
+E *|*|*| | |c|*|c| |  E                E b|b|b| |c| |c| | |  E
+F  | | | | | |c|c|c|c F                F  | | | |c| | | | |  F
+G  | | | | |c|c|c| |  G                G  | | | | | | | | |  G
+H  | | | | | | | | |  H                H  | | | | | | | | |  H
+I  | | | | | | | | |  I                I  | | | | | | | | |  I
+J  | | | | | | | | |  J                J  | | | | | | | | |  J
+K  | | | | | | | | |  K                K  | | | | | | | | |  K
+L  | | | | | | | | |  L                L  | | | | | | | | |  L
+M  | | | | | | | | |  M                M  | | | | | | | | |  M
+N  | | | | | | | | |  N                N  | | | | | | | | |  N
+O  | | | | | | | | |  O                O  | | | | | | | | |  O
+P  | | | | | | | | |  P                P  | | | | | | | | |  P
+Q  | | | | | | | | |  Q                Q  | | | | | | | | |  Q
+R  | | | | | | | | |  R                R  | | | | | | | | |  R
+S  | | | | | | | | |  S                S  | | | | | | | | |  S
+T  | | | | | | | | |  T                T  | | | | | | | | |  T
+  0|1|2|3|4|5|6|7|8|9                  0|1|2|3|4|5|6|7|8|9
+Player B, where would you like to fire at?
+You hit a Carrier!
+     Your ocean                           Player B's ocean
+
+  0|1|2|3|4|5|6|7|8|9                  0|1|2|3|4|5|6|7|8|9
+A *|*|*|*|*|*|*|*|*|* A                A s|s|s|s|d|d|d|d|d|d A
+B *|*|*| |*| | | |*|  B                B d|d|d| |b| | | |b|  B
+C  | | |*|*|*| |*|*|* C                C  | | |b|b|b| |b|b|b C
+D  |*| | |*| |*| | |  D                D  |b| | |X| |c| | |  D
+E *|*|*| |*| |*| | |  E                E b|b|b| |X| |c| | |  E
+F  | | | |*|*|c|c| |  F                F  | | | |X|X| | | |  F
+G  | | | |c|c|c|c| |  G                G  | | | | | | | | |  G
+H  | | | | |c| |c| |  H                H  | | | | | | | | |  H
+I  | | | | | | | | |  I                I  | | | | | | | | |  I
+J  | | | | | | | | |  J                J  | | | | | | | | |  J
+K  | | | | | | | | |  K                K  | | | | | | | | |  K
+L  | | | | | | | | |  L                L  | | | | | | | | |  L
+M  | | | | | | | | |  M                M  | | | | | | | | |  M
+N  | | | | | | | | |  N                N  | | | | | | | | |  N
+O  | | | | | | | | |  O                O  | | | | | | | | |  O
+P  | | | | | | | | |  P                P  | | | | | | | | |  P
+Q  | | | | | | | | |  Q                Q  | | | | | | | | |  Q
+R  | | | | | | | | |  R                R  | | | | | | | | |  R
+S  | | | | | | | | |  S                S  | | | | | | | | |  S
+T  | | | | | | | | |  T                T  | | | | | | | | |  T
+  0|1|2|3|4|5|6|7|8|9                  0|1|2|3|4|5|6|7|8|9
+Player A, where would you like to fire at?
+You hit a Carrier!
+     Your ocean                           Player A's ocean
+
+  0|1|2|3|4|5|6|7|8|9                  0|1|2|3|4|5|6|7|8|9
+A *|*|*|*|*|*|*|*|*|* A                A s|s|s|s|d|d|d|d|d|d A
+B *|*|*| |*| | | |*|  B                B d|d|d| |b| | | |b|  B
+C  | | |*|*|*| |*|*|* C                C  | | |b|b|b| |b|b|b C
+D  |*| | | | |*|c|c|c D                D  |b| | |c| |c| | |  D
+E *|*|*| | |c|*|c| |  E                E b|b|b| |c| |c| | |  E
+F  | | | | | |*|c|c|c F                F  | | | |c|c| | | |  F
+G  | | | | |c|c|c| |  G                G  | | | | | | | | |  G
+H  | | | | | | | | |  H                H  | | | | | | | | |  H
+I  | | | | | | | | |  I                I  | | | | | | | | |  I
+J  | | | | | | | | |  J                J  | | | | | | | | |  J
+K  | | | | | | | | |  K                K  | | | | | | | | |  K
+L  | | | | | | | | |  L                L  | | | | | | | | |  L
+M  | | | | | | | | |  M                M  | | | | | | | | |  M
+N  | | | | | | | | |  N                N  | | | | | | | | |  N
+O  | | | | | | | | |  O                O  | | | | | | | | |  O
+P  | | | | | | | | |  P                P  | | | | | | | | |  P
+Q  | | | | | | | | |  Q                Q  | | | | | | | | |  Q
+R  | | | | | | | | |  R                R  | | | | | | | | |  R
+S  | | | | | | | | |  S                S  | | | | | | | | |  S
+T  | | | | | | | | |  T                T  | | | | | | | | |  T
+  0|1|2|3|4|5|6|7|8|9                  0|1|2|3|4|5|6|7|8|9
+Player B, where would you like to fire at?
+You hit a Carrier!
+     Your ocean                           Player B's ocean
+
+  0|1|2|3|4|5|6|7|8|9                  0|1|2|3|4|5|6|7|8|9
+A *|*|*|*|*|*|*|*|*|* A                A s|s|s|s|d|d|d|d|d|d A
+B *|*|*| |*| | | |*|  B                B d|d|d| |b| | | |b|  B
+C  | | |*|*|*| |*|*|* C                C  | | |b|b|b| |b|b|b C
+D  |*| | |*| |*| | |  D                D  |b| | |X| |c| | |  D
+E *|*|*| |*| |*| | |  E                E b|b|b| |X| |c| | |  E
+F  | | | |*|*|*|c| |  F                F  | | | |X|X|c| | |  F
+G  | | | |c|c|c|c| |  G                G  | | | | | | | | |  G
+H  | | | | |c| |c| |  H                H  | | | | | | | | |  H
+I  | | | | | | | | |  I                I  | | | | | | | | |  I
+J  | | | | | | | | |  J                J  | | | | | | | | |  J
+K  | | | | | | | | |  K                K  | | | | | | | | |  K
+L  | | | | | | | | |  L                L  | | | | | | | | |  L
+M  | | | | | | | | |  M                M  | | | | | | | | |  M
+N  | | | | | | | | |  N                N  | | | | | | | | |  N
+O  | | | | | | | | |  O                O  | | | | | | | | |  O
+P  | | | | | | | | |  P                P  | | | | | | | | |  P
+Q  | | | | | | | | |  Q                Q  | | | | | | | | |  Q
+R  | | | | | | | | |  R                R  | | | | | | | | |  R
+S  | | | | | | | | |  S                S  | | | | | | | | |  S
+T  | | | | | | | | |  T                T  | | | | | | | | |  T
+  0|1|2|3|4|5|6|7|8|9                  0|1|2|3|4|5|6|7|8|9
+Player A, where would you like to fire at?
+You hit a Carrier!
+     Your ocean                           Player A's ocean
+
+  0|1|2|3|4|5|6|7|8|9                  0|1|2|3|4|5|6|7|8|9
+A *|*|*|*|*|*|*|*|*|* A                A s|s|s|s|d|d|d|d|d|d A
+B *|*|*| |*| | | |*|  B                B d|d|d| |b| | | |b|  B
+C  | | |*|*|*| |*|*|* C                C  | | |b|b|b| |b|b|b C
+D  |*| | | | |*|c|c|c D                D  |b| | |c| |c| | |  D
+E *|*|*| | |c|*|c| |  E                E b|b|b| |c| |c| | |  E
+F  | | | | | |*|*|c|c F                F  | | | |c|c|c| | |  F
+G  | | | | |c|c|c| |  G                G  | | | | | | | | |  G
+H  | | | | | | | | |  H                H  | | | | | | | | |  H
+I  | | | | | | | | |  I                I  | | | | | | | | |  I
+J  | | | | | | | | |  J                J  | | | | | | | | |  J
+K  | | | | | | | | |  K                K  | | | | | | | | |  K
+L  | | | | | | | | |  L                L  | | | | | | | | |  L
+M  | | | | | | | | |  M                M  | | | | | | | | |  M
+N  | | | | | | | | |  N                N  | | | | | | | | |  N
+O  | | | | | | | | |  O                O  | | | | | | | | |  O
+P  | | | | | | | | |  P                P  | | | | | | | | |  P
+Q  | | | | | | | | |  Q                Q  | | | | | | | | |  Q
+R  | | | | | | | | |  R                R  | | | | | | | | |  R
+S  | | | | | | | | |  S                S  | | | | | | | | |  S
+T  | | | | | | | | |  T                T  | | | | | | | | |  T
+  0|1|2|3|4|5|6|7|8|9                  0|1|2|3|4|5|6|7|8|9
+Player B, where would you like to fire at?
+You hit a Carrier!
+     Your ocean                           Player B's ocean
+
+  0|1|2|3|4|5|6|7|8|9                  0|1|2|3|4|5|6|7|8|9
+A *|*|*|*|*|*|*|*|*|* A                A s|s|s|s|d|d|d|d|d|d A
+B *|*|*| |*| | | |*|  B                B d|d|d| |b| | | |b|  B
+C  | | |*|*|*| |*|*|* C                C  | | |b|b|b| |b|b|b C
+D  |*| | |*| |*| | |  D                D  |b| | |X| |c| | |  D
+E *|*|*| |*| |*| | |  E                E b|b|b| |X| |c| | |  E
+F  | | | |*|*|*|*| |  F                F  | | | |X|X|c|c| |  F
+G  | | | |c|c|c|c| |  G                G  | | | | | | | | |  G
+H  | | | | |c| |c| |  H                H  | | | | | | | | |  H
+I  | | | | | | | | |  I                I  | | | | | | | | |  I
+J  | | | | | | | | |  J                J  | | | | | | | | |  J
+K  | | | | | | | | |  K                K  | | | | | | | | |  K
+L  | | | | | | | | |  L                L  | | | | | | | | |  L
+M  | | | | | | | | |  M                M  | | | | | | | | |  M
+N  | | | | | | | | |  N                N  | | | | | | | | |  N
+O  | | | | | | | | |  O                O  | | | | | | | | |  O
+P  | | | | | | | | |  P                P  | | | | | | | | |  P
+Q  | | | | | | | | |  Q                Q  | | | | | | | | |  Q
+R  | | | | | | | | |  R                R  | | | | | | | | |  R
+S  | | | | | | | | |  S                S  | | | | | | | | |  S
+T  | | | | | | | | |  T                T  | | | | | | | | |  T
+  0|1|2|3|4|5|6|7|8|9                  0|1|2|3|4|5|6|7|8|9
+Player A, where would you like to fire at?
+You hit a Carrier!
+     Your ocean                           Player A's ocean
+
+  0|1|2|3|4|5|6|7|8|9                  0|1|2|3|4|5|6|7|8|9
+A *|*|*|*|*|*|*|*|*|* A                A s|s|s|s|d|d|d|d|d|d A
+B *|*|*| |*| | | |*|  B                B d|d|d| |b| | | |b|  B
+C  | | |*|*|*| |*|*|* C                C  | | |b|b|b| |b|b|b C
+D  |*| | | | |*|c|c|c D                D  |b| | |c| |c| | |  D
+E *|*|*| | |c|*|c| |  E                E b|b|b| |c| |c| | |  E
+F  | | | | | |*|*|*|c F                F  | | | |c|c|c|c| |  F
+G  | | | | |c|c|c| |  G                G  | | | | | | | | |  G
+H  | | | | | | | | |  H                H  | | | | | | | | |  H
+I  | | | | | | | | |  I                I  | | | | | | | | |  I
+J  | | | | | | | | |  J                J  | | | | | | | | |  J
+K  | | | | | | | | |  K                K  | | | | | | | | |  K
+L  | | | | | | | | |  L                L  | | | | | | | | |  L
+M  | | | | | | | | |  M                M  | | | | | | | | |  M
+N  | | | | | | | | |  N                N  | | | | | | | | |  N
+O  | | | | | | | | |  O                O  | | | | | | | | |  O
+P  | | | | | | | | |  P                P  | | | | | | | | |  P
+Q  | | | | | | | | |  Q                Q  | | | | | | | | |  Q
+R  | | | | | | | | |  R                R  | | | | | | | | |  R
+S  | | | | | | | | |  S                S  | | | | | | | | |  S
+T  | | | | | | | | |  T                T  | | | | | | | | |  T
+  0|1|2|3|4|5|6|7|8|9                  0|1|2|3|4|5|6|7|8|9
+Player B, where would you like to fire at?
+You missed!
+     Your ocean                           Player B's ocean
+
+  0|1|2|3|4|5|6|7|8|9                  0|1|2|3|4|5|6|7|8|9
+A *|*|*|*|*|*|*|*|*|* A                A s|s|s|s|d|d|d|d|d|d A
+B *|*|*| |*| | | |*|  B                B d|d|d| |b| | | |b|  B
+C  | | |*|*|*| |*|*|* C                C  | | |b|b|b| |b|b|b C
+D  |*| | |*| |*| | |  D                D  |b| | |X| |c| | |  D
+E *|*|*| |*| |*| | |  E                E b|b|b| |X| |c| | |  E
+F  | | | |*|*|*|*| |  F                F  | | | |X|X|c|c|c|  F
+G  | | | |c|c|c|c| |  G                G  | | | | | | | | |  G
+H  | | | | |c| |c| |  H                H  | | | | | | | | |  H
+I  | | | | | | | | |  I                I  | | | | | | | | |  I
+J  | | | | | | | | |  J                J  | | | | | | | | |  J
+K  | | | | | | | | |  K                K  | | | | | | | | |  K
+L  | | | | | | | | |  L                L  | | | | | | | | |  L
+M  | | | | | | | | |  M                M  | | | | | | | | |  M
+N  | | | | | | | | |  N                N  | | | | | | | | |  N
+O  | | | | | | | | |  O                O  | | | | | | | | |  O
+P  | | | | | | | | |  P                P  | | | | | | | | |  P
+Q  | | | | | | | | |  Q                Q  | | | | | | | | |  Q
+R  | | | | | | | | |  R                R  | | | | | | | | |  R
+S  | | | | | | | | |  S                S  | | | | | | | | |  S
+T  | | | | | | | | |  T                T  | | | | | | | | |  T
+  0|1|2|3|4|5|6|7|8|9                  0|1|2|3|4|5|6|7|8|9
+Player A, where would you like to fire at?
+You missed!
+     Your ocean                           Player A's ocean
+
+  0|1|2|3|4|5|6|7|8|9                  0|1|2|3|4|5|6|7|8|9
+A *|*|*|*|*|*|*|*|*|* A                A s|s|s|s|d|d|d|d|d|d A
+B *|*|*| |*| | | |*|  B                B d|d|d| |b| | | |b|  B
+C  | | |*|*|*| |*|*|* C                C  | | |b|b|b| |b|b|b C
+D  |*| | | | |*|c|c|c D                D  |b| | |c| |c| | |  D
+E *|*|*| | |c|*|c| |  E                E b|b|b| |c| |c| | |  E
+F  | | | | | |*|*|*|c F                F  | | | |c|c|c|c|X|  F
+G  | | | | |c|c|c| |  G                G  | | | | | | | | |  G
+H  | | | | | | | | |  H                H  | | | | | | | | |  H
+I  | | | | | | | | |  I                I  | | | | | | | | |  I
+J  | | | | | | | | |  J                J  | | | | | | | | |  J
+K  | | | | | | | | |  K                K  | | | | | | | | |  K
+L  | | | | | | | | |  L                L  | | | | | | | | |  L
+M  | | | | | | | | |  M                M  | | | | | | | | |  M
+N  | | | | | | | | |  N                N  | | | | | | | | |  N
+O  | | | | | | | | |  O                O  | | | | | | | | |  O
+P  | | | | | | | | |  P                P  | | | | | | | | |  P
+Q  | | | | | | | | |  Q                Q  | | | | | | | | |  Q
+R  | | | | | | | | |  R                R  | | | | | | | | |  R
+S  | | | | | | | | |  S                S  | | | | | | | | |  S
+T  | | | | | | | | |  T                T  | | | | | | | | |  T
+  0|1|2|3|4|5|6|7|8|9                  0|1|2|3|4|5|6|7|8|9
+Player B, where would you like to fire at?
+You hit a Carrier!
+     Your ocean                           Player B's ocean
+
+  0|1|2|3|4|5|6|7|8|9                  0|1|2|3|4|5|6|7|8|9
+A *|*|*|*|*|*|*|*|*|* A                A s|s|s|s|d|d|d|d|d|d A
+B *|*|*| |*| | | |*|  B                B d|d|d| |b| | | |b|  B
+C  | | |*|*|*| |*|*|* C                C  | | |b|b|b| |b|b|b C
+D  |*| | |*| |*| | |  D                D  |b| | |X| |c| | |  D
+E *|*|*| |*| |*| | |  E                E b|b|b| |X| |c| | |  E
+F  | | | |*|*|*|*| |  F                F  | | | |X|X|c|c|c|  F
+G  | | | |*|c|c|c| |  G                G  | | | |X| | | | |  G
+H  | | | | |c| |c| |  H                H  | | | | | | | | |  H
+I  | | | | | | | | |  I                I  | | | | | | | | |  I
+J  | | | | | | | | |  J                J  | | | | | | | | |  J
+K  | | | | | | | | |  K                K  | | | | | | | | |  K
+L  | | | | | | | | |  L                L  | | | | | | | | |  L
+M  | | | | | | | | |  M                M  | | | | | | | | |  M
+N  | | | | | | | | |  N                N  | | | | | | | | |  N
+O  | | | | | | | | |  O                O  | | | | | | | | |  O
+P  | | | | | | | | |  P                P  | | | | | | | | |  P
+Q  | | | | | | | | |  Q                Q  | | | | | | | | |  Q
+R  | | | | | | | | |  R                R  | | | | | | | | |  R
+S  | | | | | | | | |  S                S  | | | | | | | | |  S
+T  | | | | | | | | |  T                T  | | | | | | | | |  T
+  0|1|2|3|4|5|6|7|8|9                  0|1|2|3|4|5|6|7|8|9
+Player A, where would you like to fire at?
+You hit a Carrier!
+     Your ocean                           Player A's ocean
+
+  0|1|2|3|4|5|6|7|8|9                  0|1|2|3|4|5|6|7|8|9
+A *|*|*|*|*|*|*|*|*|* A                A s|s|s|s|d|d|d|d|d|d A
+B *|*|*| |*| | | |*|  B                B d|d|d| |b| | | |b|  B
+C  | | |*|*|*| |*|*|* C                C  | | |b|b|b| |b|b|b C
+D  |*| | | | |*|c|c|c D                D  |b| | |c| |c| | |  D
+E *|*|*| | |c|*|c| |  E                E b|b|b| |c| |c| | |  E
+F  | | | | | |*|*|*|c F                F  | | | |c|c|c|c|X|  F
+G  | | | | |*|c|c| |  G                G  | | | |c| | | | |  G
+H  | | | | | | | | |  H                H  | | | | | | | | |  H
+I  | | | | | | | | |  I                I  | | | | | | | | |  I
+J  | | | | | | | | |  J                J  | | | | | | | | |  J
+K  | | | | | | | | |  K                K  | | | | | | | | |  K
+L  | | | | | | | | |  L                L  | | | | | | | | |  L
+M  | | | | | | | | |  M                M  | | | | | | | | |  M
+N  | | | | | | | | |  N                N  | | | | | | | | |  N
+O  | | | | | | | | |  O                O  | | | | | | | | |  O
+P  | | | | | | | | |  P                P  | | | | | | | | |  P
+Q  | | | | | | | | |  Q                Q  | | | | | | | | |  Q
+R  | | | | | | | | |  R                R  | | | | | | | | |  R
+S  | | | | | | | | |  S                S  | | | | | | | | |  S
+T  | | | | | | | | |  T                T  | | | | | | | | |  T
+  0|1|2|3|4|5|6|7|8|9                  0|1|2|3|4|5|6|7|8|9
+Player B, where would you like to fire at?
+You hit a Carrier!
+     Your ocean                           Player B's ocean
+
+  0|1|2|3|4|5|6|7|8|9                  0|1|2|3|4|5|6|7|8|9
+A *|*|*|*|*|*|*|*|*|* A                A s|s|s|s|d|d|d|d|d|d A
+B *|*|*| |*| | | |*|  B                B d|d|d| |b| | | |b|  B
+C  | | |*|*|*| |*|*|* C                C  | | |b|b|b| |b|b|b C
+D  |*| | |*| |*| | |  D                D  |b| | |X| |c| | |  D
+E *|*|*| |*| |*| | |  E                E b|b|b| |X| |c| | |  E
+F  | | | |*|*|*|*| |  F                F  | | | |X|X|c|c|c|  F
+G  | | | |*|*|c|c| |  G                G  | | | |X|c| | | |  G
+H  | | | | |c| |c| |  H                H  | | | | | | | | |  H
+I  | | | | | | | | |  I                I  | | | | | | | | |  I
+J  | | | | | | | | |  J                J  | | | | | | | | |  J
+K  | | | | | | | | |  K                K  | | | | | | | | |  K
+L  | | | | | | | | |  L                L  | | | | | | | | |  L
+M  | | | | | | | | |  M                M  | | | | | | | | |  M
+N  | | | | | | | | |  N                N  | | | | | | | | |  N
+O  | | | | | | | | |  O                O  | | | | | | | | |  O
+P  | | | | | | | | |  P                P  | | | | | | | | |  P
+Q  | | | | | | | | |  Q                Q  | | | | | | | | |  Q
+R  | | | | | | | | |  R                R  | | | | | | | | |  R
+S  | | | | | | | | |  S                S  | | | | | | | | |  S
+T  | | | | | | | | |  T                T  | | | | | | | | |  T
+  0|1|2|3|4|5|6|7|8|9                  0|1|2|3|4|5|6|7|8|9
+Player A, where would you like to fire at?
+You hit a Carrier!
+     Your ocean                           Player A's ocean
+
+  0|1|2|3|4|5|6|7|8|9                  0|1|2|3|4|5|6|7|8|9
+A *|*|*|*|*|*|*|*|*|* A                A s|s|s|s|d|d|d|d|d|d A
+B *|*|*| |*| | | |*|  B                B d|d|d| |b| | | |b|  B
+C  | | |*|*|*| |*|*|* C                C  | | |b|b|b| |b|b|b C
+D  |*| | | | |*|c|c|c D                D  |b| | |c| |c| | |  D
+E *|*|*| | |c|*|c| |  E                E b|b|b| |c| |c| | |  E
+F  | | | | | |*|*|*|c F                F  | | | |c|c|c|c|X|  F
+G  | | | | |*|*|c| |  G                G  | | | |c|c| | | |  G
+H  | | | | | | | | |  H                H  | | | | | | | | |  H
+I  | | | | | | | | |  I                I  | | | | | | | | |  I
+J  | | | | | | | | |  J                J  | | | | | | | | |  J
+K  | | | | | | | | |  K                K  | | | | | | | | |  K
+L  | | | | | | | | |  L                L  | | | | | | | | |  L
+M  | | | | | | | | |  M                M  | | | | | | | | |  M
+N  | | | | | | | | |  N                N  | | | | | | | | |  N
+O  | | | | | | | | |  O                O  | | | | | | | | |  O
+P  | | | | | | | | |  P                P  | | | | | | | | |  P
+Q  | | | | | | | | |  Q                Q  | | | | | | | | |  Q
+R  | | | | | | | | |  R                R  | | | | | | | | |  R
+S  | | | | | | | | |  S                S  | | | | | | | | |  S
+T  | | | | | | | | |  T                T  | | | | | | | | |  T
+  0|1|2|3|4|5|6|7|8|9                  0|1|2|3|4|5|6|7|8|9
+Player B, where would you like to fire at?
+You hit a Carrier!
+     Your ocean                           Player B's ocean
+
+  0|1|2|3|4|5|6|7|8|9                  0|1|2|3|4|5|6|7|8|9
+A *|*|*|*|*|*|*|*|*|* A                A s|s|s|s|d|d|d|d|d|d A
+B *|*|*| |*| | | |*|  B                B d|d|d| |b| | | |b|  B
+C  | | |*|*|*| |*|*|* C                C  | | |b|b|b| |b|b|b C
+D  |*| | |*| |*| | |  D                D  |b| | |X| |c| | |  D
+E *|*|*| |*| |*| | |  E                E b|b|b| |X| |c| | |  E
+F  | | | |*|*|*|*| |  F                F  | | | |X|X|c|c|c|  F
+G  | | | |*|*|*|c| |  G                G  | | | |X|c|c| | |  G
+H  | | | | |c| |c| |  H                H  | | | | | | | | |  H
+I  | | | | | | | | |  I                I  | | | | | | | | |  I
+J  | | | | | | | | |  J                J  | | | | | | | | |  J
+K  | | | | | | | | |  K                K  | | | | | | | | |  K
+L  | | | | | | | | |  L                L  | | | | | | | | |  L
+M  | | | | | | | | |  M                M  | | | | | | | | |  M
+N  | | | | | | | | |  N                N  | | | | | | | | |  N
+O  | | | | | | | | |  O                O  | | | | | | | | |  O
+P  | | | | | | | | |  P                P  | | | | | | | | |  P
+Q  | | | | | | | | |  Q                Q  | | | | | | | | |  Q
+R  | | | | | | | | |  R                R  | | | | | | | | |  R
+S  | | | | | | | | |  S                S  | | | | | | | | |  S
+T  | | | | | | | | |  T                T  | | | | | | | | |  T
+  0|1|2|3|4|5|6|7|8|9                  0|1|2|3|4|5|6|7|8|9
+Player A, where would you like to fire at?
+You hit a Carrier!
+     Your ocean                           Player A's ocean
+
+  0|1|2|3|4|5|6|7|8|9                  0|1|2|3|4|5|6|7|8|9
+A *|*|*|*|*|*|*|*|*|* A                A s|s|s|s|d|d|d|d|d|d A
+B *|*|*| |*| | | |*|  B                B d|d|d| |b| | | |b|  B
+C  | | |*|*|*| |*|*|* C                C  | | |b|b|b| |b|b|b C
+D  |*| | | | |*|c|c|c D                D  |b| | |c| |c| | |  D
+E *|*|*| | |c|*|c| |  E                E b|b|b| |c| |c| | |  E
+F  | | | | | |*|*|*|c F                F  | | | |c|c|c|c|X|  F
+G  | | | | |*|*|*| |  G                G  | | | |c|c|c| | |  G
+H  | | | | | | | | |  H                H  | | | | | | | | |  H
+I  | | | | | | | | |  I                I  | | | | | | | | |  I
+J  | | | | | | | | |  J                J  | | | | | | | | |  J
+K  | | | | | | | | |  K                K  | | | | | | | | |  K
+L  | | | | | | | | |  L                L  | | | | | | | | |  L
+M  | | | | | | | | |  M                M  | | | | | | | | |  M
+N  | | | | | | | | |  N                N  | | | | | | | | |  N
+O  | | | | | | | | |  O                O  | | | | | | | | |  O
+P  | | | | | | | | |  P                P  | | | | | | | | |  P
+Q  | | | | | | | | |  Q                Q  | | | | | | | | |  Q
+R  | | | | | | | | |  R                R  | | | | | | | | |  R
+S  | | | | | | | | |  S                S  | | | | | | | | |  S
+T  | | | | | | | | |  T                T  | | | | | | | | |  T
+  0|1|2|3|4|5|6|7|8|9                  0|1|2|3|4|5|6|7|8|9
+Player B, where would you like to fire at?
+You hit a Carrier!
+     Your ocean                           Player B's ocean
+
+  0|1|2|3|4|5|6|7|8|9                  0|1|2|3|4|5|6|7|8|9
+A *|*|*|*|*|*|*|*|*|* A                A s|s|s|s|d|d|d|d|d|d A
+B *|*|*| |*| | | |*|  B                B d|d|d| |b| | | |b|  B
+C  | | |*|*|*| |*|*|* C                C  | | |b|b|b| |b|b|b C
+D  |*| | |*| |*| | |  D                D  |b| | |X| |c| | |  D
+E *|*|*| |*| |*| | |  E                E b|b|b| |X| |c| | |  E
+F  | | | |*|*|*|*| |  F                F  | | | |X|X|c|c|c|  F
+G  | | | |*|*|*|*| |  G                G  | | | |X|c|c|c| |  G
+H  | | | | |c| |c| |  H                H  | | | | | | | | |  H
+I  | | | | | | | | |  I                I  | | | | | | | | |  I
+J  | | | | | | | | |  J                J  | | | | | | | | |  J
+K  | | | | | | | | |  K                K  | | | | | | | | |  K
+L  | | | | | | | | |  L                L  | | | | | | | | |  L
+M  | | | | | | | | |  M                M  | | | | | | | | |  M
+N  | | | | | | | | |  N                N  | | | | | | | | |  N
+O  | | | | | | | | |  O                O  | | | | | | | | |  O
+P  | | | | | | | | |  P                P  | | | | | | | | |  P
+Q  | | | | | | | | |  Q                Q  | | | | | | | | |  Q
+R  | | | | | | | | |  R                R  | | | | | | | | |  R
+S  | | | | | | | | |  S                S  | | | | | | | | |  S
+T  | | | | | | | | |  T                T  | | | | | | | | |  T
+  0|1|2|3|4|5|6|7|8|9                  0|1|2|3|4|5|6|7|8|9
+Player A, where would you like to fire at?
+You missed!
+     Your ocean                           Player A's ocean
+
+  0|1|2|3|4|5|6|7|8|9                  0|1|2|3|4|5|6|7|8|9
+A *|*|*|*|*|*|*|*|*|* A                A s|s|s|s|d|d|d|d|d|d A
+B *|*|*| |*| | | |*|  B                B d|d|d| |b| | | |b|  B
+C  | | |*|*|*| |*|*|* C                C  | | |b|b|b| |b|b|b C
+D  |*| | | | |*|c|c|c D                D  |b| | |c| |c| | |  D
+E *|*|*| | |c|*|c| |  E                E b|b|b| |c| |c| | |  E
+F  | | | | | |*|*|*|c F                F  | | | |c|c|c|c|X|  F
+G  | | | | |*|*|*| |  G                G  | | | |c|c|c|c| |  G
+H  | | | | | | | | |  H                H  | | | | | | | | |  H
+I  | | | | | | | | |  I                I  | | | | | | | | |  I
+J  | | | | | | | | |  J                J  | | | | | | | | |  J
+K  | | | | | | | | |  K                K  | | | | | | | | |  K
+L  | | | | | | | | |  L                L  | | | | | | | | |  L
+M  | | | | | | | | |  M                M  | | | | | | | | |  M
+N  | | | | | | | | |  N                N  | | | | | | | | |  N
+O  | | | | | | | | |  O                O  | | | | | | | | |  O
+P  | | | | | | | | |  P                P  | | | | | | | | |  P
+Q  | | | | | | | | |  Q                Q  | | | | | | | | |  Q
+R  | | | | | | | | |  R                R  | | | | | | | | |  R
+S  | | | | | | | | |  S                S  | | | | | | | | |  S
+T  | | | | | | | | |  T                T  | | | | | | | | |  T
+  0|1|2|3|4|5|6|7|8|9                  0|1|2|3|4|5|6|7|8|9
+Player B, where would you like to fire at?
+You hit a Carrier!
+     Your ocean                           Player B's ocean
+
+  0|1|2|3|4|5|6|7|8|9                  0|1|2|3|4|5|6|7|8|9
+A *|*|*|*|*|*|*|*|*|* A                A s|s|s|s|d|d|d|d|d|d A
+B *|*|*| |*| | | |*|  B                B d|d|d| |b| | | |b|  B
+C  | | |*|*|*| |*|*|* C                C  | | |b|b|b| |b|b|b C
+D  |*| | |*| |*| | |  D                D  |b| | |X| |c| | |  D
+E *|*|*| |*| |*| | |  E                E b|b|b| |X| |c| | |  E
+F  | | | |*|*|*|*| |  F                F  | | | |X|X|c|c|c|  F
+G  | | | |*|*|*|*| |  G                G  | | | |X|c|c|c| |  G
+H  | | | | |*| |c| |  H                H  | | | | |X| | | |  H
+I  | | | | | | | | |  I                I  | | | | | | | | |  I
+J  | | | | | | | | |  J                J  | | | | | | | | |  J
+K  | | | | | | | | |  K                K  | | | | | | | | |  K
+L  | | | | | | | | |  L                L  | | | | | | | | |  L
+M  | | | | | | | | |  M                M  | | | | | | | | |  M
+N  | | | | | | | | |  N                N  | | | | | | | | |  N
+O  | | | | | | | | |  O                O  | | | | | | | | |  O
+P  | | | | | | | | |  P                P  | | | | | | | | |  P
+Q  | | | | | | | | |  Q                Q  | | | | | | | | |  Q
+R  | | | | | | | | |  R                R  | | | | | | | | |  R
+S  | | | | | | | | |  S                S  | | | | | | | | |  S
+T  | | | | | | | | |  T                T  | | | | | | | | |  T
+  0|1|2|3|4|5|6|7|8|9                  0|1|2|3|4|5|6|7|8|9
+Player A, where would you like to fire at?
+You missed!
+     Your ocean                           Player A's ocean
+
+  0|1|2|3|4|5|6|7|8|9                  0|1|2|3|4|5|6|7|8|9
+A *|*|*|*|*|*|*|*|*|* A                A s|s|s|s|d|d|d|d|d|d A
+B *|*|*| |*| | | |*|  B                B d|d|d| |b| | | |b|  B
+C  | | |*|*|*| |*|*|* C                C  | | |b|b|b| |b|b|b C
+D  |*| | | | |*|c|c|c D                D  |b| | |c| |c| | |  D
+E *|*|*| | |c|*|c| |  E                E b|b|b| |c| |c| | |  E
+F  | | | | | |*|*|*|c F                F  | | | |c|c|c|c|X|  F
+G  | | | | |*|*|*| |  G                G  | | | |c|c|c|c| |  G
+H  | | | | | | | | |  H                H  | | | | |c| | | |  H
+I  | | | | | | | | |  I                I  | | | | | | | | |  I
+J  | | | | | | | | |  J                J  | | | | | | | | |  J
+K  | | | | | | | | |  K                K  | | | | | | | | |  K
+L  | | | | | | | | |  L                L  | | | | | | | | |  L
+M  | | | | | | | | |  M                M  | | | | | | | | |  M
+N  | | | | | | | | |  N                N  | | | | | | | | |  N
+O  | | | | | | | | |  O                O  | | | | | | | | |  O
+P  | | | | | | | | |  P                P  | | | | | | | | |  P
+Q  | | | | | | | | |  Q                Q  | | | | | | | | |  Q
+R  | | | | | | | | |  R                R  | | | | | | | | |  R
+S  | | | | | | | | |  S                S  | | | | | | | | |  S
+T  | | | | | | | | |  T                T  | | | | | | | | |  T
+  0|1|2|3|4|5|6|7|8|9                  0|1|2|3|4|5|6|7|8|9
+Player B, where would you like to fire at?
+You hit a Carrier!
+Player B won!
