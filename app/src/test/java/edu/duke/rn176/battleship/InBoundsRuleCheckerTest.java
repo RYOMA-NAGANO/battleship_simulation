@@ -16,7 +16,7 @@ class InBoundsRuleCheckerTest {
         InBoundsRuleChecker<Character> checker = new InBoundsRuleChecker<>(null);
         BattleShipBoard<Character> board = new BattleShipBoard<>(5, 5, 'X', checker);
         V1ShipFactory factory = new V1ShipFactory();
-        Ship<Character> ship = factory.makeBattleship(new Placement(new Coordinate(1, 2), 'V'));
+        Ship<Character> ship = factory.makeDestroyer(new Placement(new Coordinate(1, 2), 'V'));
         assertNull(checker.checkPlacement(ship, board));
     }
 
@@ -28,7 +28,7 @@ class InBoundsRuleCheckerTest {
         InBoundsRuleChecker<Character> checker = new InBoundsRuleChecker<>(null);
         BattleShipBoard<Character> board = new BattleShipBoard<>(5, 5, 'X', checker);
         V1ShipFactory factory = new V1ShipFactory();
-        Ship<Character> ship = factory.makeBattleship(new Placement(new Coordinate(1, 3), 'H'));
+        Ship<Character> ship = factory.makeDestroyer(new Placement(new Coordinate(1, 3), 'H'));
         assertEquals("That placement is invalid: the ship goes off the right of the board.", checker.checkPlacement(ship, board));
     }
 
@@ -39,7 +39,7 @@ class InBoundsRuleCheckerTest {
     void test_checkMyRule_edge() {
         InBoundsRuleChecker<Character> checker = new InBoundsRuleChecker<>(null);
         BattleShipBoard<Character> board = new BattleShipBoard<>(5, 5, 'X', checker);
-        Ship<Character> ship = new V1ShipFactory().makeBattleship(new Placement(new Coordinate(4, 1), 'H'));
+        Ship<Character> ship = new V1ShipFactory().makeDestroyer(new Placement(new Coordinate(4, 1), 'H'));
         assertNull(checker.checkPlacement(ship, board));
     }
 

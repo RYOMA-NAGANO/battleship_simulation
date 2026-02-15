@@ -2,6 +2,8 @@ package edu.duke.rn176.battleship;
 
 import org.junit.jupiter.api.Test;
 
+import java.util.HashSet;
+
 import static org.junit.jupiter.api.Assertions.*;
 
 /**
@@ -48,47 +50,83 @@ class V1ShipFactoryTest {
     }
 
     /**
-     * test battleship horizontal occupies
+     * test battleship up occupied
      */
     @Test
-    void test_makeBattleship_horizontal() {
+    void battleship_Up() {
         V1ShipFactory f = new V1ShipFactory();
-        Placement v1_2 = new Placement(new Coordinate(1, 2), 'H');
-        Ship<Character> dst = f.makeBattleship(v1_2);
-        checkShip(dst, "Battleship", 'b', new Coordinate(1, 2), new Coordinate(1, 3), new Coordinate(1, 4), new Coordinate(1, 5));
+        Ship<Character> b = f.makeBattleship(new Placement("B2U"));
+        checkShip(b, "Battleship", 'b', new Coordinate(1, 3), new Coordinate(2, 2), new Coordinate(2, 3), new Coordinate(2, 4));
     }
 
     /**
-     * test battleship vertical occupies
+     * test battleship right occupied
      */
     @Test
-    void test_makeBattleship_vertical() {
+    void battleship_Right() {
         V1ShipFactory f = new V1ShipFactory();
-        Placement v1_2 = new Placement(new Coordinate(1, 2), 'V');
-        Ship<Character> dst = f.makeBattleship(v1_2);
-        checkShip(dst, "Battleship", 'b', new Coordinate(1, 2), new Coordinate(2, 2), new Coordinate(3, 2), new Coordinate(4, 2));
+        Ship<Character> b = f.makeBattleship(new Placement("B2R"));
+        checkShip(b, "Battleship", 'b', new Coordinate(1, 2), new Coordinate(2, 2), new Coordinate(2, 3), new Coordinate(3, 2));
     }
 
     /**
-     * test carrier vertical occupies
+     * test battleship down occupied
      */
     @Test
-    void test_makeCarrier_vertical() {
+    void battleship_Down() {
         V1ShipFactory f = new V1ShipFactory();
-        Placement v1_2 = new Placement(new Coordinate(1, 2), 'V');
-        Ship<Character> dst = f.makeCarrier(v1_2);
-        checkShip(dst, "Carrier", 'c', new Coordinate(1, 2), new Coordinate(2, 2), new Coordinate(3, 2), new Coordinate(4, 2), new Coordinate(5, 2), new Coordinate(6, 2));
+        Ship<Character> b = f.makeBattleship(new Placement("B2D"));
+        checkShip(b, "Battleship", 'b', new Coordinate(1, 2), new Coordinate(1, 3), new Coordinate(1, 4), new Coordinate(2, 3));
     }
 
     /**
-     * test carrier horizontal occupies
+     * test battleship left occupied
      */
     @Test
-    void test_makeCarrier_horizontal() {
+    void battleship_Left() {
         V1ShipFactory f = new V1ShipFactory();
-        Placement v1_2 = new Placement(new Coordinate(1, 2), 'H');
-        Ship<Character> dst = f.makeCarrier(v1_2);
-        checkShip(dst, "Carrier", 'c', new Coordinate(1, 2), new Coordinate(1, 3), new Coordinate(1, 4), new Coordinate(1, 5), new Coordinate(1, 6), new Coordinate(1, 7));
+        Ship<Character> b = f.makeBattleship(new Placement("B2L"));
+        checkShip(b, "Battleship", 'b', new Coordinate(1, 3), new Coordinate(2, 2), new Coordinate(2, 3), new Coordinate(3, 3));
+    }
+
+    /**
+     * test carrier up occupied
+     */
+    @Test
+    void carrier_Up() {
+        V1ShipFactory f = new V1ShipFactory();
+        Ship<Character> c = f.makeCarrier(new Placement("B2U")); // upperLeft=(1,2)
+        checkShip(c, "Carrier", 'c', new Coordinate(1, 2), new Coordinate(2, 2), new Coordinate(3, 2), new Coordinate(3, 3), new Coordinate(4, 2), new Coordinate(4, 3), new Coordinate(5, 3));
+    }
+
+    /**
+     * test carrier right occupied
+     */
+    @Test
+    void carrier_Right() {
+        V1ShipFactory f = new V1ShipFactory();
+        Ship<Character> c = f.makeCarrier(new Placement("B2R")); // upperLeft=(1,2)
+        checkShip(c, "Carrier", 'c', new Coordinate(1, 3), new Coordinate(1, 4), new Coordinate(1, 5), new Coordinate(1, 6), new Coordinate(2, 2), new Coordinate(2, 3), new Coordinate(2, 4));
+    }
+
+    /**
+     * test carrier down occupied
+     */
+    @Test
+    void carrier_Down() {
+        V1ShipFactory f = new V1ShipFactory();
+        Ship<Character> c = f.makeCarrier(new Placement("B2D"));
+        checkShip(c, "Carrier", 'c', new Coordinate(1, 2), new Coordinate(2, 2), new Coordinate(2, 3), new Coordinate(3, 2), new Coordinate(3, 3), new Coordinate(4, 3), new Coordinate(5, 3));
+    }
+
+    /**
+     * test carrier left occupied
+     */
+    @Test
+    void carrier_Left() {
+        V1ShipFactory f = new V1ShipFactory();
+        Ship<Character> c = f.makeCarrier(new Placement("B2L"));
+        checkShip(c, "Carrier", 'c', new Coordinate(1, 4), new Coordinate(1, 5), new Coordinate(1, 6), new Coordinate(2, 2), new Coordinate(2, 3), new Coordinate(2, 4), new Coordinate(2, 5));
     }
 
     /**
@@ -122,5 +160,33 @@ class V1ShipFactoryTest {
         V1ShipFactory f = new V1ShipFactory();
         Placement v1_2 = new Placement(new Coordinate(1, 2), 'X');
         assertThrows(IllegalArgumentException.class, () -> f.makeSubmarine(v1_2));
+    }
+
+    /**
+     * test for battleship invalid orientation
+     */
+    @Test
+    public void test_battleship_invalid_Orientation() {
+        V1ShipFactory f = new V1ShipFactory();
+        assertThrows(IllegalArgumentException.class, () -> f.makeBattleship(new Placement(new Coordinate(10, 4), 'Q')));
+    }
+
+    /**
+     * test for carrier invalid orientation
+     */
+    @Test
+    public void test_carrier_invalid_Orientation() {
+        V1ShipFactory f = new V1ShipFactory();
+        assertThrows(IllegalArgumentException.class, () -> f.makeCarrier(new Placement(new Coordinate(10, 4), 'Q')));
+    }
+
+    /**
+     * test for invalid ship
+     */
+    @Test
+    public void test_unknown_ship_type() {
+        V1ShipFactory f = new V1ShipFactory();
+        Placement p = new Placement(new Coordinate(1, 2), 'H');
+        assertThrows(IllegalArgumentException.class, () -> f.createShip(p, "TestShip"));
     }
 }

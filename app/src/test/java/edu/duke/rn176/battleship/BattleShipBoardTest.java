@@ -80,7 +80,7 @@ public class BattleShipBoardTest {
     public void test_tryAddShip() {
         BattleShipBoard<Character> board = new BattleShipBoard<>(5, 5, 'X');
         V1ShipFactory factory = new V1ShipFactory();
-        Ship<Character> s = factory.makeBattleship(new Placement(new Coordinate(2, 1), 'H'));
+        Ship<Character> s = factory.makeDestroyer(new Placement(new Coordinate(2, 1), 'H'));
         assertNull(board.tryAddShip(s));
     }
 
@@ -91,7 +91,7 @@ public class BattleShipBoardTest {
     public void test_tryAddShip_problem() {
         BattleShipBoard<Character> board = new BattleShipBoard<>(5, 5, 'X');
         V1ShipFactory factory = new V1ShipFactory();
-        Ship<Character> s = factory.makeBattleship(new Placement(new Coordinate(2, 2), 'H'));
+        Ship<Character> s = factory.makeDestroyer(new Placement(new Coordinate(2, 3), 'H'));
         assertEquals("That placement is invalid: the ship goes off the right of the board.", board.tryAddShip(s));
     }
 
@@ -102,7 +102,7 @@ public class BattleShipBoardTest {
     public void test_fireAt_hit() {
         BattleShipBoard<Character> board = new BattleShipBoard<>(5, 5, 'X');
         V1ShipFactory factory = new V1ShipFactory();
-        Ship<Character> s = factory.makeBattleship(new Placement("A0V"));
+        Ship<Character> s = factory.makeDestroyer(new Placement("A0V"));
         board.tryAddShip(s);
         assertSame(s, board.fireAt(new Coordinate(0, 0)));
         assertFalse(s.isSunk());
@@ -126,7 +126,7 @@ public class BattleShipBoardTest {
     public void test_fireAt_no_hit() {
         BattleShipBoard<Character> board = new BattleShipBoard<>(5, 5, 'X');
         V1ShipFactory factory = new V1ShipFactory();
-        Ship<Character> s = factory.makeBattleship(new Placement("A0V"));
+        Ship<Character> s = factory.makeDestroyer(new Placement("A0V"));
         board.tryAddShip(s);
         assertNull(board.fireAt(new Coordinate(3, 3)));
     }

@@ -81,16 +81,17 @@ class TextPlayerTest {
      */
     @Test
     public void test_doPlacementPhase() throws IOException {
-        String input = "A0V\n" +
-                "A2V\n" +
-                "C0V\n" +
-                "C2V\n" +
-                "C4V\n" +
-                "F0V\n" +
-                "F2V\n" +
-                "F4V\n" +
-                "K0V\n" +
-                "K2V\n";
+        String input =
+                "A0h\n" +
+                "A2h\n" +
+                "a4h\n" +
+                "a7h\n" +
+                "b0h\n" +
+                "b3u\n" +
+                "b6r\n" +
+                "b7d\n" +
+                "e0u\n" +
+                "e2d\n";
         ByteArrayOutputStream bytes = new ByteArrayOutputStream();
         TextPlayer player = createTextPlayer(10, 20, input, bytes);
         BoardTextView empty = new BoardTextView(new BattleShipBoard<Character>(10, 20, 'X'));
