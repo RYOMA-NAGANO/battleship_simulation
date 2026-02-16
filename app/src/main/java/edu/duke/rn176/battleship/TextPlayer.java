@@ -23,6 +23,9 @@ public class TextPlayer {
     private final ArrayList<String> shipsToPlace;
     private final HashMap<String, Function<Placement, Ship<Character>>> shipCreationFns;
 
+    private int moveLeft = 3;
+    private int sonarLeft = 3;
+
     /**
      * Constructs a text player.
      *
@@ -135,6 +138,9 @@ public class TextPlayer {
                         "3 \"Destroyers\" that are 1x3\n" +
                         "3 \"Battleships\" that are 1x4\n" +
                         "2 \"Carriers\" that are 1x6\n";
+        out.println();
+        out.println("********** NOW PLACING: Player " + name + " **********");
+        out.println();
         out.print(view.displayMyOwnBoard());
         out.print(instruction);
         for (String s : shipsToPlace) {
@@ -143,27 +149,148 @@ public class TextPlayer {
         }
     }
 
-    public void playOneTurn(Board<Character> enemyBoard,
-                            BoardTextView enemyView,
-                            String myHeader,
-                            String enemyHeader) throws IOException {
+    /**
+     * normally fire option
+     *
+     * @param myBoard the owner's board
+     * @throws IOException if IO failed
+     */
+    private void doFire(Board<Character> myBoard) throws IOException {
+        while (true) {
+            try {
+                out.println("Player " + name + ", where would you like to fire at?");
+                String s = inputReader.readLine();
+                Coordinate target = new Coordinate(s);
+                Ship<Character> hit = myBoard.fireAt(target);
+                if (hit == null) {
+                    out.println("You missed!");
+                } else {
+                    out.println("You hit a " + hit.getName() + "!");
+                }
+                return;
+            } catch (IllegalArgumentException e) {
+                out.println("That coordinate is invalid: it does not have the correct format.");
+            }
+        }
+    }
+
+    /**
+     * move option
+     *
+     * @param myBoard the owner's board
+     * @return true can move, false if not
+     * @throws IOException if IO fails
+     */
+    private boolean doMove(Board<Character> myBoard) throws IOException {
+        while (true) {
+            try {
+                out.println("Player " + name + ", which ship would you like to move?");
+                String s = inputReader.readLine();
+                Coordinate target = new Coordinate(s);
+                Ship<Character> ship = myBoard.getShip(target);
+                // if there is no ship at that location, make it return false so reprompt to action selection
+                if (ship == null) {
+                    out.println("There is no ship at that location!");
+                    return false;
+                }
+                out.println("Player " + name + ", where would you like to move it to (do location + orientation)?");
+                String s2 = inputReader.readLine();
+                Placement place = new Placement(s2);
+                boolean move = myBoard.moveTo(target, place);
+                // if we cannot move to that location, make it return false so reprompt to action selection
+                if (!move) {
+                    out.println("You cannot move to that location!");
+                    return false;
+                }
+                out.println(view.displayMyOwnBoard());
+                return true;
+            } catch (IllegalArgumentException e) {
+                out.println("That move is invalid: it does not have the correct format.");
+            }
+        }
+    }
+
+    /**
+     * sonar scan option
+     *
+     * @param myBoard the owner's board
+     * @throws IOException if IO fails
+     */
+    private void doSonar(Board<Character> myBoard) throws IOException {
+        while (true) {
+            try {
+                out.println("Player " + name + ", where do you want to do the sonar scan?");
+                String s = inputReader.readLine();
+                Coordinate center = new Coordinate(s);
+                int[] r = myBoard.sonarScan(center);
+                out.println("Submarines occupy " + r[0] + " squares");
+                out.println("Destroyers occupy " + r[1] + " squares");
+                out.println("Battleships occupy " + r[2] + " squares");
+                out.println("Carriers occupy " + r[3] + " squares");
+                return;
+            } catch (IllegalArgumentException e) {
+                out.println("That coordinate is invalid: it does not have the correct format.");
+            }
+        }
+    }
+
+    /**
+     * Now play one turn added two new moves. Check how many those left to decide which prompts we want to show
+     *
+     * @param enemyBoard  the opponent's board
+     * @param enemyView   the opponent's board view
+     * @param myHeader    header string for my board display
+     * @param enemyHeader header string for enemy board display
+     * @throws IOException if IO fails
+     */
+    public void playOneTurn(Board<Character> enemyBoard, BoardTextView enemyView, String myHeader, String
+            enemyHeader) throws IOException {
 
         out.print(view.displayMyBoardWithEnemyNextToIt(enemyView, myHeader, enemyHeader));
 
-        Coordinate target;
-        while (true) {
-            out.println("Player " + name + ", where would you like to fire at?");
-            String s = inputReader.readLine();
-            target = new Coordinate(s);
-            break;
+        // out of two moves, go do fire normally
+        if (moveLeft == 0 && sonarLeft == 0) {
+            doFire(enemyBoard);
+            return;
         }
 
-        Ship<Character> hit = enemyBoard.fireAt(target);
-        if (hit == null) {
-            out.println("You missed!");
-        } else {
-            out.println("You hit a " + hit.getName() + "!");
+        while (true) {
+            out.println("Possible actions for Player " + name + ":\n");
+            out.println(" F Fire at a square");
+            if (moveLeft > 0) {
+                out.println(" M Move a ship to another square (" + moveLeft + " remaining)");
+            }
+            if (sonarLeft > 0) {
+                out.println(" S Sonar scan (" + sonarLeft + " remaining)");
+            }
+            out.println();
+            out.println("Player " + name + ", what would you like to do?");
+            String s = inputReader.readLine();
+            s = s.toUpperCase();
+            // F - doFire, M - doMove, S - doSonar
+            if (s.equals("F")) {
+                doFire(enemyBoard);
+                return;
+            }
+            // for doMove, we have to check invalid location and reprompt
+            if (s.equals("M") && moveLeft > 0) {
+                boolean moveOK = doMove(theBoard);
+                if (moveOK) {
+                    moveLeft -= 1;
+                    return;
+                } else {
+                    continue;
+                }
+            }
+            // sonar scan
+            if (s.equals("S") && sonarLeft > 0) {
+                doSonar(enemyBoard);
+                sonarLeft -= 1;
+                return;
+            }
+            out.println("Invalid action. Please choose again.");
         }
+
     }
 
 

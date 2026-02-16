@@ -55,5 +55,30 @@ public interface Board<T> {
      * @return true if all ships on this board are sunk; false otherwise
      */
     public boolean checkLost();
+
+    /**
+     * get the ship at the coordinate
+     *
+     * @param where coordinate to find
+     * @return the ship at the coordinate
+     */
+    public Ship<T> getShip(Coordinate where);
+
+    /**
+     * check can move to locations with some placement
+     *
+     * @param from starting coordinate
+     * @param to   placement we want to act
+     * @return true if we can move to with this placement, false if not
+     */
+    public boolean moveTo(Coordinate from, Placement to);
+
+    /**
+     * how many grid each type of ships occupied
+     *
+     * @param center center coordinate of a sonar scan
+     * @return int[] where each element is how many grid each type of ships occupied
+     */
+    public int[] sonarScan(Coordinate center);
 }
 

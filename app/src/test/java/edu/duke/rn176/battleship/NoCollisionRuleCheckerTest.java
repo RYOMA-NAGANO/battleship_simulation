@@ -14,7 +14,8 @@ class NoCollisionRuleCheckerTest {
     @Test
     void test_noCollision() {
         NoCollisionRuleChecker<Character> checker = new NoCollisionRuleChecker<>(null);
-        BattleShipBoard<Character> board = new BattleShipBoard<>(5, 5, 'X', checker);
+        V1ShipFactory f = new V1ShipFactory();
+        BattleShipBoard<Character> board = new BattleShipBoard<>(5, 5, 'X', f, checker);
         V1ShipFactory factory = new V1ShipFactory();
         Ship<Character> ship1 = factory.makeDestroyer(new Placement(new Coordinate(1, 2), 'V'));
         board.tryAddShip(ship1);
@@ -28,7 +29,8 @@ class NoCollisionRuleCheckerTest {
     @Test
     void test_isCollision() {
         NoCollisionRuleChecker<Character> checker = new NoCollisionRuleChecker<>(null);
-        BattleShipBoard<Character> board = new BattleShipBoard<>(5, 5, 'X', checker);
+        V1ShipFactory f = new V1ShipFactory();
+        BattleShipBoard<Character> board = new BattleShipBoard<>(5, 5, 'X', f, checker);
         V1ShipFactory factory = new V1ShipFactory();
         Ship<Character> ship1 = factory.makeDestroyer(new Placement(new Coordinate(1, 1), 'V'));
         board.tryAddShip(ship1);
@@ -42,7 +44,8 @@ class NoCollisionRuleCheckerTest {
     @Test
     void test_combinedRule() {
         NoCollisionRuleChecker<Character> checker = new NoCollisionRuleChecker<>(new InBoundsRuleChecker<>(null));
-        BattleShipBoard<Character> board = new BattleShipBoard<>(5, 5, 'X', checker);
+        V1ShipFactory f = new V1ShipFactory();
+        BattleShipBoard<Character> board = new BattleShipBoard<>(5, 5, 'X', f, checker);
         V1ShipFactory factory = new V1ShipFactory();
         // place a valid ship
         Ship<Character> ship1 = factory.makeDestroyer(new Placement(new Coordinate(1, 1), 'V'));

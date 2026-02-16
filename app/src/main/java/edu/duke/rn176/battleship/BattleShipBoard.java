@@ -15,6 +15,7 @@ public class BattleShipBoard<T> implements Board<T> {
     private final PlacementRuleChecker<T> placementChecker;
     private final HashSet<Coordinate> enemyMisses;
     private final T missInfo;
+    private final AbstractShipFactory<T> shipFactory;
 
     /**
      *
@@ -39,9 +40,10 @@ public class BattleShipBoard<T> implements Board<T> {
      * @param h        board height
      * @param missInfo display value used for enemy misses 'X'
      */
-    public BattleShipBoard(int w, int h, T missInfo) {
-        this(w, h, missInfo, new NoCollisionRuleChecker<T>(new InBoundsRuleChecker<T>(null)));
+    public BattleShipBoard(int w, int h, T missInfo, AbstractShipFactory<T> shipFactory) {
+        this(w, h, missInfo, shipFactory, new NoCollisionRuleChecker<T>(new InBoundsRuleChecker<T>(null)));
     }
+
 
     /**
      * Constructs a BattleShipBoard with the specified width and height.
@@ -52,7 +54,7 @@ public class BattleShipBoard<T> implements Board<T> {
      * @param placementChecker is checker for whether ship goes out of bounds
      * @throws IllegalArgumentException if the width or height are less than or equal to zero.
      */
-    public BattleShipBoard(int w, int h, T missInfo, PlacementRuleChecker<T> placementChecker) {
+    public BattleShipBoard(int w, int h, T missInfo, AbstractShipFactory<T> shipFactory, PlacementRuleChecker<T> placementChecker) {
         if (w <= 0) {
             throw new IllegalArgumentException("BattleShipBoard's width must be positive but is " + w);
         }
@@ -65,6 +67,7 @@ public class BattleShipBoard<T> implements Board<T> {
         this.placementChecker = placementChecker;
         this.enemyMisses = new HashSet<>();
         this.missInfo = missInfo;
+        this.shipFactory = shipFactory;
     }
 
     /**
@@ -153,4 +156,112 @@ public class BattleShipBoard<T> implements Board<T> {
         }
         return true;
     }
+
+    /**
+     * get the ship at the coordinate
+     *
+     * @param where coordinate to find
+     * @return the ship at the coordinate
+     */
+    @Override
+    public Ship<T> getShip(Coordinate where) {
+        for (Ship<T> s : myShips) {
+            if (s.occupiesCoordinates(where)) {
+                return s;
+            }
+        }
+        return null;
+    }
+
+    /**
+     * check can move to locations with some placement
+     *
+     * @param from starting coordinate
+     * @param to   placement we want to act
+     * @return true if we can move to with this placement, false if not
+     */
+    @Override
+    public boolean moveTo(Coordinate from, Placement to) {
+        // get our ship name to move
+        Ship<T> s = getShip(from);
+        if (s == null) return false;
+        Ship<T> temp;
+        String name = s.getName();
+        // make the same ship but at new location
+        if (name.equals("Submarine")) {
+            temp = shipFactory.makeSubmarine(to);
+        } else if (name.equals("Destroyer")) {
+            temp = shipFactory.makeDestroyer(to);
+        } else if (name.equals("Battleship")) {
+            temp = shipFactory.makeBattleship(to);
+        } else if (name.equals("Carrier")) {
+            temp = shipFactory.makeCarrier(to);
+        } else {
+            throw new IllegalArgumentException("No such ship");
+        }
+        // check new location ship do not get out of board
+        for (Coordinate c : temp.getCoordinates()) {
+            if (c.getRow() < 0 || c.getRow() >= height || c.getColumn() < 0 || c.getColumn() >= width) {
+                return false;
+            }
+        }
+
+        // check new location has no overlap
+        for (Coordinate c : temp.getCoordinates()) {
+            Ship<T> hit = getShip(c);
+            if (hit != null && hit != s) {
+                return false;
+            }
+        }
+        // finally we do relocate
+        s.relocate(temp.getCoordinates());
+        return true;
+    }
+
+    /**
+     * helper to convert ship name to index
+     *
+     * @param name ship name
+     * @return index of ship
+     */
+    private int shipNameToIndex(String name) {
+        if (name.equals("Submarine")) return 0;
+        if (name.equals("Destroyer")) return 1;
+        if (name.equals("Battleship")) return 2;
+        if (name.equals("Carrier")) return 3;
+        return -1;
+    }
+
+    /**
+     * how many grid each type of ships occupied
+     *
+     * @param center center coordinate of a sonar scan
+     * @return int[] where each element is how many grid each type of ships occupied
+     */
+    @Override
+    public int[] sonarScan(Coordinate center) {
+        int[] ans = new int[4];
+
+        // we calculate the row difference and column difference between (r,c) and center
+        // for distance, the maximum distance from sonar can scan and center is 3
+        //                            *
+        //                           ***
+        //                          *****
+        //                         ***C***
+        //                          *****
+        //                           ***
+        //                            *
+        for (Ship<T> s : myShips) {
+            int idx = shipNameToIndex(s.getName());
+            for (Coordinate c : s.getCoordinates()) {
+                int dr = Math.abs(c.getRow() - center.getRow());
+                int dc = Math.abs(c.getColumn() - center.getColumn());
+                if (dr + dc <= 3) {
+                    ans[idx]++;
+                }
+            }
+        }
+        return ans;
+    }
+
 }

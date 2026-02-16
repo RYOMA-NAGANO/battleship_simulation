@@ -29,7 +29,8 @@ public class BattleShipBoardTest {
      */
     @Test
     public void test_width_and_height() {
-        Board<Character> b1 = new BattleShipBoard<>(10, 20, 'X');
+        V1ShipFactory f = new V1ShipFactory();
+        Board<Character> b1 = new BattleShipBoard<>(10, 20, 'X', f);
         assertEquals(10, b1.getWidth());
         assertEquals(20, b1.getHeight());
     }
@@ -39,10 +40,11 @@ public class BattleShipBoardTest {
      */
     @Test
     public void test_invalid_dimensions() {
-        assertThrows(IllegalArgumentException.class, () -> new BattleShipBoard<Character>(10, 0, 'X'));
-        assertThrows(IllegalArgumentException.class, () -> new BattleShipBoard<Character>(0, 20, 'X'));
-        assertThrows(IllegalArgumentException.class, () -> new BattleShipBoard<Character>(10, -5, 'X'));
-        assertThrows(IllegalArgumentException.class, () -> new BattleShipBoard<Character>(-8, 20, 'X'));
+        V1ShipFactory f = new V1ShipFactory();
+        assertThrows(IllegalArgumentException.class, () -> new BattleShipBoard<Character>(10, 0, 'X', f));
+        assertThrows(IllegalArgumentException.class, () -> new BattleShipBoard<Character>(0, 20, 'X', f));
+        assertThrows(IllegalArgumentException.class, () -> new BattleShipBoard<Character>(10, -5, 'X', f));
+        assertThrows(IllegalArgumentException.class, () -> new BattleShipBoard<Character>(-8, 20, 'X', f));
     }
 
     /**
@@ -50,7 +52,8 @@ public class BattleShipBoardTest {
      */
     @Test
     public void test_empty_board() {
-        BattleShipBoard<Character> board = new BattleShipBoard<>(2, 2, 'X');
+        V1ShipFactory f = new V1ShipFactory();
+        BattleShipBoard<Character> board = new BattleShipBoard<>(2, 2, 'X', f);
         Character[][] expected = new Character[][]{
                 {null, null},
                 {null, null},
@@ -63,7 +66,8 @@ public class BattleShipBoardTest {
      */
     @Test
     public void test_add_ship_board() {
-        BattleShipBoard<Character> board = new BattleShipBoard<>(2, 2, 'X');
+        V1ShipFactory f = new V1ShipFactory();
+        BattleShipBoard<Character> board = new BattleShipBoard<>(2, 2, 'X', f);
         board.tryAddShip(new RectangleShip<>(new Coordinate(0, 0), 's', '*'));
         board.tryAddShip(new RectangleShip<>(new Coordinate(1, 1), 's', '*'));
         Character[][] expected = new Character[][]{
@@ -78,7 +82,8 @@ public class BattleShipBoardTest {
      */
     @Test
     public void test_tryAddShip() {
-        BattleShipBoard<Character> board = new BattleShipBoard<>(5, 5, 'X');
+        V1ShipFactory f = new V1ShipFactory();
+        BattleShipBoard<Character> board = new BattleShipBoard<>(5, 5, 'X', f);
         V1ShipFactory factory = new V1ShipFactory();
         Ship<Character> s = factory.makeDestroyer(new Placement(new Coordinate(2, 1), 'H'));
         assertNull(board.tryAddShip(s));
@@ -89,7 +94,8 @@ public class BattleShipBoardTest {
      */
     @Test
     public void test_tryAddShip_problem() {
-        BattleShipBoard<Character> board = new BattleShipBoard<>(5, 5, 'X');
+        V1ShipFactory f = new V1ShipFactory();
+        BattleShipBoard<Character> board = new BattleShipBoard<>(5, 5, 'X', f);
         V1ShipFactory factory = new V1ShipFactory();
         Ship<Character> s = factory.makeDestroyer(new Placement(new Coordinate(2, 3), 'H'));
         assertEquals("That placement is invalid: the ship goes off the right of the board.", board.tryAddShip(s));
@@ -100,7 +106,8 @@ public class BattleShipBoardTest {
      */
     @Test
     public void test_fireAt_hit() {
-        BattleShipBoard<Character> board = new BattleShipBoard<>(5, 5, 'X');
+        V1ShipFactory f = new V1ShipFactory();
+        BattleShipBoard<Character> board = new BattleShipBoard<>(5, 5, 'X', f);
         V1ShipFactory factory = new V1ShipFactory();
         Ship<Character> s = factory.makeDestroyer(new Placement("A0V"));
         board.tryAddShip(s);
@@ -113,7 +120,8 @@ public class BattleShipBoardTest {
      */
     @Test
     public void test_enemy_miss() {
-        BattleShipBoard<Character> board = new BattleShipBoard<>(5, 5, 'X');
+        V1ShipFactory f = new V1ShipFactory();
+        BattleShipBoard<Character> board = new BattleShipBoard<>(5, 5, 'X', f);
         assertNull(board.fireAt(new Coordinate(0, 0)));
         assertEquals(Character.valueOf('X'), board.whatIsAtForEnemy(new Coordinate(0, 0)));
         assertNull(board.whatIsAtForSelf(new Coordinate(0, 0)));
@@ -124,7 +132,8 @@ public class BattleShipBoardTest {
      */
     @Test
     public void test_fireAt_no_hit() {
-        BattleShipBoard<Character> board = new BattleShipBoard<>(5, 5, 'X');
+        V1ShipFactory f = new V1ShipFactory();
+        BattleShipBoard<Character> board = new BattleShipBoard<>(5, 5, 'X', f);
         V1ShipFactory factory = new V1ShipFactory();
         Ship<Character> s = factory.makeDestroyer(new Placement("A0V"));
         board.tryAddShip(s);
@@ -136,7 +145,8 @@ public class BattleShipBoardTest {
      */
     @Test
     public void test_checkLost() {
-        BattleShipBoard<Character> board = new BattleShipBoard<>(5, 5, 'X');
+        V1ShipFactory f = new V1ShipFactory();
+        BattleShipBoard<Character> board = new BattleShipBoard<>(5, 5, 'X', f);
         V1ShipFactory factory = new V1ShipFactory();
         Ship<Character> s = factory.makeSubmarine(new Placement("A0V"));
         board.tryAddShip(s);
@@ -144,6 +154,52 @@ public class BattleShipBoardTest {
         assertFalse(board.checkLost());
         board.fireAt(new Coordinate(1, 0));
         assertTrue(board.checkLost());
+    }
+
+    /**
+     * test move place empty will return false
+     */
+    @Test
+    public void test_moveTo_fromEmpty() {
+        V1ShipFactory f = new V1ShipFactory();
+        BattleShipBoard<Character> b = new BattleShipBoard<>(10, 20, 'X', f);
+        assertFalse(b.moveTo(new Coordinate("A0"), new Placement("B0H")));
+    }
+
+    /**
+     * test move to somewhere out of bound will return false
+     */
+    @Test
+    public void test_moveTo_outOfBounds() {
+        V1ShipFactory f = new V1ShipFactory();
+        BattleShipBoard<Character> b = new BattleShipBoard<>(10, 20, 'X', f);
+        assertNull(b.tryAddShip(f.makeSubmarine(new Placement("A0H"))));
+        assertFalse(b.moveTo(new Coordinate("A0"), new Placement("T9H")));
+    }
+
+    /**
+     * test move to some place that collides with other ship will return false
+     */
+    @Test
+    public void test_moveTo_collision() {
+        V1ShipFactory f = new V1ShipFactory();
+        BattleShipBoard<Character> b = new BattleShipBoard<>(10, 20, 'X', f);
+        assertNull(b.tryAddShip(f.makeSubmarine(new Placement("A0H"))));
+        assertNull(b.tryAddShip(f.makeDestroyer(new Placement("B0H"))));
+        assertFalse(b.moveTo(new Coordinate("A0"), new Placement("B0H")));
+    }
+
+    /**
+     * test if user input some unknown ship name, it will throw
+     */
+    @Test
+    public void test_moveTo_unknownShipName() {
+        V1ShipFactory f = new V1ShipFactory();
+        BattleShipBoard<Character> b = new BattleShipBoard<>(10, 20, 'X', f);
+        Ship<Character> test = new CustomShip<>("test", new Coordinate("A0"), new int[][]{{0,0}}, 'w', '*');
+        assertNull(b.tryAddShip(test));
+        assertThrows(IllegalArgumentException.class, () -> b.moveTo(new Coordinate("A0"), new Placement("B0H")));
+        assertThrows(ArrayIndexOutOfBoundsException.class, () -> b.sonarScan(new Coordinate("A0")));
     }
 
 }

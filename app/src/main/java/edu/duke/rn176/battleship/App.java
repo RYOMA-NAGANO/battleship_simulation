@@ -63,8 +63,9 @@ public class App {
      * Program's entry point. Creates the boards, factory, players, and then runs the game
      */
     public static void main(String[] args) throws IOException {
-        Board<Character> b1 = new BattleShipBoard<>(10, 20, 'X');
-        Board<Character> b2 = new BattleShipBoard<>(10, 20, 'X');
+        V1ShipFactory f = new V1ShipFactory();
+        Board<Character> b1 = new BattleShipBoard<>(10, 20, 'X', f);
+        Board<Character> b2 = new BattleShipBoard<>(10, 20, 'X', f);
         BufferedReader input = new BufferedReader(new InputStreamReader(System.in));
         V1ShipFactory factory = new V1ShipFactory();
         TextPlayer p1 = new TextPlayer("A", b1, input, System.out, factory);

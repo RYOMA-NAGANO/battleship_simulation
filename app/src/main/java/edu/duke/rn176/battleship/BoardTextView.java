@@ -107,9 +107,7 @@ public class BoardTextView {
         // give us array of all lines
         String[] myBoard = this.displayMyOwnBoard().split("\n");
         String[] enemyBoard = enemyView.displayEnemyBoard().split("\n");
-
-        int n = myBoard.length;
-
+        int n = Math.min(myBoard.length, enemyBoard.length);
         int width = toDisplay.getWidth();
         // A board of width W takes up 2*W+3 characters
         int first = 2 * width + 3;

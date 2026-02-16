@@ -1,5 +1,6 @@
 package edu.duke.rn176.battleship;
 
+import java.util.ArrayList;
 import java.util.HashMap;
 
 /**
@@ -112,5 +113,28 @@ public abstract class BasicShip<T> implements Ship<T> {
     @Override
     public Iterable<Coordinate> getCoordinates() {
         return myPieces.keySet();
+    }
+
+    /**
+     * relocate from old to new place
+     *
+     * @param newCoords new Coordinate place
+     */
+    @Override
+    public void relocate(Iterable<Coordinate> newCoords) {
+        // initialize two arraylists for our old and new location
+        ArrayList<Coordinate> oldLocation = new ArrayList<>(myPieces.keySet());
+        ArrayList<Coordinate> newLocation = new ArrayList<>();
+        for (Coordinate c : newCoords) {
+            newLocation.add(c);
+        }
+        // get the status of old location hit status and assign it to newLocation
+        HashMap<Coordinate, Boolean> newMap = new HashMap<>();
+        for (int i = 0; i < oldLocation.size(); i++) {
+            Boolean hit = myPieces.get(oldLocation.get(i));
+            newMap.put(newLocation.get(i), hit);
+        }
+        // replace current piece with our newly constructed piece
+        myPieces = newMap;
     }
 }

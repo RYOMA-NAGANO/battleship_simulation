@@ -16,7 +16,8 @@ public class BoardTextViewTest {
      * @param expectedBody expected body string
      */
     private void emptyBoardHelper(int w, int h, String expectedHeader, String expectedBody) {
-        Board b1 = new BattleShipBoard(w, h, 'X');
+        V1ShipFactory f = new V1ShipFactory();
+        Board b1 = new BattleShipBoard(w, h, 'X', f);
         BoardTextView view = new BoardTextView(b1);
         assertEquals(expectedHeader, view.makeHeader());
         String expected = expectedHeader + expectedBody + expectedHeader;
@@ -81,8 +82,9 @@ public class BoardTextViewTest {
      */
     @Test
     public void test_invalid_board_size() {
-        Board<Character> wideBoard = new BattleShipBoard<>(11, 20, 'X');
-        Board<Character> tallBoard = new BattleShipBoard<>(10, 27, 'X');
+        V1ShipFactory f = new V1ShipFactory();
+        Board<Character> wideBoard = new BattleShipBoard<>(11, 20, 'X', f);
+        Board<Character> tallBoard = new BattleShipBoard<>(10, 27, 'X', f);
         assertThrows(IllegalArgumentException.class, () -> new BoardTextView(wideBoard));
         assertThrows(IllegalArgumentException.class, () -> new BoardTextView(tallBoard));
     }
@@ -92,7 +94,8 @@ public class BoardTextViewTest {
      */
     @Test
     public void test_board_with_ships() {
-        BattleShipBoard<Character> b = new BattleShipBoard<>(4, 3, 'X');
+        V1ShipFactory f = new V1ShipFactory();
+        BattleShipBoard<Character> b = new BattleShipBoard<>(4, 3, 'X', f);
         b.tryAddShip(new RectangleShip<>(new Coordinate(0, 1), 's', '*'));
         BoardTextView view = new BoardTextView(b);
         String expected = "  0|1|2|3\n" +
@@ -118,7 +121,8 @@ public class BoardTextViewTest {
      */
     @Test
     public void test_displayEnemyBoard() {
-        BattleShipBoard<Character> b = new BattleShipBoard<>(4, 3, 'X');
+        V1ShipFactory f = new V1ShipFactory();
+        BattleShipBoard<Character> b = new BattleShipBoard<>(4, 3, 'X', f);
         b.tryAddShip(new V1ShipFactory().makeDestroyer(new Placement("A0V")));
         b.fireAt(new Coordinate(0, 0));
         b.fireAt(new Coordinate(1, 1));
@@ -139,9 +143,9 @@ public class BoardTextViewTest {
      */
     @Test
     public void test_displayMyBoardWithEnemyBoard() {
-        BattleShipBoard<Character> myBoard = new BattleShipBoard<>(4, 3, 'X');
-        BattleShipBoard<Character> enemyBoard = new BattleShipBoard<>(4, 3, 'X');
         V1ShipFactory f = new V1ShipFactory();
+        BattleShipBoard<Character> myBoard = new BattleShipBoard<>(4, 3, 'X', f);
+        BattleShipBoard<Character> enemyBoard = new BattleShipBoard<>(4, 3, 'X', f);
 
         myBoard.tryAddShip(f.makeDestroyer(new Placement("A1V")));
         enemyBoard.tryAddShip(f.makeDestroyer(new Placement("A1V")));

@@ -69,4 +69,10 @@ public interface Ship<T> {
      */
     public Iterable<Coordinate> getCoordinates();
 
+    /**
+     * relocate from old to new place
+     *
+     * @param newCoords new Coordinate place
+     */
+    public void relocate(Iterable<Coordinate> newCoords);
 }
