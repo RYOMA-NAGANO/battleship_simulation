@@ -190,7 +190,7 @@ public class BattleShipBoard<T> implements Board<T> {
         // make the same ship but at new location
         if (name.equals("Submarine")) {
             temp = shipFactory.makeSubmarine(to);
-        } else if (name.equals("Destroyer")) {
+        } else if (name.equals("Destroyer")){ 
             temp = shipFactory.makeDestroyer(to);
         } else if (name.equals("Battleship")) {
             temp = shipFactory.makeBattleship(to);

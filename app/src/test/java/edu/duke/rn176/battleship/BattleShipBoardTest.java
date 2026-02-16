@@ -202,4 +202,30 @@ public class BattleShipBoardTest {
         assertThrows(ArrayIndexOutOfBoundsException.class, () -> b.sonarScan(new Coordinate("A0")));
     }
 
+    /**
+     * test battleship branch
+     */
+    @Test
+    public void test_moveTo_battleship() {
+        V1ShipFactory f = new V1ShipFactory();
+        BattleShipBoard<Character> b = new BattleShipBoard<>(10, 20, 'X', f);
+        Ship<Character> bs = f.makeBattleship(new Placement("C0U"));
+        assertNull(b.tryAddShip(bs));
+        Coordinate from = bs.getCoordinates().iterator().next();
+        assertTrue(b.moveTo(from, new Placement("H0R")));
+    }
+
+    /**
+     * test Carrier branch
+     */
+    @Test
+    public void test_moveTo_Carrier() {
+        V1ShipFactory f = new V1ShipFactory();
+        BattleShipBoard<Character> b = new BattleShipBoard<>(10, 20, 'X', f);
+        Ship<Character> bs = f.makeCarrier(new Placement("C0U"));
+        assertNull(b.tryAddShip(bs));
+        Coordinate from = bs.getCoordinates().iterator().next();
+        assertTrue(b.moveTo(from, new Placement("H0R")));
+    }
+
 }

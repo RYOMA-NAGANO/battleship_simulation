@@ -11,9 +11,10 @@ import java.util.function.Function;
 
 /**
  * Implements a text player for Battleship.
+ * Modified for human player
  *
  */
-public class TextPlayer {
+public class TextPlayer implements Player {
     private final String name;
     private final Board<Character> theBoard;
     private final BoardTextView view;
@@ -49,10 +50,20 @@ public class TextPlayer {
     }
 
     /**
+     * get player's name
+     *
+     * @return player's name
+     */
+    public String getName() {
+        return name;
+    }
+
+    /**
      * Returns this player's own board.
      *
      * @return the board owned by this player
      */
+    @Override
     public Board<Character> getBoard() {
         return theBoard;
     }

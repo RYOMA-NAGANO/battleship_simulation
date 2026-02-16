@@ -107,7 +107,6 @@ public class BoardTextView {
         // give us array of all lines
         String[] myBoard = this.displayMyOwnBoard().split("\n");
         String[] enemyBoard = enemyView.displayEnemyBoard().split("\n");
-        int n = Math.min(myBoard.length, enemyBoard.length);
         int width = toDisplay.getWidth();
         // A board of width W takes up 2*W+3 characters
         int first = 2 * width + 3;
@@ -122,14 +121,11 @@ public class BoardTextView {
         int enemyHeaderStart = 2 * width + 22;
         StringBuilder sb = new StringBuilder();
         // .repeat helps repeat the character
-        sb.append(" ".repeat(myHeaderStart));
-        sb.append(myHeader);
+        sb.append(" ".repeat(myHeaderStart)).append(myHeader);
         // 2 * width + 22 - (5 + myHeader.length()) will get space between two headers
         int spacesBetweenHeaders = enemyHeaderStart - (myHeaderStart + myHeader.length());
-        sb.append(" ".repeat(spacesBetweenHeaders));
-        sb.append(enemyHeader);
-        sb.append("\n");
-        sb.append("\n");
+        sb.append(" ".repeat(spacesBetweenHeaders)).append(enemyHeader).append("\n\n");
+        int n = Math.min(myBoard.length, enemyBoard.length);
         // header done, start with actual board
         // append my board row, append space, append enemy board row, do new line and then we're done
         for (int i = 0; i < n; i++) {

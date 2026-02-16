@@ -228,7 +228,7 @@ class TextPlayerTest {
 
     /**
      * test when we run out of sonar, we won't be able to do sonar again
-     * @throws Exception
+     * @throws Exception invalid action user input
      */
     @Test
     void test_menu_noSonarOption_afterThreeSonars() throws Exception {
@@ -249,5 +249,74 @@ class TextPlayerTest {
         assertFalse(output.contains(" S Sonar scan"));
         assertTrue(output.contains(" F Fire at a square"));
     }
+
+    /**
+     * test do fire indeed hit somewhere
+     * @throws Exception invalid action user input
+     */
+    @Test
+    void test_doFire_hit() throws Exception {
+        ByteArrayOutputStream bytes = new ByteArrayOutputStream();
+        PrintStream out = new PrintStream(bytes, true);
+        BufferedReader in = new BufferedReader(new StringReader("F\nA0\n"));
+        V1ShipFactory f = new V1ShipFactory();
+        Board<Character> myBoard = new BattleShipBoard<>(10, 20, 'X', f);
+        TextPlayer p = new TextPlayer("A", myBoard, in, out, f);
+        BattleShipBoard<Character> enemyBoard = new BattleShipBoard<>(10, 20, 'X', f);
+        enemyBoard.tryAddShip(f.makeSubmarine(new Placement("A0V")));
+        BoardTextView enemyView = new BoardTextView(enemyBoard);
+        p.playOneTurn(enemyBoard, enemyView, "Your ocean", "Enemy ocean");
+        String output = bytes.toString();
+        assertTrue(output.contains("You hit"), output);
+    }
+
+    /**
+     * test doMove no ship error message
+     * @throws Exception invalid action user input
+     */
+    @Test
+    void test_doMove_noShipAtLocation() throws Exception {
+        ByteArrayOutputStream bytes = new ByteArrayOutputStream();
+        PrintStream out = new PrintStream(bytes, true);
+        BufferedReader in = new BufferedReader(new StringReader("M\nA0\nF\nA0\n"));
+        V1ShipFactory f = new V1ShipFactory();
+        BattleShipBoard<Character> myBoard = new BattleShipBoard<>(10, 20, 'X', f);
+        TextPlayer p = new TextPlayer("A", myBoard, in, out, f);
+        Board<Character> enemyBoard = new BattleShipBoard<>(10, 20, 'X', f);
+        BoardTextView enemyView = new BoardTextView(enemyBoard);
+        p.playOneTurn(enemyBoard, enemyView, "Your ocean", "Enemy ocean");
+        String output = bytes.toString();
+        assertTrue(output.contains("There is no ship at that location!"), output);
+    }
+
+    /**
+     * test invalid move
+     * @throws Exception invalid action user input
+     */
+    @Test
+    void test_doMove_invalid_format_catch_branch() throws Exception {
+        ByteArrayOutputStream bytes = new ByteArrayOutputStream();
+        PrintStream out = new PrintStream(bytes, true);
+        BufferedReader in = new BufferedReader(new StringReader("M\nAA\nF\nA0\nF\nA0\nF\nA0\n"));
+        V1ShipFactory f = new V1ShipFactory();
+        BattleShipBoard<Character> myBoard = new BattleShipBoard<>(10, 20, 'X', f);
+        TextPlayer p = new TextPlayer("A", myBoard, in, out, f);
+        Board<Character> enemyBoard = new BattleShipBoard<>(10, 20, 'X', f);
+        BoardTextView enemyView = new BoardTextView(enemyBoard);
+        p.playOneTurn(enemyBoard, enemyView, "Your ocean", "Enemy ocean");
+        String output = bytes.toString();
+        assertTrue(output.contains("That move is invalid: it does not have the correct format."), output);
+    }
+
+    /**
+     * test for getName
+     */
+    @Test
+    void test_getName() {
+        ByteArrayOutputStream bytes = new ByteArrayOutputStream();
+        TextPlayer p = createTextPlayer(4, 3, "", bytes);
+        assertEquals("A", p.getName());
+    }
+
 
 }

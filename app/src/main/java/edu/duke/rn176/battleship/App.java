@@ -4,14 +4,15 @@
 package edu.duke.rn176.battleship;
 
 import java.io.*;
+import java.util.Random;
 
 /**
  * Top Level game driver for our battleship game
  */
 public class App {
     // two players
-    private final TextPlayer player1;
-    private final TextPlayer player2;
+    private final Player player1;
+    private final Player player2;
 
     /**
      * Constructor for two players
@@ -19,7 +20,7 @@ public class App {
      * @param player1 player one
      * @param player2 player two
      */
-    public App(TextPlayer player1, TextPlayer player2) {
+    public App(Player player1, Player player2) {
         this.player1 = player1;
         this.player2 = player2;
     }
@@ -60,16 +61,40 @@ public class App {
     }
 
     /**
-     * Program's entry point. Creates the boards, factory, players, and then runs the game
+     *
+     * @param input      user input
+     * @param out        output
+     * @param playerName player's name(A/B)
+     * @return true if user is computer, false if user is human
+     * @throws IOException If IO fails
+     */
+    static boolean compOrHuman(BufferedReader input, PrintStream out, String playerName) throws IOException {
+        while (true) {
+            out.println("Is Player " + playerName + " a Human or a Computer? (Do H/C)");
+            String s = input.readLine();
+
+            s = s.toUpperCase();
+            if (s.equals("H")) return false;
+            if (s.equals("C")) return true;
+        }
+    }
+
+    /**
+     * Program's entry point. Creates the boards, factory, players, and then runs the game, now added human/computer recognition
      */
     public static void main(String[] args) throws IOException {
         V1ShipFactory f = new V1ShipFactory();
         Board<Character> b1 = new BattleShipBoard<>(10, 20, 'X', f);
         Board<Character> b2 = new BattleShipBoard<>(10, 20, 'X', f);
         BufferedReader input = new BufferedReader(new InputStreamReader(System.in));
-        V1ShipFactory factory = new V1ShipFactory();
-        TextPlayer p1 = new TextPlayer("A", b1, input, System.out, factory);
-        TextPlayer p2 = new TextPlayer("B", b2, input, System.out, factory);
+        // whether user is computer/human
+        boolean aIsComputer = compOrHuman(input, System.out, "A");
+        boolean bIsComputer = compOrHuman(input, System.out, "B");
+
+        // four combinations of computer/human player
+        Player p1 = aIsComputer ? new ComputerPlayer("A", b1, System.out, f, new Random(0)) : new TextPlayer("A", b1, input, System.out, f);
+
+        Player p2 = bIsComputer ? new ComputerPlayer("B", b2, System.out, f, new Random(1)) : new TextPlayer("B", b2, input, System.out, f);
 
         App app = new App(p1, p2);
         app.doPlacementPhase();

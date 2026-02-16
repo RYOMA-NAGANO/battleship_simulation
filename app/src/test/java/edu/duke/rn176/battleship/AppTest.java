@@ -18,6 +18,7 @@ import static org.junit.jupiter.api.Assertions.*;
  * Integration tests for App.main
  */
 class AppTest {
+
     /**
      *
      * @param inputFile Run App.main using a resource file as stdin and capture stdout output
@@ -68,5 +69,36 @@ class AppTest {
         assertTrue(actual.contains("Player B won!"));
     }
 
+    /**
+     * with input2.txt, test 2 human players
+     * @throws IOException if IO fails
+     */
+    @Test
+    @ResourceLock(value = Resources.SYSTEM_OUT, mode = ResourceAccessMode.READ_WRITE)
+    void test_main_bothHuman() throws IOException {
+        String actual = runMainWithResource("input2.txt");
+        assertTrue(actual.contains("Player A won!") || actual.contains("Player B won!"));
+    }
+    /**
+     * with input3.txt, test 2 computer players
+     * @throws IOException if IO fails
+     */
+    @Test
+    @ResourceLock(value = Resources.SYSTEM_OUT, mode = ResourceAccessMode.READ_WRITE)
+    void test_main_bothComp() throws IOException {
+        String actual = runMainWithResource("input3.txt");
+        assertTrue(actual.contains("Player A won!") || actual.contains("Player B won!"));
+    }
 
+    /**
+     * test with computer choice
+     * @throws IOException if IO fails
+     */
+    @Test
+    void test_compOrHuman_C() throws IOException {
+        BufferedReader in = new BufferedReader(new StringReader("X\nc\n"));
+        ByteArrayOutputStream bytes = new ByteArrayOutputStream();
+        PrintStream out = new PrintStream(bytes, true);
+        assertTrue(App.compOrHuman(in, out, "A"));
+    }
 }
